@@ -1,0 +1,194 @@
+{
+  "sha256": "bd831d87f24c6ce96b5d42a136a05ef0c702fa613c979b929aafac2d237e280b",
+  "evidence": {
+    "last": {
+      "event": "ignored",
+      "time": 35776,
+      "reason": "tired",
+      "fatigue": 0.597839999999992
+    },
+    "rested": {
+      "mode": "idle",
+      "frame": 76,
+      "x": 0.5,
+      "z": 0.8791666666666667,
+      "result": "ignored",
+      "fatigue": 0.15431999999998813,
+      "t": 48450
+    },
+    "after": {
+      "mode": "approach",
+      "frame": 77,
+      "x": 0.5,
+      "z": 0.8791666666666667,
+      "result": "pending",
+      "fatigue": 0.6509599999999881,
+      "t": 48550
+    }
+  },
+  "errors": [],
+  "cycles": [
+    {
+      "mode": "holding",
+      "frame": 0,
+      "x": 0.5,
+      "z": 0.88,
+      "result": "caught",
+      "fatigue": 0.2989599999999982,
+      "t": 15750
+    },
+    {
+      "mode": "holding",
+      "frame": 2,
+      "x": 0.5,
+      "z": 0.88,
+      "result": "caught",
+      "fatigue": 0.49599999999999556,
+      "t": 24400
+    },
+    {
+      "mode": "holding",
+      "frame": 0,
+      "x": 0.5,
+      "z": 0.88,
+      "result": "caught",
+      "fatigue": 0.6935999999999929,
+      "t": 33050
+    },
+    {
+      "mode": "idle",
+      "frame": 47,
+      "x": 0.5,
+      "z": 0.8791666666666667,
+      "result": "ignored",
+      "fatigue": 0.592239999999992,
+      "t": 35950
+    }
+  ],
+  "trace": [
+    {
+      "event": "approach",
+      "time": 10000
+    },
+    {
+      "event": "contact",
+      "time": 14176,
+      "frame": 96
+    },
+    {
+      "event": "caught",
+      "time": 14688,
+      "frame": 99
+    },
+    {
+      "event": "request-release",
+      "time": 15750
+    },
+    {
+      "event": "pointerup",
+      "time": 15750
+    },
+    {
+      "event": "neutral",
+      "time": 15760
+    },
+    {
+      "event": "grounded",
+      "time": 16928
+    },
+    {
+      "event": "handoff-start",
+      "time": 17136
+    },
+    {
+      "event": "released",
+      "time": 17600
+    },
+    {
+      "event": "approach",
+      "time": 18464
+    },
+    {
+      "event": "contact",
+      "time": 22672,
+      "frame": 96
+    },
+    {
+      "event": "caught",
+      "time": 23184,
+      "frame": 99
+    },
+    {
+      "event": "request-release",
+      "time": 24400
+    },
+    {
+      "event": "pointerup",
+      "time": 24400
+    },
+    {
+      "event": "neutral",
+      "time": 24528
+    },
+    {
+      "event": "grounded",
+      "time": 25696
+    },
+    {
+      "event": "handoff-start",
+      "time": 25904
+    },
+    {
+      "event": "released",
+      "time": 26368
+    },
+    {
+      "event": "approach",
+      "time": 27232
+    },
+    {
+      "event": "contact",
+      "time": 31440,
+      "frame": 96
+    },
+    {
+      "event": "caught",
+      "time": 31952,
+      "frame": 99
+    },
+    {
+      "event": "request-release",
+      "time": 33050
+    },
+    {
+      "event": "pointerup",
+      "time": 33050
+    },
+    {
+      "event": "neutral",
+      "time": 33072
+    },
+    {
+      "event": "grounded",
+      "time": 34240
+    },
+    {
+      "event": "handoff-start",
+      "time": 34448
+    },
+    {
+      "event": "released",
+      "time": 34912
+    },
+    {
+      "event": "ignored",
+      "time": 35776,
+      "reason": "tired",
+      "fatigue": 0.597839999999992
+    },
+    {
+      "event": "approach",
+      "time": 48450
+    }
+  ]
+}

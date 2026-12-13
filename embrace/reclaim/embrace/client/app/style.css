@@ -1,0 +1,28 @@
+/* The square stage fills the shorter side; the rest is a low warm black. */
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #17120e;
+}
+
+body {
+  display: grid;
+  place-items: center;
+}
+
+#stage {
+  display: block;
+  width: min(100vw, 100vh);
+  height: min(100vw, 100vh);
+  touch-action: none;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#stage.dragging {
+  cursor: grabbing;
+}

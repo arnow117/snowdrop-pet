@@ -1,0 +1,481 @@
+{
+  "reclaim-B2": {
+    "sameAsCurrent": true,
+    "hash": "d295d207fabac83b659c660df22b5af9a67e911611d557d45941acc82b4e94d0",
+    "variant": "grip",
+    "frameCount": 448,
+    "screen": 512,
+    "nPointer": 72,
+    "dragDifference": 3.8132598783935965,
+    "inputDistance": 0.00002868411239596467,
+    "maxTrajectoryDifference": 5.560264924367857,
+    "nModeMismatch": 0,
+    "guard": true,
+    "attempts": 0,
+    "events": [
+      [
+        20,
+        "idle",
+        0,
+        false
+      ]
+    ]
+  },
+  "reclaim-C2": {
+    "sameAsCurrent": false,
+    "hash": "ab7db4246f53cb71f907711637a8b63dd64d40fc8560331646a7831f02b75e53",
+    "variant": "weight",
+    "frameCount": 448,
+    "screen": 512,
+    "nPointer": 72,
+    "dragDifference": 0,
+    "inputDistance": 0.00003365554198047355,
+    "maxTrajectoryDifference": 0,
+    "nModeMismatch": 0,
+    "guard": true,
+    "attempts": 0,
+    "events": [
+      [
+        20,
+        "idle",
+        0,
+        false
+      ]
+    ]
+  },
+  "reclaim-check4": {
+    "sameAsCurrent": true,
+    "hash": "d295d207fabac83b659c660df22b5af9a67e911611d557d45941acc82b4e94d0",
+    "variant": "reclaim",
+    "frameCount": 0,
+    "screen": 512,
+    "nPointer": 72,
+    "dragDifference": 0,
+    "inputDistance": 0.00003365554198047355,
+    "maxTrajectoryDifference": 0,
+    "nModeMismatch": 0,
+    "guard": true,
+    "attempts": 4,
+    "events": [
+      [
+        20,
+        "idle",
+        0,
+        false
+      ],
+      [
+        1080,
+        "look",
+        -1,
+        true
+      ],
+      [
+        1140,
+        "reach",
+        -1,
+        true
+      ],
+      [
+        1480,
+        "pause",
+        1,
+        true
+      ],
+      [
+        1640,
+        "empty",
+        1,
+        true
+      ],
+      [
+        1940,
+        "pout",
+        1,
+        true
+      ],
+      [
+        2340,
+        "idle",
+        0,
+        true
+      ],
+      [
+        3220,
+        "look",
+        1,
+        true
+      ],
+      [
+        3280,
+        "reach",
+        1,
+        true
+      ],
+      [
+        3640,
+        "pause",
+        1,
+        true
+      ],
+      [
+        3800,
+        "empty",
+        1,
+        true
+      ],
+      [
+        4080,
+        "pout",
+        1,
+        true
+      ],
+      [
+        4180,
+        "idle",
+        0,
+        true
+      ],
+      [
+        8980,
+        "look",
+        -1,
+        true
+      ],
+      [
+        9040,
+        "reach",
+        -1,
+        true
+      ],
+      [
+        9340,
+        "idle",
+        0,
+        true
+      ],
+      [
+        10840,
+        "look",
+        -1,
+        true
+      ],
+      [
+        10900,
+        "reach",
+        -1,
+        true
+      ]
+    ]
+  },
+  "reclaim-final": {
+    "sameAsCurrent": true,
+    "hash": "d295d207fabac83b659c660df22b5af9a67e911611d557d45941acc82b4e94d0",
+    "variant": "reclaim",
+    "frameCount": 500,
+    "screen": 768,
+    "nPointer": 106,
+    "dragDifference": 0,
+    "inputDistance": 0.00006139437919447609,
+    "maxTrajectoryDifference": 0,
+    "nModeMismatch": 0,
+    "attempts": 2,
+    "events": [
+      [
+        20,
+        "idle",
+        0,
+        false
+      ],
+      [
+        620,
+        "look",
+        -1,
+        false
+      ],
+      [
+        680,
+        "reach",
+        -1,
+        false
+      ],
+      [
+        1240,
+        "pause",
+        -1,
+        false
+      ],
+      [
+        1400,
+        "empty",
+        -1,
+        false
+      ],
+      [
+        1720,
+        "pout",
+        -1,
+        false
+      ],
+      [
+        2280,
+        "peek",
+        -1,
+        false
+      ],
+      [
+        2620,
+        "idle",
+        0,
+        false
+      ],
+      [
+        4560,
+        "look",
+        1,
+        true
+      ],
+      [
+        4620,
+        "reach",
+        1,
+        true
+      ],
+      [
+        4980,
+        "pause",
+        1,
+        true
+      ],
+      [
+        5140,
+        "empty",
+        1,
+        true
+      ],
+      [
+        5420,
+        "pout",
+        1,
+        true
+      ],
+      [
+        6020,
+        "peek",
+        1,
+        true
+      ],
+      [
+        6440,
+        "recover",
+        1,
+        true
+      ],
+      [
+        6500,
+        "idle",
+        0,
+        true
+      ]
+    ]
+  },
+  "edges": [
+    [
+      "pressed-hold",
+      400,
+      "drag",
+      {
+        "phase": "idle",
+        "fast": false,
+        "attempts": 0
+      },
+      0
+    ],
+    [
+      "no move",
+      760,
+      "drag",
+      {
+        "phase": "idle",
+        "fast": false,
+        "attempts": 0
+      },
+      0
+    ],
+    [
+      "tap",
+      880,
+      "hold",
+      {
+        "phase": "idle",
+        "fast": false,
+        "attempts": 0
+      },
+      0
+    ],
+    [
+      "pressed-hold",
+      880,
+      "drag",
+      {
+        "phase": "idle",
+        "fast": false,
+        "attempts": 0
+      },
+      0
+    ],
+    [
+      "jitter",
+      1200,
+      "drag",
+      {
+        "phase": "idle",
+        "fast": false,
+        "attempts": 0
+      },
+      0.0007707422218123394
+    ],
+    [
+      "back",
+      2680,
+      "hold",
+      {
+        "phase": "idle",
+        "fast": false,
+        "attempts": 0
+      },
+      0.001093871568576234
+    ],
+    [
+      "pressed-hold",
+      2680,
+      "drag",
+      {
+        "phase": "idle",
+        "fast": false,
+        "attempts": 0
+      },
+      0.001093871568576234
+    ],
+    [
+      "fast",
+      2960,
+      "drag",
+      {
+        "phase": "reach",
+        "fast": true,
+        "attempts": 1
+      },
+      0.15684796242025806
+    ],
+    [
+      "back-in-paws",
+      3240,
+      "drag",
+      {
+        "phase": "idle",
+        "fast": true,
+        "attempts": 1
+      },
+      0.055585201657064195
+    ],
+    [
+      "safe",
+      4800,
+      "hold",
+      {
+        "phase": "idle",
+        "fast": true,
+        "attempts": 1
+      },
+      0.0006194099821440442
+    ],
+    [
+      "pressed-hold",
+      5000,
+      "drag",
+      {
+        "phase": "idle",
+        "fast": true,
+        "attempts": 1
+      },
+      0.06859532324252421
+    ],
+    [
+      "pat-before",
+      5240,
+      "drag",
+      {
+        "phase": "reach",
+        "fast": true,
+        "attempts": 2
+      },
+      -0.041284449097767295
+    ],
+    [
+      "reverse",
+      5360,
+      "drag",
+      {
+        "phase": "reach",
+        "fast": true,
+        "attempts": 2
+      },
+      0.06685528599100092
+    ],
+    [
+      "pout",
+      6120,
+      "fall",
+      {
+        "phase": "pout",
+        "fast": true,
+        "attempts": 2
+      },
+      -0.05062271883964699
+    ],
+    [
+      "pat-during",
+      6200,
+      "idle",
+      {
+        "phase": "idle",
+        "fast": true,
+        "attempts": 2
+      },
+      0.006797163153340507
+    ],
+    [
+      "pressed-idle",
+      7200,
+      "drag",
+      {
+        "phase": "idle",
+        "fast": true,
+        "attempts": 2
+      },
+      0.037798053831450795
+    ],
+    [
+      "ground",
+      7500,
+      "drag",
+      {
+        "phase": "idle",
+        "fast": true,
+        "attempts": 2
+      },
+      -0.08611065010884505
+    ],
+    [
+      "end",
+      9180,
+      "hold",
+      {
+        "phase": "idle",
+        "fast": true,
+        "attempts": 2
+      },
+      0.00004553893338089238
+    ]
+  ]
+}

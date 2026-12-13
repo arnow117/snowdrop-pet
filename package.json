@@ -1,0 +1,17 @@
+{
+  "name": "snowdrop-pet",
+  "version": "0.1.0",
+  "private": true,
+  "description": "松鼠小屋 · 方屏实时桌宠",
+  "scripts": {
+    "build": "node embrace/reclaim/embrace/client/build.cjs && node embrace/reclaim/sound/src/pack.cjs",
+    "test": "node --test embrace/reclaim/tests/*.cjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.10",
+    "playwright-core": "1.65.1"
+  }
+}

@@ -1,0 +1,9262 @@
+[
+ {
+  "time": 0.03333333333333333,
+  "behavior": "observe",
+  "position": [
+   0,
+   0,
+   0.62
+  ],
+  "heading": 0,
+  "ball": {
+   "position": [
+    0,
+    0.665,
+    1.28
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0,
+  "phase": 0,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.2504495957273639,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 0.26666666666666666,
+  "behavior": "observe",
+  "position": [
+   0,
+   0,
+   0.62
+  ],
+  "heading": 0,
+  "ball": {
+   "position": [
+    0,
+    0.665,
+    1.28
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0,
+  "phase": 0,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.2504495957273639,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 0.49999999999999994,
+  "behavior": "observe",
+  "position": [
+   0,
+   0,
+   0.62
+  ],
+  "heading": 0,
+  "ball": {
+   "position": [
+    0,
+    0.665,
+    1.28
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0,
+  "phase": 0,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.2504495957273639,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 0.733333333333334,
+  "behavior": "observe",
+  "position": [
+   0,
+   0,
+   0.62
+  ],
+  "heading": 0,
+  "ball": {
+   "position": [
+    0,
+    0.665,
+    1.28
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0,
+  "phase": 0,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.2504495957273639,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 0.966666666666668,
+  "behavior": "observe",
+  "position": [
+   0,
+   0,
+   0.62
+  ],
+  "heading": 0,
+  "ball": {
+   "position": [
+    0,
+    0.665,
+    1.28
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0,
+  "phase": 0,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.2504495957273639,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 1.2000000000000006,
+  "behavior": "observe",
+  "position": [
+   0,
+   0,
+   0.62
+  ],
+  "heading": 0,
+  "ball": {
+   "position": [
+    0,
+    0.665,
+    1.28
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0,
+  "phase": 0,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.2504495957273639,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 1.4333333333333331,
+  "behavior": "observe",
+  "position": [
+   0,
+   0,
+   0.62
+  ],
+  "heading": 0,
+  "ball": {
+   "position": [
+    0,
+    0.665,
+    1.28
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0,
+  "phase": 0,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.2504495957273639,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 1.6666666666666656,
+  "behavior": "observe",
+  "position": [
+   0,
+   0,
+   0.62
+  ],
+  "heading": 0,
+  "ball": {
+   "position": [
+    0,
+    0.665,
+    1.28
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0,
+  "phase": 0,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.2504495957273639,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 1.8999999999999981,
+  "behavior": "observe",
+  "position": [
+   0,
+   0,
+   0.62
+  ],
+  "heading": 0,
+  "ball": {
+   "position": [
+    0,
+    0.665,
+    1.28
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0,
+  "phase": 0,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.2504495957273639,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 2.1333333333333306,
+  "behavior": "observe",
+  "position": [
+   0,
+   0,
+   0.62
+  ],
+  "heading": 0,
+  "ball": {
+   "position": [
+    0,
+    0.665,
+    1.28
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0,
+  "phase": 0,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.2504495957273639,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 2.366666666666663,
+  "behavior": "observe",
+  "position": [
+   0,
+   0,
+   0.62
+  ],
+  "heading": 0,
+  "ball": {
+   "position": [
+    0,
+    0.665,
+    1.28
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0,
+  "phase": 0,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.2504495957273639,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 2.5999999999999956,
+  "behavior": "observe",
+  "position": [
+   0,
+   0,
+   0.62
+  ],
+  "heading": 0,
+  "ball": {
+   "position": [
+    0,
+    0.665,
+    1.28
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0,
+  "phase": 0,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.2504495957273639,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 2.833333333333328,
+  "behavior": "observe",
+  "position": [
+   0,
+   0,
+   0.62
+  ],
+  "heading": 0,
+  "ball": {
+   "position": [
+    0,
+    0.665,
+    1.28
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0,
+  "phase": 0,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.2504495957273639,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 3.0666666666666607,
+  "behavior": "walk",
+  "position": [
+   0,
+   0,
+   0.62
+  ],
+  "heading": 0.135,
+  "ball": {
+   "position": [
+    0.08882960526484988,
+    0.665,
+    1.2739948785950017
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0.3296799539643606,
+  "phase": 0.43200000000000005,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.2504495957273638,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 3.299999999999993,
+  "behavior": "walk",
+  "position": [
+   0.003983057935465291,
+   0,
+   0.6179165543106796
+  ],
+  "heading": 0.7650000000000001,
+  "ball": {
+   "position": [
+    0.4610574769873102,
+    0.665,
+    1.0940289102188396
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0.896342871388472,
+  "phase": 2.502313937422073,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.2504495957273638,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 3.5333333333333257,
+  "behavior": "walk",
+  "position": [
+   0.043833666428420466,
+   0,
+   0.5970716206374416
+  ],
+  "heading": 1.3949999999999998,
+  "ball": {
+   "position": [
+    0.6936614690429437,
+    0.665,
+    0.7125005032846381
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0.9839706415233533,
+  "phase": 5.061726433797185,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 3.766666666666658,
+  "behavior": "walk",
+  "position": [
+   0.11221809411279765,
+   0,
+   0.561301304617921
+  ],
+  "heading": 2.024999999999999,
+  "ball": {
+   "position": [
+    0.7053011554181012,
+    0.665,
+    0.2717283735751013
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0.9975212478233323,
+  "phase": 8.01023296171432,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.2504495957273638,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 3.9999999999999907,
+  "behavior": "walk",
+  "position": [
+   0.18664829934133856,
+   0,
+   0.5223685818829921
+  ],
+  "heading": 2.052734578752523,
+  "ball": {
+   "position": [
+    0.7714731197951598,
+    0.665,
+    0.21646021426099332
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0.16784870782940642,
+  "phase": 9.113931820500799,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 4.233333333333324,
+  "behavior": "walk",
+  "position": [
+   0.26108054921727936,
+   0,
+   0.4834347896401924
+  ],
+  "heading": 2.052734578752523,
+  "ball": {
+   "position": [
+    0.8459053696711005,
+    0.665,
+    0.17752642201819363
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0.025955832885574338,
+  "phase": 10.128907908583646,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 4.466666666666656,
+  "behavior": "walk",
+  "position": [
+   0.3355127990932201,
+   0,
+   0.4445009973973927
+  ],
+  "heading": 2.0527345787525233,
+  "ball": {
+   "position": [
+    0.9203376195470412,
+    0.665,
+    0.1385926297753936
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0.004013764952356417,
+  "phase": 11.143883996666494,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 4.699999999999989,
+  "behavior": "walk",
+  "position": [
+   0.4099450489691609,
+   0,
+   0.405567205154593
+  ],
+  "heading": 2.0527345787525237,
+  "ball": {
+   "position": [
+    0.9947698694229818,
+    0.665,
+    0.0996588375325938
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0.000620681646542251,
+  "phase": 12.158860084749342,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 4.933333333333321,
+  "behavior": "walk",
+  "position": [
+   0.48437729884510167,
+   0,
+   0.3666334129117933
+  ],
+  "heading": 2.052734578752524,
+  "ball": {
+   "position": [
+    1.0692021192989223,
+    0.665,
+    0.06072504528979378
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0.0000959811326595904,
+  "phase": 13.17383617283219,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.25044959572736375,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 5.166666666666654,
+  "behavior": "walk",
+  "position": [
+   0.5588095487210424,
+   0,
+   0.3276996206689936
+  ],
+  "heading": 2.052734578752526,
+  "ball": {
+   "position": [
+    1.1436343691748627,
+    0.665,
+    0.021791253046993087
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0.000014842355785866097,
+  "phase": 14.188812260915045,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.2504495957273639,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 5.399999999999986,
+  "behavior": "observe",
+  "position": [
+   0.65,
+   0,
+   0.28
+  ],
+  "heading": 2.0527345787525273,
+  "ball": {
+   "position": [
+    1.2348248204538197,
+    0.665,
+    -0.025908367622001216
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0.0000022951961441386543,
+  "phase": 15.13129005699198,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 5.633333333333319,
+  "behavior": "observe",
+  "position": [
+   0.65,
+   0,
+   0.28
+  ],
+  "heading": 2.0527345787525273,
+  "ball": {
+   "position": [
+    1.2348248204538197,
+    0.665,
+    -0.025908367622001216
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 3.54925148529743e-7,
+  "phase": 15.13129005699198,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 5.866666666666651,
+  "behavior": "observe",
+  "position": [
+   0.65,
+   0,
+   0.28
+  ],
+  "heading": 2.0527345787525273,
+  "ball": {
+   "position": [
+    1.2348248204538197,
+    0.665,
+    -0.025908367622001216
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 5.4885009013526e-8,
+  "phase": 15.13129005699198,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 6.099999999999984,
+  "behavior": "observe",
+  "position": [
+   0.65,
+   0,
+   0.28
+  ],
+  "heading": 2.0527345787525273,
+  "ball": {
+   "position": [
+    1.2348248204538197,
+    0.665,
+    -0.025908367622001216
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 8.487322543621873e-9,
+  "phase": 15.13129005699198,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 6.333333333333316,
+  "behavior": "observe",
+  "position": [
+   0.65,
+   0,
+   0.28
+  ],
+  "heading": 2.0527345787525273,
+  "ball": {
+   "position": [
+    1.2348248204538197,
+    0.665,
+    -0.025908367622001216
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 1.3124648288154536e-9,
+  "phase": 15.13129005699198,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 6.566666666666649,
+  "behavior": "observe",
+  "position": [
+   0.65,
+   0,
+   0.28
+  ],
+  "heading": 2.0527345787525273,
+  "ball": {
+   "position": [
+    1.2348248204538197,
+    0.665,
+    -0.025908367622001216
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 2.029572834099567e-10,
+  "phase": 15.13129005699198,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 6.799999999999981,
+  "behavior": "observe",
+  "position": [
+   0.65,
+   0,
+   0.28
+  ],
+  "heading": 2.0527345787525273,
+  "ball": {
+   "position": [
+    1.2348248204538197,
+    0.665,
+    -0.025908367622001216
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 3.138496208414697e-11,
+  "phase": 15.13129005699198,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 7.033333333333314,
+  "behavior": "observe",
+  "position": [
+   0.65,
+   0,
+   0.28
+  ],
+  "heading": 2.0527345787525273,
+  "ball": {
+   "position": [
+    1.2348248204538197,
+    0.665,
+    -0.025908367622001216
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 4.853316069636653e-12,
+  "phase": 15.13129005699198,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 7.266666666666646,
+  "behavior": "observe",
+  "position": [
+   0.65,
+   0,
+   0.28
+  ],
+  "heading": 2.0527345787525273,
+  "ball": {
+   "position": [
+    1.2348248204538197,
+    0.665,
+    -0.025908367622001216
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 7.505083743176227e-13,
+  "phase": 15.13129005699198,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 7.499999999999979,
+  "behavior": "observe",
+  "position": [
+   0.65,
+   0,
+   0.28
+  ],
+  "heading": 2.0527345787525273,
+  "ball": {
+   "position": [
+    1.2348248204538197,
+    0.665,
+    -0.025908367622001216
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 1.160573125341598e-13,
+  "phase": 15.13129005699198,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 7.733333333333311,
+  "behavior": "observe",
+  "position": [
+   0.65,
+   0,
+   0.28
+  ],
+  "heading": 2.0527345787525273,
+  "ball": {
+   "position": [
+    1.2348248204538197,
+    0.665,
+    -0.025908367622001216
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 1.794690139853296e-14,
+  "phase": 15.13129005699198,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 7.966666666666644,
+  "behavior": "observe",
+  "position": [
+   0.65,
+   0,
+   0.28
+  ],
+  "heading": 2.0527345787525273,
+  "ball": {
+   "position": [
+    1.2348248204538197,
+    0.665,
+    -0.025908367622001216
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 2.7752776863057325e-15,
+  "phase": 15.13129005699198,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 8.199999999999987,
+  "behavior": "observe",
+  "position": [
+   0.65,
+   0,
+   0.28
+  ],
+  "heading": 2.0527345787525273,
+  "ball": {
+   "position": [
+    1.2348248204538197,
+    0.665,
+    -0.025908367622001216
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 4.2916412505259006e-16,
+  "phase": 15.13129005699198,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 8.433333333333332,
+  "behavior": "walk",
+  "position": [
+   0.65,
+   0,
+   0.28
+  ],
+  "heading": 2.0977345787525272,
+  "ball": {
+   "position": [
+    1.2204715542091291,
+    0.665,
+    -0.05190692345629172
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0.12482668095705236,
+  "phase": 15.275290056991981,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 8.666666666666677,
+  "behavior": "walk",
+  "position": [
+   0.65,
+   0,
+   0.28
+  ],
+  "heading": 2.7277345787525262,
+  "ball": {
+   "position": [
+    0.9154154844315436,
+    0.665,
+    -0.32428025006942673
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0.8646647167633857,
+  "phase": 17.29129005699197,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 8.900000000000022,
+  "behavior": "walk",
+  "position": [
+   0.6348754176202831,
+   0,
+   0.27534628234470254
+  ],
+  "heading": 3.3577345787525252,
+  "ball": {
+   "position": [
+    0.49332988851652004,
+    0.665,
+    -0.3692969237706926
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0.9790719866680068,
+  "phase": 19.498496458580963,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 9.133333333333367,
+  "behavior": "walk",
+  "position": [
+   0.577833685622967,
+   0,
+   0.2577949801916822
+  ],
+  "heading": 3.9877345787525242,
+  "ball": {
+   "position": [
+    0.08367283880254556,
+    0.665,
+    -0.179703656914451
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0.9967637283378755,
+  "phase": 22.23562343199337,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 9.366666666666712,
+  "behavior": "walk",
+  "position": [
+   0.4994425128623224,
+   0,
+   0.2336746193422531
+  ],
+  "heading": 4.41389004879851,
+  "ball": {
+   "position": [
+    -0.1313716328941646,
+    0.665,
+    0.03957795910948783
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0.547343246302373,
+  "phase": 24.590349559846995,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 9.600000000000056,
+  "behavior": "walk",
+  "position": [
+   0.41915707612967873,
+   0,
+   0.20897140803990116
+  ],
+  "heading": 4.41389004879851,
+  "ball": {
+   "position": [
+    -0.21165706962680825,
+    0.665,
+    0.014874747807135907
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0.08464020972095432,
+  "phase": 25.605325647929842,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 9.833333333333401,
+  "behavior": "walk",
+  "position": [
+   0.3388716393970351,
+   0,
+   0.18426819673754924
+  ],
+  "heading": 4.41389004879851,
+  "ball": {
+   "position": [
+    -0.2919425063594519,
+    0.665,
+    -0.009828463495216017
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0.013088615142333348,
+  "phase": 26.62030173601269,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 10.066666666666746,
+  "behavior": "walk",
+  "position": [
+   0.2585862026643914,
+   0,
+   0.15956498543519732
+  ],
+  "heading": 4.41389004879851,
+  "ball": {
+   "position": [
+    -0.37222794309209556,
+    0.665,
+    -0.03453167479756794
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0.0020240007309635277,
+  "phase": 27.635277824095535,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.2504495957273639,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 10.300000000000091,
+  "behavior": "walk",
+  "position": [
+   0.17830076593174776,
+   0,
+   0.1348617741328454
+  ],
+  "heading": 4.41389004879851,
+  "ball": {
+   "position": [
+    -0.4525133798247392,
+    0.665,
+    -0.059234886099919865
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0.0003129879604826233,
+  "phase": 28.650253912178382,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 10.533333333333436,
+  "behavior": "walk",
+  "position": [
+   0.09801532919910404,
+   0,
+   0.11015856283049347
+  ],
+  "heading": 4.413890048798511,
+  "ball": {
+   "position": [
+    -0.5327988165573831,
+    0.665,
+    -0.08393809740227134
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0.000048399915035288976,
+  "phase": 29.665230000261232,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.2504495957273639,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 10.766666666666781,
+  "behavior": "faceForPlay",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 4.413890048798511,
+  "ball": {
+   "position": [
+    -0.6308141457564872,
+    0.665,
+    -0.11409666023276481
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0.000007484478865388474,
+  "phase": 30.60770779633816,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.2504495957273639,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 11.000000000000126,
+  "behavior": "faceForPlay",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 4.810556715465178,
+  "ball": {
+   "position": [
+    -0.6568223747130455,
+    0.665,
+    0.14468669164763115
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0.5322659537817361,
+  "phase": 31.877041129671504,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 11.233333333333471,
+  "behavior": "faceForPlay",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 5.207223382131844,
+  "ball": {
+   "position": [
+    -0.5808312590399529,
+    0.665,
+    0.39342470949506064
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0.6145734797663748,
+  "phase": 33.146374463004804,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.2504495957273638,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 11.466666666666816,
+  "behavior": "faceForPlay",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 5.603890048798511,
+  "ball": {
+   "position": [
+    -0.41464162083879774,
+    0.665,
+    0.5934903370738097
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0.6273013727439822,
+  "phase": 34.4157077963381,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.2504495957273638,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 11.700000000000161,
+  "behavior": "faceForPlay",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.000556715465177,
+  "ball": {
+   "position": [
+    -0.18406140276403413,
+    0.665,
+    0.7138149572332102
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1,
+  "reach": 0,
+  "chime": 0,
+  "turn": 0.6292695920254079,
+  "phase": 35.68504112967139,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.2504495957273639,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 11.933333333333506,
+  "behavior": "putdown",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -1.6304197358010783e-16,
+    0.5382894958264839,
+    0.7456693737885242
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.7165313105737894,
+  "reach": 0.2834686894262106,
+  "chime": 0,
+  "turn": 0.36816733088292664,
+  "phase": 36.58945262315747,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.27379095285185456,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 12.16666666666685,
+  "behavior": "putdown",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -1.6545894213836402e-16,
+    0.3177391815863483,
+    0.7555373967970315
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.2231301601484299,
+  "reach": 0.7768698398515699,
+  "chime": 0,
+  "turn": 0.05693275711146706,
+  "phase": 36.58945262315747,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.2963658647149949,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 12.400000000000196,
+  "behavior": "putdown",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -1.662115939395052e-16,
+    0.24905910269659237,
+    0.758610330975544
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.06948345122280163,
+  "reach": 0.9305165487771982,
+  "chime": 0,
+  "turn": 0.008803982755721513,
+  "phase": 36.58945262315747,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.28240869970264365,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 12.63333333333354,
+  "behavior": "putdown",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -1.6644597213686566e-16,
+    0.22767190471161342,
+    0.7595672525856101
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.021637370719493135,
+  "reach": 0.9783626292805069,
+  "chime": 0,
+  "turn": 0.0013614326144663416,
+  "phase": 36.58945262315747,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.2772811614651016,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 12.866666666666886,
+  "behavior": "putdown",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -1.6651895826313902e-16,
+    0.2210118623085912,
+    0.7598652410600183
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.0067379469990854835,
+  "reach": 0.9932620530009145,
+  "chime": 0,
+  "turn": 0.00021052957680182987,
+  "phase": 36.58945262315747,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.2757084066257403,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 13.10000000000023,
+  "behavior": "putdown",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -1.6959949871162761e-16,
+    0.218,
+    0.772442501910385
+   ],
+   "velocity": [
+    -2.8334562423961606e-17,
+    0,
+    0.11568463022844312
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 0.00209821841808091,
+  "reach": 0.9979017815819191,
+  "chime": 0,
+  "turn": 0.000032555928392924043,
+  "phase": 36.58945262315747,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.27554318227731045,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 13.333333333333576,
+  "behavior": "putdown",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -1.7530566908662102e-16,
+    0.218,
+    0.7957397104564172
+   ],
+   "velocity": [
+    -2.0438403995682458e-17,
+    0,
+    0.08344611691269871
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 0.000653391979867383,
+  "reach": 0.9993466080201326,
+  "chime": 0,
+  "turn": 0.000005034392267471587,
+  "phase": 36.58945262315747,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.2774160364060012,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 13.56666666666692,
+  "behavior": "putdown",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -1.7942166754981532e-16,
+    0.218,
+    0.81254454947637
+   ],
+   "velocity": [
+    -1.474271427383927e-17,
+    0,
+    0.060191698880459756
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 0.00020346836901064512,
+  "reach": 0.9997965316309892,
+  "chime": 0,
+  "turn": 7.785096833019946e-7,
+  "phase": 36.58945262315747,
+  "bat": 0,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.28001557000568433,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 13.800000000000265,
+  "behavior": "bat",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -1.8239063661937936e-16,
+    0.218,
+    0.8246662856031911
+   ],
+   "velocity": [
+    -1.0634275758810628e-17,
+    0,
+    0.04341772569125492
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 0.00006336070607455995,
+  "reach": 0.9999366392939254,
+  "chime": 0,
+  "turn": 1.2038738636061046e-7,
+  "phase": 36.58945262315747,
+  "bat": -0.24999999999999997,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.2916805562854847,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 14.03333333333361,
+  "behavior": "bat",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -1.8453222569305144e-16,
+    0.218,
+    0.8334099865427727
+   ],
+   "velocity": [
+    -7.670759862388437e-18,
+    0,
+    0.031318253833387384
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 0.00001973072814112321,
+  "reach": 0.9999802692718589,
+  "chime": 0,
+  "turn": 1.8616496500425436e-8,
+  "phase": 36.58945262315747,
+  "bat": -0.8333333333333333,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.329639667981232,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 14.266666666666955,
+  "behavior": "bat",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -1.8607700559914356e-16,
+    0.218,
+    0.8397170291413721
+   ],
+   "velocity": [
+    -5.533104294166845e-18,
+    0,
+    0.022590612648557957
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 0.000006144212353328249,
+  "reach": 0.9999938557876468,
+  "chime": 0,
+  "turn": 2.8788227108130665e-9,
+  "phase": 36.58945262315747,
+  "bat": -0.487179487179487,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.3099890612800824,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 14.5000000000003,
+  "behavior": "bat",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -1.8719129264309745e-16,
+    0.218,
+    0.844266451247116
+   ],
+   "velocity": [
+    -3.9911617205280285e-18,
+    0,
+    0.01629515433881356
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 0.000001913327535242315,
+  "reach": 0.9999980866724647,
+  "chime": 0,
+  "turn": 4.451761479451141e-10,
+  "phase": 36.58945262315747,
+  "bat": 0.23076923076923328,
+  "batHit": false,
+  "contact": null,
+  "strikeDistance": 0.2803106004832669,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 14.733333333333645,
+  "behavior": "bat",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -2.2799413555330485e-16,
+    0.218,
+    1.0108566997114727
+   ],
+   "velocity": [
+    -1.8005257586602103e-16,
+    0,
+    0.7351204281568394
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 5.958163628790284e-7,
+  "reach": 0.9999994041836371,
+  "chime": 0,
+  "turn": 6.88412669369548e-11,
+  "phase": 36.58945262315747,
+  "bat": 0.9487179487179522,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.3031357968340308,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 14.96666666666699,
+  "behavior": "bat",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -2.642541158196346e-16,
+    0.218,
+    1.11
+   ],
+   "velocity": [
+    -1.2987627022258014e-16,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 1.855391362615994e-7,
+  "reach": 0.9999998144608636,
+  "chime": 0,
+  "turn": 1.0645494048502688e-11,
+  "phase": 36.58945262315747,
+  "bat": 0.5185185185185177,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.39431919165351526,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 15.200000000000335,
+  "behavior": "bat",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -2.904093150589918e-16,
+    0.218,
+    1.11
+   ],
+   "velocity": [
+    -9.368288948823588e-17,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 5.777748519419195e-8,
+  "reach": 0.999999942222515,
+  "chime": 0,
+  "turn": 1.6462007249298775e-12,
+  "phase": 36.58945262315747,
+  "bat": 1.1102230246251565e-15,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.44511685694239,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 15.43333333333368,
+  "behavior": "watchBall",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -3.0927569177033567e-16,
+    0.218,
+    1.11
+   ],
+   "velocity": [
+    -6.757573009930148e-17,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 1.799209515914932e-8,
+  "reach": 0.4345981905149835,
+  "chime": 0,
+  "turn": 2.5456562320288155e-13,
+  "phase": 36.58945262315747,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.642375962256983,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 15.666666666667025,
+  "behavior": "watchBall",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -3.228844648084219e-16,
+    0.218,
+    1.11
+   ],
+   "velocity": [
+    -4.8744005691957957e-17,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 5.602796437537329e-9,
+  "reach": 0.13533527763381645,
+  "chime": 0,
+  "turn": 3.936558618599313e-14,
+  "phase": 36.58945262315747,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.7552776715912795,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 15.90000000000037,
+  "behavior": "watchBall",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -3.3270080137562247e-16,
+    0.218,
+    1.11
+   ],
+   "velocity": [
+    -3.5160228197404116e-17,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 1.7447288735863482e-9,
+  "reach": 0.0421438417645476,
+  "chime": 0,
+  "turn": 6.0874259307660994e-15,
+  "phase": 36.58945262315747,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.791099216639465,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 16.1333333333337,
+  "behavior": "watchBall",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -3.397815619505014e-16,
+    0.218,
+    1.11
+   ],
+   "velocity": [
+    -2.536192151925448e-17,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 5.433141960916737e-10,
+  "reach": 0.0131237281936268,
+  "chime": 0,
+  "turn": 9.413489815058021e-16,
+  "phase": 36.58945262315747,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.8023055996873809,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 16.36666666666702,
+  "behavior": "watchBall",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -3.44889085513445e-16,
+    0.218,
+    1.11
+   ],
+   "velocity": [
+    -1.829416633866765e-17,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 1.6918979226151521e-10,
+  "reach": 0.004086771269274287,
+  "chime": 0,
+  "turn": 1.4556857283526589e-16,
+  "phase": 36.58945262315747,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.8057999783410157,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 16.60000000000034,
+  "behavior": "watchBall",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -3.4857326557717616e-16,
+    0.218,
+    1.11
+   ],
+   "velocity": [
+    -1.3196023880633728e-17,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 5.2686246763676935e-11,
+  "reach": 0.0012726337486535662,
+  "chime": 0,
+  "turn": 2.2510471476157328e-17,
+  "phase": 36.58945262315747,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.8068885835732441,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 16.83333333333366,
+  "behavior": "watchBall",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -3.5123075360923763e-16,
+    0.218,
+    1.11
+   ],
+   "velocity": [
+    -9.518610634374377e-18,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 1.6406667098169045e-11,
+  "reach": 0.00039630225219324054,
+  "chime": 0,
+  "turn": 3.480980243258473e-18,
+  "phase": 36.58945262315747,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.807227621588867,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 17.06666666666698,
+  "behavior": "watchBall",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -3.531476638900554e-16,
+    0.218,
+    1.11
+   ],
+   "velocity": [
+    -6.8660036711356575e-18,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 5.109089028063401e-12,
+  "reach": 0.00012340979897759112,
+  "chime": 0,
+  "turn": 5.382927437477334e-19,
+  "phase": 36.58945262315747,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.8073332032660347,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 17.3000000000003,
+  "behavior": "watchBall",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -3.545303775581407e-16,
+    0.218,
+    1.11
+   ],
+   "velocity": [
+    -4.952614223109967e-18,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 1.5909867946056424e-12,
+  "reach": 0.000038430209264274315,
+  "chime": 0,
+  "turn": 8.324065571260626e-20,
+  "phase": 36.58945262315747,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.8073660821425063,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 17.53333333333362,
+  "behavior": "walk",
+  "position": [
+   -2.076907710924725e-17,
+   0,
+   0.108
+  ],
+  "heading": 6.283185307179585,
+  "ball": {
+   "position": [
+    -3.555277623116382e-16,
+    0.218,
+    1.11
+   ],
+   "velocity": [
+    -3.572440216725673e-18,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 4.954384170457492e-13,
+  "reach": 0.000011967291060607669,
+  "chime": 0,
+  "turn": -1.887036505387397e-15,
+  "phase": 36.92777798585175,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.7842963328954917,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 17.76666666666694,
+  "behavior": "walk",
+  "position": [
+   -1.1769143695240107e-16,
+   0,
+   0.23866666666666667
+  ],
+  "heading": 6.283185307179585,
+  "ball": {
+   "position": [
+    -3.562472000155314e-16,
+    0.218,
+    1.11
+   ],
+   "velocity": [
+    -2.576887382531672e-18,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 1.5428112031919135e-13,
+  "reach": 0.0000037266530177975764,
+  "chime": 0,
+  "turn": -2.9180805033419773e-16,
+  "phase": 38.50662967842504,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.6814864840519858,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 18.00000000000026,
+  "behavior": "walk",
+  "position": [
+   -2.14613796795555e-16,
+   0,
+   0.3693333333333337
+  ],
+  "heading": 6.283185307179585,
+  "ball": {
+   "position": [
+    -3.567661478016974e-16,
+    0.218,
+    1.11
+   ],
+   "velocity": [
+    -1.8587710862624758e-18,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 4.804363825655215e-14,
+  "reach": 0.0000011604917641532303,
+  "chime": 0,
+  "turn": -4.512469048518195e-17,
+  "phase": 40.08548137099834,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.5898055620071911,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 18.23333333333358,
+  "behavior": "pickup",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -3.5714047736951016e-16,
+    0.218,
+    1.11
+   ],
+   "velocity": [
+    -1.3407764633202472e-18,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 1.496094384167705e-14,
+  "reach": 0.44196521561082935,
+  "chime": 0,
+  "turn": 1.1000523795599043e-15,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.39358105180815534,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 18.4666666666669,
+  "behavior": "pickup",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -3.5741049032471347e-16,
+    0.218,
+    1.11
+   ],
+   "velocity": [
+    -9.671344351542706e-19,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 4.658886145103483e-15,
+  "reach": 0.8262261690847246,
+  "chime": 0,
+  "turn": 1.7011019088842184e-16,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.29861590277161043,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 18.70000000000022,
+  "behavior": "pickup",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -3.5760525718858594e-16,
+    0.218,
+    1.11
+   ],
+   "velocity": [
+    -6.976174188983807e-19,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 1.4507921654362778e-15,
+  "reach": 0.945886268820993,
+  "chime": 0,
+  "turn": 2.6305544701128026e-17,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.2810945983207204,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 18.93333333333354,
+  "behavior": "pickup",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -3.5774574723001425e-16,
+    0.218,
+    1.11
+   ],
+   "velocity": [
+    -5.032082877628161e-19,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 4.517813575468977e-16,
+  "reach": 0.9831488096528094,
+  "chime": 0,
+  "turn": 4.067843780605286e-18,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.2772204950130147,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 19.16666666666686,
+  "behavior": "pickup",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -3.8668646107303057e-16,
+    0.2188780891827459,
+    1.1169034830933895
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1.406861712446176e-16,
+  "reach": 0.9947524849990863,
+  "chime": 0,
+  "turn": 6.290443026902814e-19,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.2757977034972401,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 19.40000000000018,
+  "behavior": "pickup",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -4.409872410022671e-16,
+    0.21875892706896308,
+    1.129964859173548
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 4.381012728577512e-17,
+  "reach": 0.9983659069111752,
+  "chime": 0,
+  "turn": 9.72743192926213e-20,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.2751768590503997,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 19.6333333333335,
+  "behavior": "pickup",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -4.409979909234916e-16,
+    0.21822746124964842,
+    1.1299898227628793
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 1.3642614876899267e-17,
+  "reach": 0.9994911381439633,
+  "chime": 0,
+  "turn": 1.5042331920621063e-20,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.27505999834464984,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 19.86666666666682,
+  "behavior": "pickup",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -4.409997073915487e-16,
+    0.2180708321664561,
+    1.1299968307755501
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 4.248354255291687e-18,
+  "reach": 0.9998415387775031,
+  "chime": 0,
+  "turn": 2.326120102978701e-21,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.27502367814858636,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 20.10000000000014,
+  "behavior": "lift",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -4.3823057192849953e-16,
+    0.4707566581623272,
+    1.1186909772634306
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.5654017914929216,
+  "reach": 0.4345488631715275,
+  "chime": 0,
+  "turn": 3.5970717585776035e-22,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.29164836579021763,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 20.33333333333346,
+  "behavior": "lift",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -4.3676477284364097e-16,
+    0.6045119971278035,
+    1.1127063983388008
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.8646647167633872,
+  "reach": 0.13531991694003714,
+  "chime": 0,
+  "turn": 5.56244934205577e-23,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.2554144985719154,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 20.56666666666678,
+  "behavior": "lift",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -4.36308318283005e-16,
+    0.6461638408974425,
+    1.1108427811678996
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9578561564907234,
+  "reach": 0.042139058394983164,
+  "chime": 0,
+  "turn": 8.60167512898649e-24,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.2498274272672548,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 20.8000000000001,
+  "behavior": "lift",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -4.3616617686125237e-16,
+    0.6591343593292953,
+    1.1102624447727385
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.986876271263059,
+  "reach": 0.013122238636923259,
+  "chime": 0,
+  "turn": 1.3301481141629589e-24,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.2499948995349063,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 21.03333333333342,
+  "behavior": "present",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -4.3612191356426687e-16,
+    0.663173420584818,
+    1.1100817261483304
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.995913228561536,
+  "reach": 0.004086307416514601,
+  "chime": 0,
+  "turn": 2.0569179596762415e-25,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.25028121642468587,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 21.26666666666674,
+  "behavior": "present",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -4.3610812983088443e-16,
+    0.6644311972813763,
+    1.1100254497860682
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9987273661986602,
+  "reach": 0.0012724893034087787,
+  "chime": 0,
+  "turn": 3.180782236045281e-26,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.25039452083289654,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 21.50000000000006,
+  "behavior": "present",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -4.361038375318716e-16,
+    0.6648228729996493,
+    1.1100079251454296
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9996036977314,
+  "reach": 0.0003962572714783345,
+  "chime": 0,
+  "turn": 4.918706448911407e-27,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.250432187816922,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 21.73333333333338,
+  "behavior": "present",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -4.36102500896121e-16,
+    0.6649448420810484,
+    1.110002467915837
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9998765901959132,
+  "reach": 0.00012339579183795544,
+  "chime": 0,
+  "turn": 7.6062022908688835e-28,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.2504441498470421,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 21.9666666666667,
+  "behavior": "present",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -4.3610208466343905e-16,
+    0.6649828236462141,
+    1.110000768516948
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999615697891446,
+  "reach": 0.000038425847395833955,
+  "chime": 0,
+  "turn": 1.176209922070531e-28,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.2504478974371049,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 22.20000000000002,
+  "behavior": "present",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -4.3610195504723997e-16,
+    0.664994651228056,
+    1.1100002393186552
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999880327084439,
+  "reach": 0.000011965932760713047,
+  "chime": 0,
+  "turn": 1.8188706109460122e-29,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.2504490666390541,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 22.43333333333334,
+  "behavior": "present",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -4.361019146843378e-16,
+    0.6649983343751726,
+    1.110000074524601
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.999996273346828,
+  "reach": 0.000003726230038831347,
+  "chime": 0,
+  "turn": 2.812669947163342e-30,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.2504494309447448,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 22.66666666666666,
+  "behavior": "present",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -4.3610190211519984e-16,
+    0.664999481319059,
+    1.110000023207201
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999988395081878,
+  "reach": 0.0000011603600471394987,
+  "chime": 0,
+  "turn": 4.349463993791836e-31,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.25044954441131284,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 22.89999999999998,
+  "behavior": "present",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -4.361018982011298e-16,
+    0.6649998384810828,
+    1.1100000072267973
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999996386191082,
+  "reach": 3.6133985958093463e-7,
+  "chime": 0,
+  "turn": 6.725935637194407e-32,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.25044957974716564,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 23.1333333333333,
+  "behavior": "present",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -4.361018969822758e-16,
+    0.6649999497024884,
+    1.1100000022504481
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999998874648252,
+  "reach": 1.1252239720235116e-7,
+  "chime": 0,
+  "turn": 1.0400870144057303e-32,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.2504495907510577,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 23.36666666666662,
+  "behavior": "present",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -4.361018966027207e-16,
+    0.6649999843371929,
+    1.1100000007007969
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.999999964956184,
+  "reach": 3.5039837251411084e-8,
+  "chime": 0,
+  "turn": 1.6083725088791798e-33,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.25044959417772406,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 23.59999999999994,
+  "behavior": "present",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -4.36101896484526e-16,
+    0.6649999951225514,
+    1.1100000002182304
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999999890872426,
+  "reach": 1.0911518285532233e-8,
+  "chime": 0,
+  "turn": 2.4871593352180743e-34,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.25044959524480087,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 23.83333333333326,
+  "behavior": "present",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -4.361018964477198e-16,
+    0.6649999984811468,
+    1.1100000000679577
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999999966017322,
+  "reach": 3.3978819719178234e-9,
+  "chime": 0,
+  "turn": 3.8461000325560164e-35,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.2504495955770921,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 24.06666666666658,
+  "behavior": "observe",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -4.361018964362582e-16,
+    0.6649999995270243,
+    1.1100000000211625
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999999989417685,
+  "reach": 1.0581114005365017e-9,
+  "chime": 0,
+  "turn": 5.9475423431729515e-36,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.25044959568056857,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 24.2999999999999,
+  "behavior": "observe",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -4.36101896432689e-16,
+    0.6649999998527139,
+    1.1100000000065902
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999999996704635,
+  "reach": 3.29499301387857e-10,
+  "chime": 0,
+  "turn": 9.197176262814744e-37,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.25044959571279163,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 24.53333333333322,
+  "behavior": "observe",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -4.361018964315776e-16,
+    0.6649999999541346,
+    1.1100000000020522
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999999998973812,
+  "reach": 1.026071447297864e-10,
+  "chime": 0,
+  "turn": 1.4222353760352741e-37,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.2504495957228261,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 24.76666666666654,
+  "behavior": "observe",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -4.361018964312315e-16,
+    0.6649999999857173,
+    1.1100000000006391
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999999999680442,
+  "reach": 3.1952195665527236e-11,
+  "chime": 0,
+  "turn": 2.199320103306517e-38,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.25044959572595077,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 24.99999999999986,
+  "behavior": "observe",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -4.3610189643112373e-16,
+    0.6649999999955524,
+    1.110000000000199
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999999999900488,
+  "reach": 9.950016741395226e-12,
+  "chime": 0,
+  "turn": 3.400990439636077e-39,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.2504495957269238,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 25.23333333333318,
+  "behavior": "observe",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -4.3610189643109015e-16,
+    0.664999999998615,
+    1.110000000000062
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999999999969011,
+  "reach": 3.098467291274697e-12,
+  "chime": 0,
+  "turn": 5.259232593339302e-40,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.25044959572722686,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 25.4666666666665,
+  "behavior": "observe",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -4.3610189643107975e-16,
+    0.6649999999995687,
+    1.1100000000000194
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999999999990349,
+  "reach": 9.64872703696872e-13,
+  "chime": 0,
+  "turn": 8.13278601094867e-41,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.2504495957273211,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 25.69999999999982,
+  "behavior": "observe",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -4.3610189643107644e-16,
+    0.6649999999998658,
+    1.110000000000006
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999999999996994,
+  "reach": 3.0046447059840043e-13,
+  "chime": 0,
+  "turn": 1.2576399146835602e-41,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.2504495957273505,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 25.93333333333314,
+  "behavior": "observe",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -4.3610189643107546e-16,
+    0.6649999999999582,
+    1.110000000000002
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999999999999064,
+  "reach": 9.35656048161348e-14,
+  "chime": 0,
+  "turn": 1.9447925383453872e-42,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.2504495957273596,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 26.166666666666462,
+  "behavior": "observe",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -4.361018964310751e-16,
+    0.664999999999987,
+    1.1100000000000008
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999999999999709,
+  "reach": 2.9136630987263604e-14,
+  "chime": 0,
+  "turn": 3.0073934303807096e-43,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.2504495957273625,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 26.399999999999782,
+  "behavior": "observe",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -4.36101896431075e-16,
+    0.6649999999999959,
+    1.1100000000000003
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.999999999999991,
+  "reach": 9.07324082344386e-15,
+  "chime": 0,
+  "turn": 4.650581008909033e-44,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.25044959572736347,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 26.633333333333102,
+  "behavior": "observe",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -4.36101896431075e-16,
+    0.6649999999999988,
+    1.11
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999999999999972,
+  "reach": 2.825436443773959e-15,
+  "chime": 0,
+  "turn": 7.191577763634157e-45,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.2504495957273638,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 26.866666666666422,
+  "behavior": "observe",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -4.36101896431075e-16,
+    0.6649999999999997,
+    1.11
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999999999999992,
+  "reach": 8.798500175570073e-16,
+  "chime": 0,
+  "turn": 1.1120931047393976e-45,
+  "phase": 40.76213209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 27.099999999999742,
+  "behavior": "walk",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 6.373185307179586,
+  "ball": {
+   "position": [
+    0.05931984247068677,
+    0.665,
+    1.1073288037879165
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999999999999993,
+  "reach": 2.739881320285677e-16,
+  "chime": 0,
+  "turn": 0.23407166163535087,
+  "phase": 41.05013209638689,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.2504495957273637,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 27.333333333333062,
+  "behavior": "walk",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 7.003185307179585,
+  "ball": {
+   "position": [
+    0.43519388350117133,
+    0.6649999999999999,
+    0.9461917812329914
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999999999999993,
+  "reach": 8.532078762803448e-17,
+  "chime": 0,
+  "turn": 0.8815581709861947,
+  "phase": 43.066132096386866,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.2504495957273638,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 27.566666666666382,
+  "behavior": "walk",
+  "position": [
+   -2.7444851894362435e-16,
+   0,
+   0.45000000000000007
+  ],
+  "heading": 7.633185307179584,
+  "ball": {
+   "position": [
+    0.6439774161655943,
+    0.665,
+    0.5945444134814091
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999999999999993,
+  "reach": 2.656916833430268e-17,
+  "chime": 0,
+  "turn": 0.9816843611112642,
+  "phase": 45.08213209638684,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.2504495957273638,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 27.799999999999702,
+  "behavior": "walk",
+  "position": [
+   -2.6716138306485945e-16,
+   0,
+   0.4401757885758644
+  ],
+  "heading": 8.263185307179583,
+  "ball": {
+   "position": [
+    0.6055090504859951,
+    0.665,
+    0.1775757318745218
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999999999999993,
+  "reach": 8.273724676031504e-18,
+  "chime": 0,
+  "turn": 0.9971677013881337,
+  "phase": 47.21683852114595,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.25044959572736375,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 28.033333333333022,
+  "behavior": "walk",
+  "position": [
+   -2.2759934923066957e-16,
+   0,
+   0.3868399113228446
+  ],
+  "heading": 8.893185307179582,
+  "ball": {
+   "position": [
+    0.3345585224837175,
+    0.665,
+    -0.182080641156596
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999999999999993,
+  "reach": 2.576464537897973e-18,
+  "chime": 0,
+  "turn": 0.9995620182579742,
+  "phase": 49.87729852172614,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.2504495957273639,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 28.266666666666342,
+  "behavior": "walk",
+  "position": [
+   -1.6804916824112429e-16,
+   0,
+   0.30655685113020503
+  ],
+  "heading": 9.42477796076938,
+  "ball": {
+   "position": [
+    7.443089799005165e-17,
+    0.665,
+    -0.353443148869795
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999999999999993,
+  "reach": 8.023193634030635e-19,
+  "chime": 0,
+  "turn": 0.7479981199993159,
+  "phase": 52.54845913670924,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 28.499999999999662,
+  "behavior": "walk",
+  "position": [
+   -1.0574193691338251e-16,
+   0,
+   0.22255685113020496
+  ],
+  "heading": 9.42477796076938,
+  "ball": {
+   "position": [
+    1.3673812931779343e-16,
+    0.665,
+    -0.4374431488697951
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999999999999993,
+  "reach": 2.498448363728218e-19,
+  "chime": 0,
+  "turn": 0.1156691311627995,
+  "phase": 53.56343522479209,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 28.733333333332983,
+  "behavior": "walk",
+  "position": [
+   -4.3434705585640717e-17,
+   0,
+   0.13855685113020488
+  ],
+  "heading": 9.42477796076938,
+  "ball": {
+   "position": [
+    1.9904536064553523e-16,
+    0.665,
+    -0.5214431488697951
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999999999999993,
+  "reach": 7.780248752491189e-20,
+  "chime": 0,
+  "turn": 0.017886873704935448,
+  "phase": 54.578411312874934,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 28.966666666666303,
+  "behavior": "faceForBed",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 9.22644462743604,
+  "ball": {
+   "position": [
+    0.1300435034747161,
+    0.665,
+    -0.5670615791437641
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999999999999993,
+  "reach": 2.4227945443832848e-20,
+  "chime": 0,
+  "turn": -0.3792676250859144,
+  "phase": 55.648067731577136,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 29.199999999999623,
+  "behavior": "faceForBed",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 8.829777960769361,
+  "ball": {
+   "position": [
+    0.3699357779691815,
+    0.665,
+    -0.46657800923412235
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999999999999993,
+  "reach": 7.544660320036541e-21,
+  "chime": 0,
+  "turn": -0.5909140837379332,
+  "phase": 56.91740106491053,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.2504495957273638,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 29.433333333332943,
+  "behavior": "faceForBed",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 8.433111294102682,
+  "ball": {
+   "position": [
+    0.5523799380865995,
+    0.665,
+    -0.2812151768675347
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999999999999993,
+  "reach": 2.3494315469999203e-21,
+  "chime": 0,
+  "turn": -0.6236427248018771,
+  "phase": 58.18673439824392,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.25044959572736375,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 29.666666666666263,
+  "behavior": "faceForBed",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 8.036444627436003,
+  "ball": {
+   "position": [
+    0.6490438418660407,
+    0.665,
+    -0.039758470830960665
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999999999999993,
+  "reach": 7.316205581024364e-22,
+  "chime": 0,
+  "turn": -0.628703825057061,
+  "phase": 59.45606773157731,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.2504495957273638,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 29.899999999999583,
+  "behavior": "faceForBed",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 7.639777960769336,
+  "ball": {
+   "position": [
+    0.6449163459384112,
+    0.665,
+    0.220295783049412
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999999999999993,
+  "reach": 2.2782900047529607e-22,
+  "chime": 0,
+  "turn": -0.629486464817216,
+  "phase": 60.72540106491061,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 30.133333333332903,
+  "behavior": "faceForBed",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 7.243111294102669,
+  "ball": {
+   "position": [
+    0.5406384179317802,
+    0.665,
+    0.4585632061574682
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999999999999993,
+  "reach": 7.094668524924766e-23,
+  "chime": 0,
+  "turn": -0.6296074908714933,
+  "phase": 61.99473439824391,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.2504495957273639,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 30.366666666666223,
+  "behavior": "faceForBed",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.846444627436003,
+  "ball": {
+   "position": [
+    0.3524035992440963,
+    0.665,
+    0.6380427432014562
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999999999999993,
+  "reach": 2.209302651266997e-23,
+  "chime": 0,
+  "turn": -0.6296262061304919,
+  "phase": 63.2640677315772,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 30.599999999999543,
+  "behavior": "faceForBed",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.449777960769336,
+  "ball": {
+   "position": [
+    0.10944327553120414,
+    0.665,
+    0.7308626348477848
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.9999999999999993,
+  "reach": 6.879839682076114e-24,
+  "chime": 0,
+  "turn": -0.6296291002256641,
+  "phase": 64.53340106491049,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.25044959572736386,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 30.833333333332863,
+  "behavior": "putdown",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -1.6403694615823717e-16,
+    0.44749745220756876,
+    0.7497316576193481
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.5134171190325919,
+  "reach": 0.48658288096740776,
+  "chime": 0,
+  "turn": -0.21343649163797843,
+  "phase": 65.06649755639768,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.2959881737463402,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 31.066666666666183,
+  "behavior": "putdown",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -1.657687798069001e-16,
+    0.2894662464976233,
+    0.7568024050784061
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.159879746079694,
+  "reach": 0.8401202539203059,
+  "chime": 0,
+  "turn": -0.03300544865837853,
+  "phase": 65.06649755639768,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.29140509937575787,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 31.299999999999503,
+  "behavior": "putdown",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -1.6630807838837752e-16,
+    0.2402548195604353,
+    0.7590042586326428
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.049787068367864014,
+  "reach": 0.9502129316321358,
+  "chime": 0,
+  "turn": -0.005103905301201189,
+  "phase": 65.06649755639768,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.2802979049624643,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 31.533333333332823,
+  "behavior": "putdown",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -1.6647601770530216e-16,
+    0.2249302225587572,
+    0.7596899229280198
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.015503853599009352,
+  "reach": 0.9844961464009906,
+  "chime": 0,
+  "turn": -0.0007892590582014938,
+  "phase": 65.06649755639768,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.2766305443475493,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 31.766666666666143,
+  "behavior": "putdown",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -1.665283145500145e-16,
+    0.22015809364724265,
+    0.7599034410001234
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": true
+  },
+  "sleep": 0,
+  "hug": 0.0048279499938314535,
+  "reach": 0.9951720500061686,
+  "chime": 0,
+  "turn": -0.00012204965104005834,
+  "phase": 65.06649755639768,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.27550891344100115,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 31.999999999999464,
+  "behavior": "putdown",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 0.0015034391929775776,
+  "reach": 0.9984965608070224,
+  "chime": 0,
+  "turn": -0.00001887354622567678,
+  "phase": 65.06649755639768,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.275167949304298,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 32.23333333333279,
+  "behavior": "putdown",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 0.000468175811652779,
+  "reach": 0.9995318241883472,
+  "chime": 0,
+  "turn": -0.000002918572434228798,
+  "phase": 65.06649755639768,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.27505724791557984,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 32.46666666666611,
+  "behavior": "putdown",
+  "position": [
+   0,
+   0,
+   0.08
+  ],
+  "heading": 6.283185307179586,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 0.00014579145710750895,
+  "reach": 0.9998542085428924,
+  "chime": 0,
+  "turn": -4.513229761904358e-7,
+  "phase": 65.06649755639768,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.2750228346681415,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 32.69999999999943,
+  "behavior": "walk",
+  "position": [
+   -0.02905305981023583,
+   0,
+   0.08748336389051528
+  ],
+  "heading": 5.788185307179587,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 0.0000453999297624851,
+  "reach": 0.3998042544150851,
+  "chime": 0,
+  "turn": -0.7693068875368376,
+  "phase": 67.01300533209378,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.1716888711468369,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 32.93333333333275,
+  "behavior": "walk",
+  "position": [
+   -0.09804030296229788,
+   0,
+   0.10525280530847064
+  ],
+  "heading": 5.158185307179588,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 0.00001413768449353416,
+  "reach": 0.1245003337596296,
+  "chime": 0,
+  "turn": -0.9643260174452291,
+  "phase": 69.88978943641204,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.3977678696803234,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 33.16666666666607,
+  "behavior": "walk",
+  "position": [
+   -0.17917066103988988,
+   0,
+   0.12615001875269893
+  ],
+  "heading": 4.964484961052763,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 0.000004402520529973956,
+  "reach": 0.0387698053111921,
+  "chime": 0,
+  "turn": -0.2695270847942852,
+  "phase": 71.52192962164446,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.5332645456954759,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 33.39999999999939,
+  "behavior": "walk",
+  "position": [
+   -0.2605155671909677,
+   0,
+   0.1471024945794916
+  ],
+  "heading": 4.964484961052763,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 0.0000013709590863840944,
+  "reach": 0.012073042364446517,
+  "chime": 0,
+  "turn": -0.04167920064160815,
+  "phase": 72.53690570972731,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.5916409208418651,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 33.63333333333271,
+  "behavior": "walk",
+  "position": [
+   -0.3418604733420453,
+   0,
+   0.16805497040628425
+  ],
+  "heading": 4.964484961052764,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 4.269210793550186e-7,
+  "reach": 0.0037595843147461647,
+  "chime": 0,
+  "turn": -0.006445199255017827,
+  "phase": 73.55188179781015,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.6576412088481601,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 33.86666666666603,
+  "behavior": "walk",
+  "position": [
+   -0.42320537949312276,
+   0,
+   0.18900744623307691
+  ],
+  "heading": 4.964484961052764,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 1.3294460046825274e-7,
+  "reach": 0.00117074667619071,
+  "chime": 0,
+  "turn": -0.0009966744274701072,
+  "phase": 74.566857885893,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.7281155142464982,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 34.09999999999935,
+  "behavior": "walk",
+  "position": [
+   -0.5045502856442002,
+   0,
+   0.2099599220598696
+  ],
+  "heading": 4.964484961052764,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 4.1399377187852065e-8,
+  "reach": 0.0003645742893530869,
+  "chime": 0,
+  "turn": -0.0001541240037845995,
+  "phase": 75.58183397397585,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.8014717741494708,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 34.33333333333267,
+  "behavior": "walk",
+  "position": [
+   -0.5858951917952785,
+   0,
+   0.23091239788666257
+  ],
+  "heading": 4.964484961052764,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 1.2891899524353593e-8,
+  "reach": 0.00011352960906092473,
+  "chime": 0,
+  "turn": -0.000023833468470633254,
+  "phase": 76.5968100620587,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.8768340398718752,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 34.56666666666599,
+  "behavior": "walk",
+  "position": [
+   -0.6646188279607594,
+   0,
+   0.24259063014628188
+  ],
+  "heading": 4.784484961052765,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 4.014579074266781e-9,
+  "reach": 0.00003535348627133591,
+  "chime": 0,
+  "turn": -0.41335746605616935,
+  "phase": 77.93079315281972,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 1.0314318332066326,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 34.79999999999931,
+  "behavior": "walk",
+  "position": [
+   -0.6952912097720737,
+   0,
+   0.19338701765729827
+  ],
+  "heading": 4.154484961052766,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 1.2501528663867572e-9,
+  "reach": 0.00001100918960151448,
+  "chime": 0,
+  "turn": -0.9092826166401472,
+  "phase": 80.6473797856561,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 1.3008045232275207,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 35.03333333333263,
+  "behavior": "walk",
+  "position": [
+   -0.7384616447532166,
+   0,
+   0.12413444487504818
+  ],
+  "heading": 3.699023745165734,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 3.8930163297891185e-10,
+  "reach": 0.000003428297134598677,
+  "chime": 0,
+  "turn": -0.5827725259106031,
+  "phase": 83.09090983647388,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 1.4739480496649318,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 35.26666666666595,
+  "behavior": "walk",
+  "position": [
+   -0.7828983106042267,
+   0,
+   0.0528506267390528
+  ],
+  "heading": 3.699023745165734,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 1.2122978358485067e-10,
+  "reach": 0.0000010675827802512064,
+  "chime": 0,
+  "turn": -0.09011893203380192,
+  "phase": 84.10588592455673,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 1.5480087530323798,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 35.49999999999927,
+  "behavior": "walk",
+  "position": [
+   -0.8273349764552367,
+   0,
+   -0.01843319139694261
+  ],
+  "heading": 3.699023745165734,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 3.77513454427915e-11,
+  "reach": 3.324487195659354e-7,
+  "chime": 0,
+  "turn": -0.013935835252739937,
+  "phase": 85.12086201263958,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 1.6230379513646884,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 35.73333333333259,
+  "behavior": "walk",
+  "position": [
+   -0.8717716423062467,
+   0,
+   -0.089717009532938
+  ],
+  "heading": 3.699023745165735,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 1.1755890677998936e-11,
+  "reach": 1.0352560305911238e-7,
+  "chime": 0,
+  "turn": -0.00215501337852704,
+  "phase": 86.13583810072242,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 1.6989071705842345,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 35.96666666666591,
+  "behavior": "walk",
+  "position": [
+   -0.9162083081572567,
+   0.004437208682400494,
+   -0.1610008276689334
+  ],
+  "heading": 3.699023745165735,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 3.6608222571164366e-12,
+  "reach": 3.2238206550310556e-8,
+  "chime": 0,
+  "turn": -0.0003332475289352925,
+  "phase": 87.15081418880527,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 1.7761189018967694,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 36.19999999999923,
+  "behavior": "walk",
+  "position": [
+   -0.9606449740082668,
+   0.05979325031380119,
+   -0.23228464580492877
+  ],
+  "heading": 3.699023745165735,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 1.1399918530443733e-12,
+  "reach": 1.0039081452991414e-8,
+  "chime": 0,
+  "turn": -0.00005153281954043659,
+  "phase": 88.16579027688812,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 1.8615057713267544,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 36.43333333333255,
+  "behavior": "walk",
+  "position": [
+   -1.0050816398592768,
+   0.14196677300555663,
+   -0.3035684639409241
+  ],
+  "heading": 3.6990237451657357,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 3.549971382743943e-13,
+  "reach": 3.1262023296027714e-9,
+  "chime": 0,
+  "turn": -0.000007968945780072368,
+  "phase": 89.18076636497096,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 1.953439167200097,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 36.66666666666587,
+  "behavior": "walk",
+  "position": [
+   -1.0495183057102868,
+   0.2083726808289849,
+   -0.3748522820769195
+  ],
+  "heading": 3.6990237451657366,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 1.1054725333910265e-13,
+  "reach": 9.735094840476295e-10,
+  "chime": 0,
+  "turn": -0.0000012323039447498465,
+  "phase": 90.19574245305381,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 2.0444586518304426,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 36.89999999999919,
+  "behavior": "walk",
+  "position": [
+   -1.0939549715612968,
+   0.23015115084636997,
+   -0.4461361002129149
+  ],
+  "heading": 3.69902374516574,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 3.442477108470036e-14,
+  "reach": 3.031539918438687e-10,
+  "chime": 0,
+  "turn": -1.9056133775194007e-7,
+  "phase": 91.21071854113666,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 2.1266160603359103,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 37.13333333333251,
+  "behavior": "settle",
+  "position": [
+   -1.14,
+   0.23693303662171106,
+   -0.52
+  ],
+  "heading": 3.7723570784990836,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 1.0719984698297719e-14,
+  "reach": 9.440313040276041e-11,
+  "chime": 0,
+  "turn": 0.190725028160743,
+  "phase": 92.24286641986842,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 2.189861680756759,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 37.36666666666583,
+  "behavior": "settle",
+  "position": [
+   -1.14,
+   0.2390449377163728,
+   -0.52
+  ],
+  "heading": 4.2856904118324195,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 3.3382377953650682e-15,
+  "reach": 2.9397439155049776e-11,
+  "chime": 0,
+  "turn": 0.7183066532837197,
+  "phase": 93.8855330865351,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 2.011188327482006,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 37.59999999999915,
+  "behavior": "settle",
+  "position": [
+   -1.14,
+   0.23970259052583925,
+   -0.52
+  ],
+  "heading": 4.7990237451657585,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 1.0395380116702419e-15,
+  "reach": 9.154457327715736e-12,
+  "chime": 0,
+  "turn": 0.7998909602008146,
+  "phase": 95.52819975320179,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 1.7713773664309589,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 37.83333333333247,
+  "behavior": "settle",
+  "position": [
+   -1.14,
+   0.2399073857309236,
+   -0.52
+  ],
+  "heading": 5.312357078499097,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 3.2371548821588436e-16,
+  "reach": 2.8507275250392952e-12,
+  "chime": 0,
+  "turn": 0.8125070158369281,
+  "phase": 97.17086641986847,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 1.519586036703722,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 38.06666666666579,
+  "behavior": "settle",
+  "position": [
+   -1.14,
+   0.23997115961802912,
+   -0.52
+  ],
+  "heading": 5.825690411832436,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0,
+  "hug": 1.0080604666151442e-16,
+  "reach": 8.877257417993194e-13,
+  "chime": 0,
+  "turn": 0.8144579407859535,
+  "phase": 98.81353308653516,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 1.3315115317973194,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 38.29999999999911,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.23999101901207534,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.07995558537067679,
+  "hug": 3.139132792048098e-17,
+  "reach": 2.7644065794828597e-13,
+  "chime": 0,
+  "turn": 0.6240345708055297,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 1.2598839979266927,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 38.53333333333243,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.23999720329140634,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.48658288096740815,
+  "hug": 9.775360717398107e-18,
+  "reach": 8.608451210616887e-14,
+  "chime": 0,
+  "turn": 0.09649962304810623,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 1.1322634105326348,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 38.76666666666575,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.23999912909592752,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.7134952031398102,
+  "hug": 3.0440788423258874e-18,
+  "reach": 2.6806994598976213e-14,
+  "chime": 0,
+  "turn": 0.014922534237816426,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 1.065621804916179,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 38.99999999999907,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.2399997287976641,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.8401202539203063,
+  "hug": 9.479359653504986e-19,
+  "reach": 8.347784541582406e-15,
+  "chime": 0,
+  "turn": 0.00230759479721277,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 1.030171765355446,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 39.23333333333239,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.23999991554671823,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.91078148259074,
+  "hug": 2.9519031567474186e-19,
+  "reach": 2.599527018793204e-15,
+  "chime": 0,
+  "turn": 0.00035684245472387244,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 1.0109950128873526,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 39.46666666666571,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.2399999737009758,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.9502129316321362,
+  "hug": 9.192321596948247e-20,
+  "reach": 8.095010943053071e-16,
+  "chime": 0,
+  "turn": 0.00005518149791599569,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 1.0004944992257934,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 39.69999999999903,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.23999999181039908,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.9722170660458758,
+  "hug": 2.862518580549469e-20,
+  "reach": 2.520812505290676e-16,
+  "chime": 0,
+  "turn": 0.000008533171072957898,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.9946995907899996,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 39.93333333333235,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.23999999744973186,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.9844961464009908,
+  "hug": 8.913975144985432e-21,
+  "reach": 7.84989141031751e-17,
+  "chime": 0,
+  "turn": 0.0000013195547658241126,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.9914863865708317,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 40.16666666666567,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.23999999920583828,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.9913483047968793,
+  "hug": 2.775840598043058e-21,
+  "reach": 2.4444814925523828e-17,
+  "chime": 0,
+  "turn": 2.040536589647392e-7,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.9896997773701691,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 40.39999999999899,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.23999999975269548,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.9951720500061686,
+  "hug": 8.644057113036338e-22,
+  "reach": 7.612194175803802e-18,
+  "chime": 0,
+  "turn": 3.1554503697232786e-8,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.9887048141604473,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 40.63333333333231,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.23999999992298857,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.9973058342214219,
+  "hug": 2.6917872527014264e-22,
+  "reach": 2.3704618074092287e-18,
+  "chime": 0,
+  "turn": 4.879533690453124e-9,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.9881502232269085,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 40.86666666666563,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.2399999999760184,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.9984965608070224,
+  "hug": 8.382312285834427e-23,
+  "reach": 7.381694489936584e-19,
+  "chime": 0,
+  "turn": 7.545626217012923e-10,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.9878409396415699,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 41.09999999999895,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.23999999999253205,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.9991610280907904,
+  "hug": 2.6102790696677832e-23,
+  "reach": 2.298683462118875e-19,
+  "chime": 0,
+  "turn": 1.166842543136238e-10,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.9876684101434784,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 41.33333333333227,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.23999999999767443,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.9995318241883472,
+  "hug": 8.128493176113452e-24,
+  "reach": 7.15817440862987e-20,
+  "chime": 0,
+  "turn": 1.804385058728269e-11,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.9875721518174365,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 41.56666666666559,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.2399999999992758,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.9997387414426984,
+  "hug": 2.5312389806095382e-24,
+  "reach": 2.2290785881903115e-20,
+  "chime": 0,
+  "turn": 2.7902697406034494e-12,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.9875184422685717,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 41.79999999999891,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.23999999999977445,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.9998542085428925,
+  "hug": 7.882359790601107e-25,
+  "reach": 6.941422587214633e-21,
+  "chime": 0,
+  "turn": 4.3148247031121703e-13,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.9874884723152157,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 42.03333333333223,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.23999999999992977,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.9999186432429811,
+  "hug": 2.4545922508479795e-25,
+  "reach": 2.1615813722122456e-21,
+  "chime": 0,
+  "turn": 6.672370039235198e-14,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.9874717486079966,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 42.26666666666555,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.23999999999997812,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.9999546000702374,
+  "hug": 7.643679403098502e-26,
+  "reach": 6.731234080606336e-22,
+  "chime": 0,
+  "turn": 1.0318037232977747e-14,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.9874624163722469,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 42.49999999999887,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.23999999999999314,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.9999746652435771,
+  "hug": 2.3802664086944822e-26,
+  "reach": 2.0961279936246273e-22,
+  "chime": 0,
+  "turn": 1.5955633712622743e-15,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.9874572087129656,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 42.73333333333219,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.23999999999999785,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.9999858623155065,
+  "hug": 7.412226334430836e-27,
+  "reach": 6.527410149523466e-23,
+  "chime": 0,
+  "turn": 2.467351507103566e-16,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.9874543026735776,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 42.96666666666551,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.2399999999999993,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.9999921106751729,
+  "hug": 2.3081911769264444e-27,
+  "reach": 2.0326565643744748e-23,
+  "chime": 0,
+  "turn": 3.81546955091484e-17,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.9874526810069197,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 43.19999999999883,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.2399999999999998,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.99999559747947,
+  "hug": 7.187781739061247e-28,
+  "reach": 6.329758072573818e-24,
+  "chime": 0,
+  "turn": 5.9001758979399584e-18,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.9874517760616286,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 43.43333333333215,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.23999999999999982,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.9999975432388143,
+  "hug": 2.2382984063381476e-28,
+  "reach": 1.971107070398938e-24,
+  "chime": 0,
+  "turn": 9.123929613927766e-19,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.9874512710708804,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 43.66666666666547,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.23999999999999982,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.9999986290409135,
+  "hug": 6.970133398166059e-29,
+  "reach": 6.138090964030877e-25,
+  "chime": 0,
+  "turn": 1.4109086413673427e-19,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.9874509892684591,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 43.89999999999879,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.23999999999999982,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.9999992349566466,
+  "hug": 2.1705220113037221e-29,
+  "reach": 1.911421314880277e-25,
+  "chime": 0,
+  "turn": 2.181804637385929e-20,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.9874508320128551,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 44.13333333333211,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.23999999999999982,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.9999995730789208,
+  "hug": 6.759075518975764e-30,
+  "reach": 5.95222759712798e-26,
+  "chime": 0,
+  "turn": 3.373904827108764e-21,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.9874507442587174,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 44.36666666666543,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.23999999999999982,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.9999997617630335,
+  "hug": 2.104797907291287e-30,
+  "reach": 1.8535428632190935e-26,
+  "chime": 0,
+  "turn": 5.21734787218453e-22,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.9874506952888292,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 44.59999999999875,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.23999999999999982,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.9999998670553997,
+  "hug": 6.554408540192056e-31,
+  "reach": 5.771992232703201e-27,
+  "chime": 0,
+  "turn": 8.068016205043634e-23,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.9874506679619122,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 44.83333333333207,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.23999999999999982,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.9999999258122406,
+  "hug": 2.041063950269179e-31,
+  "reach": 1.7974169896737945e-27,
+  "chime": 0,
+  "turn": 1.2476240243032125e-23,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.9874506527125325,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 45.06666666666539,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.23999999999999982,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.9999999586006227,
+  "hug": 6.355938943296868e-32,
+  "reach": 5.597214453032911e-28,
+  "chime": 0,
+  "turn": 1.9293041392820617e-24,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.9874506442028428,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 45.29999999999871,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.23999999999999982,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.9999999768976926,
+  "hug": 1.9792598779469877e-32,
+  "reach": 1.7429906256158312e-28,
+  "chime": 0,
+  "turn": 2.983442438862719e-25,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.9874506394541369,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 45.53333333333203,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.23999999999999982,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.9999999871081006,
+  "hug": 6.163479069575056e-33,
+  "reach": 5.427729000696915e-29,
+  "chime": 0,
+  "turn": 4.613543611283274e-26,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.9874506368041922,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 45.76666666666535,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.23999999999999982,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.9999999928058669,
+  "hug": 1.9193272527958188e-33,
+  "reach": 1.6902123093517782e-29,
+  "chime": 0,
+  "turn": 7.134303774711478e-27,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.9874506353254299,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 45.99999999999867,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.23999999999999982,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.9999999959854209,
+  "hug": 5.9768469426776625e-34,
+  "reach": 5.263375622322815e-30,
+  "chime": 0,
+  "turn": 1.1032363544885816e-27,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.9874506345002285,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 46.23333333333199,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.23999999999999982,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.9999999977597238,
+  "hug": 1.861209406793932e-34,
+  "reach": 1.6390321374648274e-30,
+  "chime": 0,
+  "turn": 1.706025552457608e-28,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.9874506340397371,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 46.46666666666531,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.23999999999999982,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.9999999987498472,
+  "hug": 5.795866096558068e-35,
+  "reach": 5.103998917061816e-31,
+  "chime": 0,
+  "turn": 2.638168307087283e-29,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.9874506337827667,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 46.69999999999863,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.23999999999999982,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.9999999993023707,
+  "hug": 1.8048513878454982e-35,
+  "reach": 1.589401717629666e-31,
+  "chime": 0,
+  "turn": 4.079617685968232e-30,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.9874506336393684,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 46.93333333333195,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.23999999999999982,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.9999999996106983,
+  "hug": 5.620365408618244e-36,
+  "reach": 4.949448189652773e-32,
+  "chime": 0,
+  "turn": 6.3086499898257455e-31,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.987450633559347,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 47.16666666666527,
+  "behavior": "sleep",
+  "position": [
+   -1.14,
+   0.23999999999999982,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.9999999997827559,
+  "hug": 1.7501999078218073e-36,
+  "reach": 1.541274122856144e-32,
+  "chime": 0,
+  "turn": 9.755586860753278e-32,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.9874506335146922,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 47.39999999999859,
+  "behavior": "waking",
+  "position": [
+   -1.14,
+   0.23999999999999982,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.7165313104525592,
+  "hug": 5.450178937907429e-37,
+  "reach": 4.7995773079354716e-33,
+  "chime": 0,
+  "turn": 1.5085870218064004e-32,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 1.0647565492143871,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 47.63333333333191,
+  "behavior": "waking",
+  "position": [
+   -1.14,
+   0.23999999999999982,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.39984965427719654,
+  "hug": 1.6972032921758122e-37,
+  "reach": 1.4946038471184526e-33,
+  "chime": 0,
+  "turn": 2.332852789736707e-33,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 1.1586758981374996,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 47.86666666666523,
+  "behavior": "waking",
+  "position": [
+   -1.14,
+   0.23999999999999982,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.22313016011067824,
+  "hug": 5.285145768220172e-38,
+  "reach": 4.65424456467847e-34,
+  "chime": 0,
+  "turn": 3.6074830685377216e-34,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 1.2138995715109926,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 48.09999999999855,
+  "behavior": "waking",
+  "position": [
+   -1.14,
+   0.23999999999999982,
+   -0.52
+  ],
+  "heading": 6.265690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.12451447142305626,
+  "hug": 1.6458114310823557e-38,
+  "reach": 1.4493467623278698e-34,
+  "chime": 0,
+  "turn": 5.578549211094939e-35,
+  "phase": 100.22153308653517,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 1.2454637529716426,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 48.33333333333187,
+  "behavior": "walk",
+  "position": [
+   -1.1345975265380326,
+   0.23999999999999982,
+   -0.5113335321547606
+  ],
+  "heading": 6.355690411832441,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.06948345121104556,
+  "hug": 5.125109855945436e-39,
+  "reach": 4.5133125435908325e-35,
+  "chime": 0,
+  "turn": 0.23407166163535087,
+  "phase": 100.63293076445242,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 1.2598839443385044,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 48.56666666666519,
+  "behavior": "walk",
+  "position": [
+   -1.0916742844103058,
+   0.23999999999999982,
+   -0.44247749790819924
+  ],
+  "heading": 6.840616398755526,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.038774207825161756,
+  "hug": 1.595975732057889e-39,
+  "reach": 1.4054600766083795e-35,
+  "chime": 0,
+  "turn": 0.5331464120748478,
+  "phase": 103.16510196061498,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 1.3178708410101105,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 48.79999999999851,
+  "behavior": "walk",
+  "position": [
+   -1.0472376185592958,
+   0.23999999999999982,
+   -0.37119367977220386
+  ],
+  "heading": 6.840616398755526,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.02163737071583223,
+  "hug": 4.96991988252287e-40,
+  "reach": 4.376647989391071e-36,
+  "chime": 0,
+  "turn": 0.08244483591391637,
+  "phase": 104.18007804869782,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 1.2460521228493404,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 49.03333333333183,
+  "behavior": "walk",
+  "position": [
+   -1.0028009527082857,
+   0.23362308196635567,
+   -0.2999098616362085
+  ],
+  "heading": 6.840616398755526,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.012074413321489983,
+  "hug": 1.5476490740148813e-40,
+  "reach": 1.362902293835722e-36,
+  "chime": 0,
+  "turn": 0.012749126346776109,
+  "phase": 105.19505413678067,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 1.1699459659257592,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 49.26666666666515,
+  "behavior": "walk",
+  "position": [
+   -0.9583642868572757,
+   0.17589164247979583,
+   -0.2286260435002131
+  ],
+  "heading": 6.840616398755527,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.006737946997945459,
+  "hug": 4.819429111366763e-41,
+  "reach": 4.244121681810445e-37,
+  "chime": 0,
+  "turn": 0.001971502772786527,
+  "phase": 106.21003022486352,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 1.0721557406680235,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 49.49999999999847,
+  "behavior": "walk",
+  "position": [
+   -0.9139276210062657,
+   0.0928472710521869,
+   -0.1573422253642177
+  ],
+  "heading": 6.840616398755527,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.0037600112351893443,
+  "hug": 1.5007857627074753e-41,
+  "reach": 1.321633174401618e-37,
+  "chime": 0,
+  "turn": 0.0003048697673377525,
+  "phase": 107.22500631294636,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.9649135343982348,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 49.73333333333179,
+  "behavior": "walk",
+  "position": [
+   -0.8694909551552557,
+   0.029474034141271515,
+   -0.08605840722822233
+  ],
+  "heading": 6.840616398755527,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.0020982184177259,
+  "hug": 4.6734952491223654e-42,
+  "reach": 4.1156083134114777e-38,
+  "chime": 0,
+  "turn": 0.000047144531734645154,
+  "phase": 108.23998240102921,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.8657102658193966,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 49.96666666666511,
+  "behavior": "walk",
+  "position": [
+   -0.8250542893042456,
+   0.00917830925336088,
+   -0.014774589092226953
+  ],
+  "heading": 6.840616398755527,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.0011708796205930699,
+  "hug": 1.4553414875262613e-42,
+  "reach": 1.2816136971660552e-38,
+  "chime": 0,
+  "turn": 0.0000072903485704328,
+  "phase": 109.25495848911206,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.7804517640620278,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 50.19999999999843,
+  "behavior": "walk",
+  "position": [
+   -0.7806176234532356,
+   0.0028581550915817633,
+   0.05650922904376843
+  ],
+  "heading": 6.840616398755528,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.0006533919797568309,
+  "hug": 4.531980311123443e-43,
+  "reach": 3.990986371106167e-39,
+  "chime": 0,
+  "turn": 0.0000011273668521557965,
+  "phase": 110.2699345771949,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.7000264739230045,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 50.43333333333175,
+  "behavior": "walk",
+  "position": [
+   -0.7361809576022256,
+   0.0008900387099664837,
+   0.1277930471797638
+  ],
+  "heading": 6.840616398755529,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.00036461568866858255,
+  "hug": 1.411273279601323e-43,
+  "reach": 1.242806022561682e-39,
+  "chime": 0,
+  "turn": 1.7433405497307334e-7,
+  "phase": 111.28491066527775,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.6221792666894287,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 50.66666666666507,
+  "behavior": "walk",
+  "position": [
+   -0.6917442917512155,
+   0.00027716092369235284,
+   0.19907686531575916
+  ],
+  "heading": 6.840616398755532,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.00020346836897621853,
+  "hug": 4.3947504909237977e-44,
+  "reach": 3.870138021261862e-40,
+  "chime": 0,
+  "turn": 2.6958721277032065e-8,
+  "phase": 112.2998867533606,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.5466952001296068,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 50.89999999999839,
+  "behavior": "observe",
+  "position": [
+   -0.66,
+   0.00008630880518094652,
+   0.25
+  ],
+  "heading": 6.840616398755538,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.0001135425009412378,
+  "hug": 1.3685394711739326e-44,
+  "reach": 1.2051734568154061e-40,
+  "chime": 0,
+  "turn": 4.168853963756818e-9,
+  "phase": 112.7348765053961,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.4945597024385993,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 51.13333333333171,
+  "behavior": "observe",
+  "position": [
+   -0.66,
+   0.000026876840185563698,
+   0.25
+  ],
+  "heading": 6.840616398755538,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.00006336070606383932,
+  "hug": 4.2616760337794146e-45,
+  "reach": 3.752948998286178e-41,
+  "chime": 0,
+  "turn": 6.446643421146367e-10,
+  "phase": 112.7348765053961,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.4945489046685412,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 51.36666666666503,
+  "behavior": "observe",
+  "position": [
+   -0.66,
+   0.000008369534682421955,
+   0.25
+  ],
+  "heading": 6.840616398755538,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.00003535750084442768,
+  "hug": 1.3270996561984865e-45,
+  "reach": 1.1686804172533765e-41,
+  "chime": 0,
+  "turn": 9.968977508139455e-11,
+  "phase": 112.7348765053961,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.49455005320117473,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 51.59999999999835,
+  "behavior": "observe",
+  "position": [
+   -0.66,
+   0.000002606300082771238,
+   0.25
+  ],
+  "heading": 6.840616398755538,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.000019730728137784756,
+  "hug": 4.132631113961632e-46,
+  "reach": 3.639308496585588e-42,
+  "chime": 0,
+  "turn": 1.5415853811892406e-11,
+  "phase": 112.7348765053961,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.4945529277532353,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 51.83333333333167,
+  "behavior": "observe",
+  "position": [
+   -0.66,
+   8.116102482638467e-7,
+   0.25
+  ],
+  "heading": 6.840616398755538,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.000011010439752517881,
+  "hug": 1.2869146521374285e-46,
+  "reach": 1.1332923986565406e-42,
+  "chime": 0,
+  "turn": 2.383880880016058e-12,
+  "phase": 112.7348765053961,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.49455522738426966,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 52.06666666666499,
+  "behavior": "observe",
+  "position": [
+   -0.66,
+   2.5273804787148905e-7,
+   0.25
+  ],
+  "heading": 6.840616398755538,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.000006144212352288634,
+  "hug": 4.0074937157852857e-47,
+  "reach": 3.5291090657955437e-43,
+  "chime": 0,
+  "turn": 3.686392021778337e-13,
+  "phase": 112.7348765053961,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.4945567272481139,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 52.29999999999831,
+  "behavior": "observe",
+  "position": [
+   -0.66,
+   7.870344291306368e-8,
+   0.25
+  ],
+  "heading": 6.840616398755538,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.0000034286864356515105,
+  "hug": 1.2479464629130298e-47,
+  "reach": 1.0989759406349672e-43,
+  "chime": 0,
+  "turn": 5.700572646960212e-14,
+  "phase": 112.7348765053961,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.4945576316714681,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 52.53333333333163,
+  "behavior": "observe",
+  "position": [
+   -0.66,
+   2.450850585630654e-8,
+   0.25
+  ],
+  "heading": 6.840616398755538,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.0000019133275349185735,
+  "hug": 3.886145518239368e-48,
+  "reach": 3.4222465091830656e-44,
+  "chime": 0,
+  "turn": 8.815266610628792e-15,
+  "phase": 112.7348765053961,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.49455815737463854,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 52.76666666666495,
+  "behavior": "observe",
+  "position": [
+   -0.66,
+   7.632027736983663e-9,
+   0.25
+  ],
+  "heading": 6.840616398755538,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 0.0000010677040098541307,
+  "hug": 1.2101582429810049e-48,
+  "reach": 1.0656985959900849e-44,
+  "chime": 0,
+  "turn": 1.363177530206628e-15,
+  "phase": 112.7348765053961,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.4945584572759469,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 52.99999999999827,
+  "behavior": "observe",
+  "position": [
+   -0.66,
+   2.376638042302345e-9,
+   0.25
+  ],
+  "heading": 6.840616398755538,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 5.958163627782135e-7,
+  "hug": 3.7684717831111036e-49,
+  "reach": 3.318619785125729e-45,
+  "chime": 0,
+  "turn": 2.1079940754369237e-16,
+  "phase": 112.7348765053961,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.49455862666814115,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 53.23333333333159,
+  "behavior": "observe",
+  "position": [
+   -0.66,
+   7.400927484510287e-10,
+   0.25
+  ],
+  "heading": 6.840616398755538,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 3.324864708551194e-7,
+  "hug": 1.173514262491991e-49,
+  "reach": 1.0334289000349222e-45,
+  "chime": 0,
+  "turn": 3.259765455056769e-17,
+  "phase": 112.7348765053961,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.4945587218291819,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 53.46666666666491,
+  "behavior": "observe",
+  "position": [
+   -0.66,
+   2.3046726786346588e-10,
+   0.25
+  ],
+  "heading": 6.840616398755538,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 1.8553913623020502e-7,
+  "hug": 3.6543612464976773e-50,
+  "reach": 3.2181309115739147e-46,
+  "chime": 0,
+  "turn": 5.0408447280759094e-18,
+  "phase": 112.7348765053961,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.4945587751298925,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 53.699999999998234,
+  "behavior": "observe",
+  "position": [
+   -0.66,
+   7.176825021947247e-11,
+   0.25
+  ],
+  "heading": 6.840616398755538,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 1.0353735893227104e-7,
+  "hug": 1.137979873507945e-50,
+  "reach": 1.002136340843341e-46,
+  "chime": 0,
+  "turn": 7.795074806119195e-19,
+  "phase": 112.7348765053961,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.4945588049350661,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ },
+ {
+  "time": 53.933333333331554,
+  "behavior": "walk",
+  "position": [
+   -0.5935142640190239,
+   2.2348864493053272e-11,
+   0.3143410348202995
+  ],
+  "heading": 7.08497544488504,
+  "ball": {
+   "position": [
+    -1.6653501862251145e-16,
+    0.218,
+    0.7599308124532707
+   ],
+   "velocity": [
+    0,
+    0,
+    0
+   ],
+   "carried": false
+  },
+  "sleep": 5.777748518441554e-8,
+  "hug": 3.5437060136030045e-51,
+  "reach": 3.1206848734059475e-47,
+  "chime": 0,
+  "turn": 0.3672970445382321,
+  "phase": 114.6347603113564,
+  "bat": 0,
+  "batHit": true,
+  "contact": {
+   "before": 0.27807727558665274,
+   "distance": 0.27720100953517024,
+   "time": 14.550000000000303
+  },
+  "strikeDistance": 0.5318398753518925,
+  "muted": true,
+  "quiet": true,
+  "reduced": false,
+  "active": true
+ }
+]

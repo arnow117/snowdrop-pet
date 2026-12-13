@@ -1,0 +1,455 @@
+<div id="saved-snow">
+  <canvas id="snow-scene" width="640" height="360" role="img" aria-label="雪夜的窗前，一只蓝白色仓鼠抱着彩虹球，右边是一棵亮着灯的圣诞树。"></canvas>
+  <div class="snow-copy" aria-live="polite">窗外下雪了。你在做什么？</div>
+  <div class="viz-controls snow-actions">
+    <button type="button" class="btn btn-primary" data-action="meeting">我在开会</button>
+    <button type="button" class="btn" data-action="together">一起看雪</button>
+  </div>
+  <div class="viz-controls snow-finale" hidden>
+    <label class="form-label" for="snow-name">写下名字或短句</label>
+    <input class="form-control" id="snow-name" type="text" maxlength="16" placeholder="HANSEN" autocomplete="off" aria-label="写下名字或短句，最多八个字">
+    <button type="button" class="btn btn-primary" data-action="again">再下一场</button>
+    <button type="button" class="btn" data-action="reset">重新选择</button>
+  </div>
+</div>
+<style>
+  #saved-snow { width: 100%; }
+  #saved-snow canvas { display: block; width: 100%; height: auto; image-rendering: pixelated; }
+  #saved-snow .snow-copy { margin-top: calc(var(--font-size-base) * .7); }
+  #saved-snow .snow-actions, #saved-snow .snow-finale { margin-top: calc(var(--font-size-base) * .5); }
+  #saved-snow .snow-actions[hidden], #saved-snow .snow-finale[hidden] { display: none; }
+  #saved-snow .snow-finale input { width: min(10rem, 100%); }
+</style>
+<script>
+(() => {
+  const root = document.getElementById('saved-snow');
+  const canvas = root.querySelector('#snow-scene');
+  const ctx = canvas.getContext('2d');
+  const caption = root.querySelector('.snow-copy');
+  const actions = root.querySelector('.snow-actions');
+  const finale = root.querySelector('.snow-finale');
+  const input = root.querySelector('#snow-name');
+  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  const validPhases = ['start', 'meeting', 'saved', 'together'];
+  let phase = 'start';
+  let name = 'HANSEN';
+  let phaseStarted = performance.now();
+  let frame = 0;
+
+  function random(seed) {
+    const value = Math.sin(seed * 127.1 + 311.7) * 43758.5453;
+    return value - Math.floor(value);
+  }
+
+  function rect(x, y, w, h, color) {
+    ctx.fillStyle = color;
+    ctx.fillRect(Math.round(x), Math.round(y), Math.round(w), Math.round(h));
+  }
+
+  function ellipse(x, y, rx, ry, color) {
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    ctx.ellipse(x, y, rx, ry, 0, 0, Math.PI * 2);
+    ctx.fill();
+  }
+
+  function polygon(points, color) {
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    ctx.moveTo(points[0][0], points[0][1]);
+    points.slice(1).forEach(point => ctx.lineTo(point[0], point[1]));
+    ctx.closePath();
+    ctx.fill();
+  }
+
+  function glow(x, y, radius, color) {
+    const gradient = ctx.createRadialGradient(x, y, 0, x, y, radius);
+    gradient.addColorStop(0, color);
+    gradient.addColorStop(1, 'rgba(255,220,150,0)');
+    ctx.fillStyle = gradient;
+    ctx.fillRect(x - radius, y - radius, radius * 2, radius * 2);
+  }
+
+  function star(x, y, color, size = 1) {
+    rect(x, y, size, size, color);
+    if (size > 1) {
+      rect(x - size, y + 1, size * 3, 1, color);
+      rect(x + 1, y - size, 1, size * 3, color);
+    }
+  }
+
+  function drawSky(time) {
+    const sky = ctx.createLinearGradient(0, 0, 0, 260);
+    sky.addColorStop(0, '#121635');
+    sky.addColorStop(.55, '#18365a');
+    sky.addColorStop(1, '#477a88');
+    ctx.fillStyle = sky;
+    ctx.fillRect(0, 0, 640, 275);
+    glow(130, 90, 85, 'rgba(164,212,219,.13)');
+    for (let i = 0; i < 85; i++) {
+      const x = 20 + random(i + 10) * 600;
+      const y = 12 + random(i + 200) * 125;
+      const twinkle = .4 + .6 * random(i + Math.floor(time / 1800));
+      star(x, y, `rgba(213,237,235,${twinkle})`, i % 19 === 0 ? 2 : 1);
+    }
+    ctx.fillStyle = '#f1dfae';
+    ctx.beginPath();
+    ctx.arc(87, 67, 17, Math.PI * 1.16, Math.PI * .42, true);
+    ctx.quadraticCurveTo(77, 75, 75, 58);
+    ctx.fill();
+    star(113, 50, '#e8e4c4', 2);
+    polygon([[0, 208], [65, 153], [112, 183], [180, 131], [254, 187], [315, 144], [382, 185], [453, 139], [530, 185], [585, 147], [640, 183], [640, 260], [0, 260]], '#304966');
+    polygon([[0, 222], [78, 177], [128, 203], [190, 157], [252, 206], [333, 166], [404, 215], [475, 165], [554, 209], [605, 174], [640, 196], [640, 260], [0, 260]], '#416c80');
+    polygon([[158, 183], [190, 157], [220, 181], [204, 177], [191, 168], [180, 176]], '#a7c5c9');
+    polygon([[445, 186], [475, 165], [510, 187], [489, 180], [476, 174], [464, 180]], '#a7c5c9');
+  }
+
+  function house(x, y, w, h, seed) {
+    const wall = seed % 2 ? '#63777a' : '#596b70';
+    rect(x, y, w, h, wall);
+    polygon([[x, y], [x + w / 2, y - h * .43], [x + w, y]], seed % 2 ? '#536a73' : '#4a616f');
+    polygon([[x - 5, y], [x + w / 2, y - h * .48], [x + w + 5, y], [x + w + 2, y + 3], [x + w / 2, y - h * .39], [x - 3, y + 3]], '#c5d4cd');
+    glow(x + 8, y + 10, 12, 'rgba(255,202,124,.18)');
+    rect(x + 4, y + 6, 7, 9, '#eecb8c');
+    rect(x + 6, y + 7, 1, 7, '#8b765c');
+    rect(x + 4, y + 10, 7, 1, '#8b765c');
+    if (w > 26) {
+      rect(x + w - 12, y + 7, 7, 8, '#ecc481');
+      rect(x + w - 9, y + 7, 1, 8, '#8b765c');
+    }
+    rect(x + w * .72, y - h * .43, 4, 9, '#718283');
+    rect(x + w * .72 - 1, y - h * .43, 6, 2, '#cbd5c8');
+  }
+
+  function drawVillage() {
+    polygon([[0, 241], [75, 225], [143, 239], [216, 224], [306, 240], [392, 225], [479, 239], [555, 220], [640, 234], [640, 285], [0, 285]], '#9cb8b5');
+    for (let i = 0; i < 24; i++) {
+      const x = i * 29 - 8;
+      const height = 12 + random(i + 920) * 13;
+      polygon([[x, 236], [x + 6, 236 - height], [x + 12, 236]], '#365960');
+    }
+    for (let i = 0; i < 14; i++) {
+      const x = i * 49 - 12;
+      const y = 225 + (i % 3) * 5;
+      house(x, y, 31 + (i % 3) * 4, 27 + (i % 4) * 3, i);
+    }
+    polygon([[0, 257], [72, 247], [155, 257], [237, 247], [327, 257], [401, 249], [496, 259], [564, 247], [640, 255], [640, 285], [0, 285]], '#c5d3c9');
+  }
+
+  function drawWindow() {
+    rect(0, 0, 12, 287, '#503b38');
+    rect(12, 0, 4, 287, '#8e6a51');
+    rect(624, 0, 16, 287, '#503b38');
+    rect(620, 0, 4, 287, '#9b7356');
+    rect(0, 0, 640, 9, '#503b38');
+    rect(0, 9, 640, 4, '#98745c');
+    rect(0, 280, 640, 12, '#523d38');
+    rect(0, 280, 640, 3, '#d1aa79');
+    rect(0, 292, 640, 68, '#62483e');
+    rect(0, 294, 640, 4, '#a17755');
+    glow(78, 299, 100, 'rgba(255,189,105,.22)');
+    for (let i = 0; i < 34; i++) {
+      const x = random(i + 500) * 640;
+      const y = 302 + random(i + 600) * 56;
+      rect(x, y, 15 + random(i + 700) * 55, 1, i % 2 ? '#785744' : '#927052');
+    }
+    rect(0, 354, 640, 6, '#443632');
+  }
+
+  function drawTree(lit, time) {
+    const x = 535;
+    ellipse(x, 311, 54, 9, 'rgba(35,29,34,.3)');
+    rect(x - 8, 250, 16, 57, '#795843');
+    rect(x - 5, 250, 5, 57, '#a68059');
+    polygon([[x, 102], [x - 30, 163], [x - 20, 161], [x - 43, 205], [x - 30, 202], [x - 57, 257], [x + 57, 257], [x + 30, 202], [x + 43, 205], [x + 20, 161], [x + 30, 163]], '#143f3d');
+    polygon([[x, 109], [x - 23, 160], [x - 13, 157], [x - 35, 201], [x - 23, 196], [x - 45, 251], [x + 48, 251], [x + 25, 200], [x + 36, 203], [x + 14, 158], [x + 23, 161]], '#236453');
+    polygon([[x, 112], [x - 22, 156], [x - 11, 154], [x - 33, 196], [x - 20, 192], [x - 44, 245], [x - 29, 240], [x - 14, 244], [x - 1, 239], [x + 12, 245], [x + 27, 240], [x + 44, 245], [x + 20, 195], [x + 31, 198], [x + 11, 156], [x + 21, 158]], '#31725d');
+    ctx.font = '8px monospace';
+    ctx.textAlign = 'center';
+    const glyphs = ['*', '+', '/', '\\', '.', 'x'];
+    for (let row = 0; row < 17; row++) {
+      const y = 129 + row * 7;
+      const half = Math.min(44, 4 + row * 2.5);
+      for (let column = -5; column <= 5; column++) {
+        const px = x + column * 8 + (row % 2) * 3;
+        if (Math.abs(px - x) < half) {
+          ctx.fillStyle = random(row * 20 + column + 30) > .5 ? '#7aa889' : '#4d8a70';
+          ctx.fillText(glyphs[(row + column + 60) % glyphs.length], px, y);
+        }
+      }
+    }
+    const bulbs = [[-6,140],[9,151],[-15,164],[20,175],[-25,187],[3,193],[27,208],[-35,217],[-9,223],[14,231],[38,240]];
+    bulbs.forEach((bulb, index) => {
+      const bx = x + bulb[0];
+      const by = bulb[1];
+      const brightness = lit ? .85 : .45;
+      if (lit) glow(bx, by, 11, `rgba(255,210,126,${brightness * .4})`);
+      rect(bx, by, 3, 3, index % 3 === 0 ? '#efbc7b' : '#f2db9b');
+    });
+    glow(x, 103, lit ? 26 : 16, 'rgba(255,222,129,.4)');
+    star(x, 101, '#ffe4a2', 4);
+    rect(x - 8, 301, 16, 4, '#4a342e');
+  }
+
+  function drawLamp() {
+    glow(75, 230, 72, 'rgba(255,190,105,.19)');
+    ellipse(75, 304, 37, 6, 'rgba(32,25,29,.22)');
+    rect(72, 224, 5, 74, '#ae8057');
+    rect(61, 295, 27, 5, '#b8895e');
+    polygon([[55, 220], [95, 220], [88, 201], [62, 201]], '#f1d3a0');
+    rect(54, 219, 42, 3, '#af805b');
+    rect(115, 282, 22, 19, '#c6d4cc');
+    rect(118, 284, 16, 14, '#e2e1d0');
+    rect(136, 286, 7, 9, '#c6d4cc');
+    rect(137, 288, 4, 5, '#62483e');
+  }
+
+  function drawHamster(sleeping, time) {
+    const bob = reduceMotion.matches ? 0 : Math.sin(time / 1600) * 1.2;
+    ctx.save();
+    ctx.translate(0, bob);
+    ellipse(319, 315, 104, 13, 'rgba(33,29,34,.34)');
+    ellipse(320, 256, 81, 65, '#91aeb8');
+    ellipse(320, 249, 76, 65, '#bad0d0');
+    ellipse(318, 262, 65, 50, '#e1e5dc');
+    ellipse(269, 187, 23, 27, '#91aeb8');
+    ellipse(371, 187, 23, 27, '#91aeb8');
+    ellipse(269, 185, 18, 21, '#d4e0dc');
+    ellipse(371, 185, 18, 21, '#d4e0dc');
+    ellipse(269, 187, 11, 14, '#dca7ad');
+    ellipse(371, 187, 11, 14, '#dca7ad');
+    ellipse(320, 218, 72, 56, '#a8c5ca');
+    ellipse(320, 213, 69, 53, '#d8e8e3');
+    ellipse(319, 197, 50, 31, '#dfede8');
+    ellipse(270, 230, 32, 24, '#e8eee4');
+    ellipse(370, 230, 32, 24, '#e8eee4');
+    ellipse(273, 229, 14, 8, 'rgba(225,153,160,.40)');
+    ellipse(367, 229, 14, 8, 'rgba(225,153,160,.40)');
+    if (sleeping) {
+      rect(286, 215, 19, 3, '#39444c');
+      rect(335, 215, 19, 3, '#39444c');
+      rect(287, 218, 4, 2, '#39444c');
+      rect(349, 218, 4, 2, '#39444c');
+    } else {
+      ellipse(296, 211, 9, 12, '#293942');
+      ellipse(344, 211, 9, 12, '#293942');
+      ellipse(293, 207, 3, 3, '#f7f5e6');
+      ellipse(341, 207, 3, 3, '#f7f5e6');
+      rect(297, 215, 2, 2, '#9ec0c6');
+      rect(345, 215, 2, 2, '#9ec0c6');
+    }
+    ellipse(320, 229, 5, 3, '#ca9397');
+    rect(319, 232, 2, 4, '#a57f80');
+    rect(315, 235, 5, 1, '#a57f80');
+    rect(321, 235, 5, 1, '#a57f80');
+    ellipse(282, 313, 19, 8, '#c69d9e');
+    ellipse(359, 313, 19, 8, '#c69d9e');
+    ellipse(282, 311, 16, 6, '#edc5c1');
+    ellipse(359, 311, 16, 6, '#edc5c1');
+    ctx.strokeStyle = '#a8c5ca';
+    ctx.lineWidth = 5;
+    ctx.beginPath();
+    ctx.moveTo(309, 163);
+    ctx.bezierCurveTo(302, 150, 319, 148, 321, 157);
+    ctx.bezierCurveTo(325, 147, 338, 153, 330, 163);
+    ctx.stroke();
+    ctx.restore();
+  }
+
+  function drawBall(glowing) {
+    ellipse(320, 281, 30, 27, '#809aa0');
+    ctx.save();
+    ctx.beginPath();
+    ctx.ellipse(320, 276, 28, 26, 0, 0, Math.PI * 2);
+    ctx.clip();
+    const colors = ['#ef95a9', '#f3b879', '#f4dc87', '#9cd2a0', '#83c8da', '#b19fd4'];
+    colors.forEach((color, index) => polygon([[280, 225 + index * 12], [380, 265 + index * 12], [380, 277 + index * 12], [280, 237 + index * 12]], color));
+    ellipse(307, 262, 10, 5, 'rgba(255,255,255,.35)');
+    if (glowing) {
+      glow(320, 274, 26, 'rgba(255,250,220,.8)');
+      star(320, 274, '#fff6d4', 3);
+      star(310, 280, '#fff6d4', 1);
+      star(329, 266, '#fff6d4', 1);
+    }
+    ctx.restore();
+    ctx.strokeStyle = '#e4ebe3';
+    ctx.lineWidth = 12;
+    ctx.lineCap = 'round';
+    ctx.beginPath();
+    ctx.moveTo(269, 250);
+    ctx.quadraticCurveTo(269, 277, 295, 279);
+    ctx.moveTo(371, 250);
+    ctx.quadraticCurveTo(371, 277, 345, 279);
+    ctx.stroke();
+    ellipse(293, 273, 13, 8, '#dce7df');
+    ellipse(347, 273, 13, 8, '#dce7df');
+    ellipse(295, 273, 8, 4, '#e9c6c2');
+    ellipse(345, 273, 8, 4, '#e9c6c2');
+  }
+
+  function drawSnow(time, progress) {
+    const gathering = phase === 'meeting';
+    if (gathering && progress >= 1) return;
+    for (let i = 0; i < 75; i++) {
+      const x = 20 + random(i + 1000) * 600;
+      const y = (random(i + 2000) * 250 + time * (0.012 + random(i + 3000) * .015)) % 250 + 14;
+      let px = x + Math.sin(time / 1400 + i) * 4;
+      let py = y;
+      if (gathering) {
+        const eased = progress * progress * (3 - 2 * progress);
+        px = x * (1 - eased) + 320 * eased + Math.sin(eased * Math.PI) * (i % 2 ? 38 : -38);
+        py = y * (1 - eased) + 276 * eased - Math.sin(eased * Math.PI) * 40;
+      }
+      const size = i % 7 === 0 ? 3 : i % 3 === 0 ? 2 : 1;
+      star(px, py, 'rgba(235,249,250,.9)', size);
+    }
+  }
+
+  function textPoints(value) {
+    const buffer = document.createElement('canvas');
+    buffer.width = 480;
+    buffer.height = 70;
+    const brush = buffer.getContext('2d');
+    brush.textAlign = 'center';
+    brush.textBaseline = 'middle';
+    brush.font = 'bold 43px sans-serif';
+    brush.fillStyle = '#fff';
+    brush.fillText(value, 240, 35, 440);
+    const pixels = brush.getImageData(0, 0, 480, 70).data;
+    const points = [];
+    for (let y = 0; y < 70; y += 3) {
+      for (let x = 0; x < 480; x += 3) {
+        if (pixels[(y * 480 + x) * 4 + 3] > 100) points.push([x + 80, y + 29]);
+      }
+    }
+    return points;
+  }
+
+  let points = textPoints(name);
+  function drawMessage(progress, time) {
+    const eased = 1 - Math.pow(1 - progress, 3);
+    ctx.save();
+    if (progress >= .98) {
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.font = 'bold 43px sans-serif';
+      ctx.fillStyle = 'rgba(222,246,237,.48)';
+      ctx.fillText(name, 320, 64, 440);
+    }
+    points.forEach((point, index) => {
+      const spread = Math.sin(progress * Math.PI) * 32;
+      const x = 320 + (point[0] - 320) * eased + (random(index + 50) - .5) * spread;
+      const y = 276 + (point[1] - 276) * eased - Math.sin(progress * Math.PI) * (20 + random(index + 70) * 65);
+      const alpha = .8 + random(index + Math.floor(time / 1000)) * .2;
+      rect(x, y, index % 4 === 0 ? 2 : 1, index % 4 === 0 ? 2 : 1, `rgba(242,255,244,${alpha})`);
+    });
+    ctx.restore();
+  }
+
+  function drawMagic(progress, time) {
+    if (phase === 'start' || progress >= 1) return;
+    const gathering = phase === 'meeting';
+    for (let i = 0; i < 36; i++) {
+      const offset = i / 36;
+      const p = Math.max(0, Math.min(1, progress * 1.5 - offset * .5));
+      const eased = gathering ? p : 1 - p;
+      const side = i % 2 ? 1 : -1;
+      const originX = 320 + side * (75 + random(i + 29) * 155);
+      const originY = 60 + random(i + 30) * 100;
+      const x = originX * (1 - eased) + 320 * eased + side * Math.sin(eased * Math.PI) * 35;
+      const y = originY * (1 - eased) + 276 * eased - Math.sin(eased * Math.PI) * 20;
+      glow(x, y, 6, 'rgba(191,244,255,.32)');
+      star(x, y, 'rgba(242,255,249,.95)', i % 5 === 0 ? 3 : 2);
+    }
+  }
+
+  function render(time) {
+    const elapsed = time - phaseStarted;
+    const progress = reduceMotion.matches ? 1 : Math.min(1, elapsed / 1800);
+    drawSky(time);
+    drawVillage();
+    if (phase !== 'meeting' || progress < 1) drawSnow(time, progress);
+    if (phase === 'saved' || phase === 'together') drawMessage(progress, time);
+    drawWindow();
+    drawLamp();
+    drawTree(phase === 'saved' || phase === 'together', time);
+    drawHamster(phase === 'meeting', time);
+    drawBall(phase === 'meeting');
+    drawMagic(progress, time);
+    if (!reduceMotion.matches && elapsed < 12000) frame = requestAnimationFrame(render);
+  }
+
+  function save() {
+    if (window.openai && typeof window.openai.setWidgetState === 'function') {
+      window.openai.setWidgetState({ modelContent: null, privateContent: { phase, name, input: input.value } }).catch(() => {});
+    }
+  }
+
+  function setPhase(next, shouldSave = true) {
+    phase = validPhases.includes(next) ? next : 'start';
+    phaseStarted = performance.now();
+    const ended = phase === 'saved' || phase === 'together';
+    caption.textContent = {
+      start: '窗外下雪了。你在做什么？',
+      meeting: '它没出声，把雪收进了彩虹球。',
+      saved: '刚才下雪了。我给你留了一场。',
+      together: '快看，雪落在你的名字上了。'
+    }[phase];
+    actions.hidden = ended;
+    finale.hidden = !ended;
+    if (!ended) {
+      actions.innerHTML = phase === 'start'
+        ? '<button type="button" class="btn btn-primary" data-action="meeting">我在开会</button><button type="button" class="btn" data-action="together">一起看雪</button>'
+        : '<button type="button" class="btn btn-primary" data-action="saved">我忙完了</button>';
+    }
+    canvas.setAttribute('aria-label', phase === 'meeting' ? '仓鼠闭上眼睛，雪花收进怀里的彩虹球。' : ended ? `雪花在窗外组成 ${name}，仓鼠抱着彩虹球，圣诞树亮着灯。` : '窗外下着雪，蓝白色仓鼠抱着彩虹球，旁边是圣诞树。');
+    cancelAnimationFrame(frame);
+    render(performance.now());
+    if (shouldSave) save();
+  }
+
+  function restore(saved) {
+    const data = saved && saved.privateContent;
+    if (!data || typeof data !== 'object') return;
+    name = typeof data.name === 'string' && data.name.trim() ? Array.from(data.name.trim()).slice(0, 8).join('') : 'HANSEN';
+    input.value = typeof data.input === 'string' ? Array.from(data.input).slice(0, 8).join('') : '';
+    points = textPoints(name);
+    setPhase(data.phase, false);
+  }
+
+  root.addEventListener('click', event => {
+    const action = event.target.closest('button')?.dataset.action;
+    if (!action) return;
+    if (action === 'again') {
+      name = Array.from(input.value.trim()).slice(0, 8).join('') || 'HANSEN';
+      input.value = name === 'HANSEN' ? '' : name;
+      points = textPoints(name);
+      setPhase(phase);
+    } else if (action === 'reset') {
+      name = 'HANSEN';
+      input.value = '';
+      points = textPoints(name);
+      setPhase('start');
+    } else {
+      setPhase(action);
+    }
+  });
+  function limitInput() {
+    input.value = Array.from(input.value).slice(0, 8).join('');
+  }
+  input.addEventListener('input', event => {
+    if (!event.isComposing) limitInput();
+  });
+  input.addEventListener('compositionend', limitInput);
+  input.addEventListener('keydown', event => {
+    if (event.key === 'Enter' && !event.isComposing && event.keyCode !== 229) {
+      event.preventDefault();
+      root.querySelector('[data-action="again"]').click();
+    }
+  });
+  reduceMotion.addEventListener('change', () => setPhase(phase, false));
+  window.addEventListener('openai:set_globals', event => restore(event.detail?.globals?.widgetState));
+  restore(window.openai?.widgetState);
+  setPhase(phase, false);
+})();
+</script>

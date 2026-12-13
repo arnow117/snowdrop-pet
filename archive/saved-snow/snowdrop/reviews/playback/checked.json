@@ -1,0 +1,26 @@
+[
+  {
+    "name": "companion",
+    "angles": 25,
+    "dragAngle": 12,
+    "roll": true,
+    "greet": true,
+    "sleep": true,
+    "petWake": true,
+    "mutedChime": true,
+    "externalRequests": [],
+    "errors": []
+  },
+  {
+    "name": "companion-lite",
+    "angles": 25,
+    "dragAngle": 12,
+    "roll": true,
+    "greet": true,
+    "sleep": true,
+    "petWake": true,
+    "mutedChime": true,
+    "externalRequests": [],
+    "errors": []
+  }
+]

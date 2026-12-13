@@ -1,0 +1,28 @@
+import * as THREE from 'three';
+import { createPet } from '../index.js';
+import { createWorld } from '../../world/index.js';
+const scene = new THREE.Scene();
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setSize(800, 800);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.NoToneMapping;
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+document.body.appendChild(renderer.domElement);
+const camera = new THREE.PerspectiveCamera(28, 1, 0.1, 100);
+camera.position.set(0, 1.75, 6.25);
+camera.lookAt(0, 1.14, 0.5);
+window.ready = false;
+THREE.DefaultLoadingManager.onLoad = () => { window.ready = true; };
+const world = createWorld({ scene, quality: 'high', renderer });
+const pet = createPet({ quality: 'high' });
+pet.root.position.z = 0.62;
+scene.add(pet.root);
+window.draw = pose => {
+  pet.root.rotation.y = pose.rootYaw || 0;
+  pet.update(pose, 1 / 60);
+  pet.grip.getWorldPosition(world.ball.position);
+  world.update({ time: pose.time || 0, chime: 0 }, 1 / 60);
+  renderer.render(scene, camera);
+};
+window.draw({ hug: 1 });

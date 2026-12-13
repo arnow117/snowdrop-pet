@@ -1,0 +1,1212 @@
+{
+ "camera": {
+  "forward": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "fov": 23.913168,
+  "lens": 85.0,
+  "position": [
+   0.0,
+   -6.0,
+   1.038
+  ],
+  "resolution": 1024,
+  "right": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "sensor": 36.0,
+  "up": [
+   0.0,
+   0.0,
+   1.0
+  ]
+ },
+ "constants": {
+  "arms": {
+   "-1": {
+    "restLength": 0.701232,
+    "shoulder": [
+     -0.47,
+     -0.02,
+     0.76
+    ]
+   },
+   "1": {
+    "restLength": 0.693249,
+    "shoulder": [
+     0.47,
+     -0.02,
+     0.76
+    ]
+   }
+  },
+  "ballCentre": [
+   0.0115,
+   -0.59,
+   0.6081
+  ],
+  "ballRadius": 0.2101,
+  "ballTiltCentre": [
+   0.163,
+   -0.601,
+   0.702
+  ],
+  "characterHeight": 1.7,
+  "eyes": [
+   {
+    "centre": [
+     -0.194555,
+     -0.323607,
+     1.182463
+    ],
+    "normal": [
+     -0.225342,
+     -0.936711,
+     0.267942
+    ],
+    "radius": 0.044,
+    "side": -1
+   },
+   {
+    "centre": [
+     0.21415,
+     -0.315712,
+     1.191498
+    ],
+    "normal": [
+     0.237829,
+     -0.901156,
+     0.362429
+    ],
+    "radius": 0.044,
+    "side": 1
+   }
+  ],
+  "fingerRise": [
+   -0.27,
+   0.0,
+   0.27
+  ],
+  "fingerSweep": [
+   0.5,
+   0.58,
+   0.49
+  ],
+  "furLength": 0.012,
+  "headPivot": [
+   0.0,
+   -0.03,
+   1.03
+  ],
+  "headTiltAngle": 0.24,
+  "headTiltPitch": 0.085,
+  "neckBlendHigh": 1.105,
+  "neckBlendLow": 0.78,
+  "shoulder": {
+   "-1": [
+    -0.47,
+    -0.02,
+    0.76
+   ],
+   "1": [
+    0.47,
+    -0.02,
+    0.76
+   ]
+  }
+ },
+ "meshes": {
+  "arm_-1": {
+   "indexCount": 3264,
+   "offset": 4082592,
+   "vertexCount": 546
+  },
+  "arm_1": {
+   "indexCount": 3264,
+   "offset": 4204752,
+   "vertexCount": 546
+  },
+  "ball": {
+   "indexCount": 11904,
+   "offset": 4435680,
+   "vertexCount": 1986
+  },
+  "body": {
+   "indexCount": 42624,
+   "offset": 0,
+   "vertexCount": 7106
+  },
+  "coat": {
+   "indexCount": 126336,
+   "offset": 511584,
+   "vertexCount": 52640
+  },
+  "curl": {
+   "indexCount": 5976,
+   "offset": 4010304,
+   "vertexCount": 1008
+  },
+  "ear_-1": {
+   "indexCount": 5520,
+   "offset": 3543648,
+   "vertexCount": 922
+  },
+  "ear_1": {
+   "indexCount": 5520,
+   "offset": 3776976,
+   "vertexCount": 922
+  },
+  "eye_-1": {
+   "indexCount": 4104,
+   "offset": 3659328,
+   "vertexCount": 686
+  },
+  "eye_1": {
+   "indexCount": 4104,
+   "offset": 3892656,
+   "vertexCount": 686
+  },
+  "finger_-1_0": {
+   "indexCount": 1452,
+   "offset": 4152192,
+   "vertexCount": 244
+  },
+  "finger_-1_1": {
+   "indexCount": 1452,
+   "offset": 4169712,
+   "vertexCount": 244
+  },
+  "finger_-1_2": {
+   "indexCount": 1452,
+   "offset": 4187232,
+   "vertexCount": 244
+  },
+  "finger_1_0": {
+   "indexCount": 1452,
+   "offset": 4274352,
+   "vertexCount": 244
+  },
+  "finger_1_1": {
+   "indexCount": 1452,
+   "offset": 4291872,
+   "vertexCount": 244
+  },
+  "finger_1_2": {
+   "indexCount": 1452,
+   "offset": 4309392,
+   "vertexCount": 244
+  },
+  "foot_-1": {
+   "indexCount": 2520,
+   "offset": 4326912,
+   "vertexCount": 422
+  },
+  "foot_1": {
+   "indexCount": 2520,
+   "offset": 4381296,
+   "vertexCount": 422
+  },
+  "glint_-1": {
+   "indexCount": 972,
+   "offset": 3760608,
+   "vertexCount": 164
+  },
+  "glint_1": {
+   "indexCount": 972,
+   "offset": 3993936,
+   "vertexCount": 164
+  },
+  "inner_ear_-1": {
+   "indexCount": 4104,
+   "offset": 3609984,
+   "vertexCount": 686
+  },
+  "inner_ear_1": {
+   "indexCount": 4104,
+   "offset": 3843312,
+   "vertexCount": 686
+  },
+  "lid_-1": {
+   "indexCount": 2160,
+   "offset": 3731232,
+   "vertexCount": 432
+  },
+  "lid_1": {
+   "indexCount": 2160,
+   "offset": 3964560,
+   "vertexCount": 432
+  },
+  "paw_-1": {
+   "indexCount": 2520,
+   "offset": 4121856,
+   "vertexCount": 422
+  },
+  "paw_1": {
+   "indexCount": 2520,
+   "offset": 4244016,
+   "vertexCount": 422
+  },
+  "pupil_-1": {
+   "indexCount": 1872,
+   "offset": 3708672,
+   "vertexCount": 314
+  },
+  "pupil_1": {
+   "indexCount": 1872,
+   "offset": 3942000,
+   "vertexCount": 314
+  },
+  "toe_-1_0": {
+   "indexCount": 660,
+   "offset": 4357248,
+   "vertexCount": 112
+  },
+  "toe_-1_1": {
+   "indexCount": 660,
+   "offset": 4365264,
+   "vertexCount": 112
+  },
+  "toe_-1_2": {
+   "indexCount": 660,
+   "offset": 4373280,
+   "vertexCount": 112
+  },
+  "toe_1_0": {
+   "indexCount": 660,
+   "offset": 4411632,
+   "vertexCount": 112
+  },
+  "toe_1_1": {
+   "indexCount": 660,
+   "offset": 4419648,
+   "vertexCount": 112
+  },
+  "toe_1_2": {
+   "indexCount": 660,
+   "offset": 4427664,
+   "vertexCount": 112
+  },
+  "whisker_-1_0": {
+   "indexCount": 96,
+   "offset": 3772368,
+   "vertexCount": 24
+  },
+  "whisker_-1_1": {
+   "indexCount": 96,
+   "offset": 3773904,
+   "vertexCount": 24
+  },
+  "whisker_-1_2": {
+   "indexCount": 96,
+   "offset": 3775440,
+   "vertexCount": 24
+  },
+  "whisker_1_0": {
+   "indexCount": 96,
+   "offset": 4005696,
+   "vertexCount": 24
+  },
+  "whisker_1_1": {
+   "indexCount": 96,
+   "offset": 4007232,
+   "vertexCount": 24
+  },
+  "whisker_1_2": {
+   "indexCount": 96,
+   "offset": 4008768,
+   "vertexCount": 24
+  }
+ },
+ "nodes": [
+  {
+   "group": "body",
+   "material": "skin",
+   "mesh": "body",
+   "name": "body",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "body",
+   "material": "coat",
+   "mesh": "coat",
+   "name": "coat",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "head",
+   "material": "skin",
+   "mesh": "ear_-1",
+   "name": "ear_-1",
+   "position": [
+    -0.41,
+    -0.05,
+    1.443
+   ],
+   "quaternion": [
+    0.984551,
+    0.04718,
+    -0.15343,
+    -0.069943
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "head",
+   "material": "pink",
+   "mesh": "inner_ear_-1",
+   "name": "inner_ear_-1",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "head",
+   "material": "eye",
+   "mesh": "eye_-1",
+   "name": "eye_-1",
+   "position": [
+    -0.194555,
+    -0.323607,
+    1.182463
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "head",
+   "material": "pupil",
+   "mesh": "pupil_-1",
+   "name": "pupil_-1",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "head",
+   "material": "lid",
+   "mesh": "lid_-1",
+   "name": "lid_-1",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "head",
+   "material": "glint",
+   "mesh": "glint_-1",
+   "name": "glint_-1",
+   "position": [
+    -0.218042,
+    -0.359052,
+    1.205802
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "head",
+   "material": "whisker",
+   "mesh": "whisker_-1_0",
+   "name": "whisker_-1_0",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "head",
+   "material": "whisker",
+   "mesh": "whisker_-1_1",
+   "name": "whisker_-1_1",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "head",
+   "material": "whisker",
+   "mesh": "whisker_-1_2",
+   "name": "whisker_-1_2",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "head",
+   "material": "skin",
+   "mesh": "ear_1",
+   "name": "ear_1",
+   "position": [
+    0.41,
+    -0.05,
+    1.443
+   ],
+   "quaternion": [
+    0.984551,
+    0.04718,
+    0.15343,
+    0.069943
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "head",
+   "material": "pink",
+   "mesh": "inner_ear_1",
+   "name": "inner_ear_1",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "head",
+   "material": "eye",
+   "mesh": "eye_1",
+   "name": "eye_1",
+   "position": [
+    0.21415,
+    -0.315712,
+    1.191498
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "head",
+   "material": "pupil",
+   "mesh": "pupil_1",
+   "name": "pupil_1",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "head",
+   "material": "lid",
+   "mesh": "lid_1",
+   "name": "lid_1",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "head",
+   "material": "glint",
+   "mesh": "glint_1",
+   "name": "glint_1",
+   "position": [
+    0.208189,
+    -0.349812,
+    1.218413
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "head",
+   "material": "whisker",
+   "mesh": "whisker_1_0",
+   "name": "whisker_1_0",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "head",
+   "material": "whisker",
+   "mesh": "whisker_1_1",
+   "name": "whisker_1_1",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "head",
+   "material": "whisker",
+   "mesh": "whisker_1_2",
+   "name": "whisker_1_2",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "head",
+   "material": "skin",
+   "mesh": "curl",
+   "name": "curl",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "armR",
+   "material": "arm",
+   "mesh": "arm_-1",
+   "name": "arm_-1",
+   "position": [
+    -0.34325,
+    -0.3275,
+    0.64905
+   ],
+   "quaternion": [
+    0.573483,
+    0.795856,
+    0.157592,
+    0.113559
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.009883
+   ]
+  },
+  {
+   "group": "armR",
+   "material": "cream",
+   "mesh": "paw_-1",
+   "name": "paw_-1",
+   "position": [
+    -0.2165,
+    -0.635,
+    0.5381
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "armR",
+   "material": "pink",
+   "mesh": "finger_-1_0",
+   "name": "finger_-1_0",
+   "position": [
+    -0.159434,
+    -0.683382,
+    0.554194
+   ],
+   "quaternion": [
+    0.520773,
+    0.684477,
+    -0.406026,
+    -0.308918
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "armR",
+   "material": "pink",
+   "mesh": "finger_-1_1",
+   "name": "finger_-1_1",
+   "position": [
+    -0.157549,
+    -0.700756,
+    0.6081
+   ],
+   "quaternion": [
+    0.622098,
+    0.622098,
+    -0.336146,
+    -0.336146
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "armR",
+   "material": "pink",
+   "mesh": "finger_-1_2",
+   "name": "finger_-1_2",
+   "position": [
+    -0.160359,
+    -0.681668,
+    0.662006
+   ],
+   "quaternion": [
+    0.682438,
+    0.519221,
+    -0.311518,
+    -0.409443
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "armL",
+   "material": "arm",
+   "mesh": "arm_1",
+   "name": "arm_1",
+   "position": [
+    0.35475,
+    -0.3275,
+    0.64905
+   ],
+   "quaternion": [
+    0.573711,
+    0.799407,
+    -0.144887,
+    -0.103981
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.000299
+   ]
+  },
+  {
+   "group": "armL",
+   "material": "cream",
+   "mesh": "paw_1",
+   "name": "paw_1",
+   "position": [
+    0.2395,
+    -0.635,
+    0.5381
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "armL",
+   "material": "pink",
+   "mesh": "finger_1_0",
+   "name": "finger_1_0",
+   "position": [
+    0.182434,
+    -0.683382,
+    0.554194
+   ],
+   "quaternion": [
+    0.308918,
+    -0.406026,
+    0.684477,
+    -0.520773
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "armL",
+   "material": "pink",
+   "mesh": "finger_1_1",
+   "name": "finger_1_1",
+   "position": [
+    0.180549,
+    -0.700756,
+    0.6081
+   ],
+   "quaternion": [
+    0.336146,
+    -0.336146,
+    0.622098,
+    -0.622098
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "armL",
+   "material": "pink",
+   "mesh": "finger_1_2",
+   "name": "finger_1_2",
+   "position": [
+    0.183359,
+    -0.681668,
+    0.662006
+   ],
+   "quaternion": [
+    0.409443,
+    -0.311518,
+    0.519221,
+    -0.682438
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "feet",
+   "material": "pink",
+   "mesh": "foot_-1",
+   "name": "foot_-1",
+   "position": [
+    -0.32,
+    -0.175,
+    0.05
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "feet",
+   "material": "pink",
+   "mesh": "toe_-1_0",
+   "name": "toe_-1_0",
+   "position": [
+    -0.262,
+    -0.308,
+    0.036
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "feet",
+   "material": "pink",
+   "mesh": "toe_-1_1",
+   "name": "toe_-1_1",
+   "position": [
+    -0.32,
+    -0.3,
+    0.036
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "feet",
+   "material": "pink",
+   "mesh": "toe_-1_2",
+   "name": "toe_-1_2",
+   "position": [
+    -0.378,
+    -0.292,
+    0.036
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "feet",
+   "material": "pink",
+   "mesh": "foot_1",
+   "name": "foot_1",
+   "position": [
+    0.32,
+    -0.175,
+    0.05
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "feet",
+   "material": "pink",
+   "mesh": "toe_1_0",
+   "name": "toe_1_0",
+   "position": [
+    0.262,
+    -0.308,
+    0.036
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "feet",
+   "material": "pink",
+   "mesh": "toe_1_1",
+   "name": "toe_1_1",
+   "position": [
+    0.32,
+    -0.3,
+    0.036
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "feet",
+   "material": "pink",
+   "mesh": "toe_1_2",
+   "name": "toe_1_2",
+   "position": [
+    0.378,
+    -0.292,
+    0.036
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "group": "ball",
+   "material": "ball",
+   "mesh": "ball",
+   "name": "ball",
+   "position": [
+    0.0115,
+    -0.59,
+    0.6081
+   ],
+   "quaternion": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "textures": {
+  "atlas": "atlas.png",
+  "ball": "ball_stripes.png",
+  "neutral": "neutral.png",
+  "room": "room-clear.png"
+ }
+}

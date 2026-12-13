@@ -1,0 +1,16 @@
+.DS_Store
+node_modules/
+__pycache__/
+*.pyc
+*.blend[0-9]*
+*.zip
+*.log
+.env
+.env.*
+.runtime/
+.build/
+*.pem
+*.key
+
+# Raw QA and frame sequences stay local. Curated evidence is tracked explicitly.
+/evidence/

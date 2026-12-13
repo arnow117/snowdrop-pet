@@ -1,0 +1,20 @@
+{
+  "features": {},
+  "requirements": {
+    "REQ-001": {
+      "created_at": "2026-12-12T07:45:51Z",
+      "depends_on": [],
+      "description": "尝试将离线生成素材与实时三维小屋分层合成，观察推球和中断接球时的跟手性、动作连续性与松鼠的自主选择。",
+      "domain": "pet-interaction",
+      "feature_id": null,
+      "id": "REQ-001",
+      "priority": "P1",
+      "product_context_ref": ".sdlc-v1/context/REQ-001.product.md",
+      "status": "captured",
+      "title": "松鼠小屋实时与拟真分层原型",
+      "updated_at": "2026-12-12T07:45:51Z"
+    }
+  },
+  "state_format": "sdlc-lightweight-state-v1",
+  "state_version": 3
+}

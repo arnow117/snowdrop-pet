@@ -1,0 +1,1212 @@
+{
+  "measurement": "Two 480-square canvas sample sequences aligned to drag down in a 720-square browser viewport. First frame with ball center x < 160. Estimate x via midpoint of 3rd to 97th percentile colored-texture pixels in x44..338 and y294..477. Also measure state.ball.x on the ground or in handoff. Onset time is not input device latency. A1 frame times rounded rAF timestamps, A2 time sampled in rAF via performance.now().",
+  "runs": [
+    {
+      "name": "reviewed",
+      "hash": "bd831d87f24c6ce96b5d42a136a05ef0c702fa613c979b929aafac2d237e280b",
+      "start": 19077.80000000447,
+      "swipeMs": 176,
+      "reofferToApproachMs": 4818,
+      "reofferToCaughtMs": 8970,
+      "crossing": [
+        {
+          "file": "145.jpg",
+          "msAfterDown": 2414,
+          "mode": "handoff",
+          "sampleCenter": 168,
+          "storedX": 169
+        },
+        {
+          "file": "146.jpg",
+          "msAfterDown": 2431,
+          "mode": "handoff",
+          "sampleCenter": 159.5,
+          "storedX": 162
+        },
+        {
+          "file": "147.jpg",
+          "msAfterDown": 2448,
+          "mode": "handoff",
+          "sampleCenter": 151.5,
+          "storedX": 154
+        }
+      ],
+      "storedPositionCrossing": {
+        "file": "147.jpg",
+        "msAfterDown": 2448,
+        "mode": "handoff",
+        "sampleCenter": 151.5,
+        "storedX": 154
+      },
+      "shots": [
+        {
+          "file": "077.jpg",
+          "msAfterDown": -86,
+          "mode": "holding",
+          "sampleCenter": 293.5,
+          "storedX": 240
+        },
+        {
+          "file": "078.jpg",
+          "msAfterDown": -19,
+          "mode": "holding",
+          "sampleCenter": 293.5,
+          "storedX": 240
+        },
+        {
+          "file": "079.jpg",
+          "msAfterDown": 14,
+          "mode": "return-neutral",
+          "sampleCenter": 293.5,
+          "storedX": 240
+        },
+        {
+          "file": "080.jpg",
+          "msAfterDown": 31,
+          "mode": "return-neutral",
+          "sampleCenter": 293.5,
+          "storedX": 240
+        },
+        {
+          "file": "081.jpg",
+          "msAfterDown": 64,
+          "mode": "return-neutral",
+          "sampleCenter": 293.5,
+          "storedX": 240
+        },
+        {
+          "file": "082.jpg",
+          "msAfterDown": 114,
+          "mode": "return-neutral",
+          "sampleCenter": 293.5,
+          "storedX": 240
+        },
+        {
+          "file": "083.jpg",
+          "msAfterDown": 148,
+          "mode": "return-neutral",
+          "sampleCenter": 293.5,
+          "storedX": 240
+        },
+        {
+          "file": "084.jpg",
+          "msAfterDown": 198,
+          "mode": "return-neutral",
+          "sampleCenter": 293.5,
+          "storedX": 240
+        },
+        {
+          "file": "085.jpg",
+          "msAfterDown": 231,
+          "mode": "return-neutral",
+          "sampleCenter": 293.5,
+          "storedX": 240
+        },
+        {
+          "file": "086.jpg",
+          "msAfterDown": 281,
+          "mode": "return-neutral",
+          "sampleCenter": 293.5,
+          "storedX": 240
+        },
+        {
+          "file": "087.jpg",
+          "msAfterDown": 314,
+          "mode": "return-neutral",
+          "sampleCenter": 293.5,
+          "storedX": 240
+        },
+        {
+          "file": "088.jpg",
+          "msAfterDown": 364,
+          "mode": "return-neutral",
+          "sampleCenter": 293.5,
+          "storedX": 240
+        },
+        {
+          "file": "089.jpg",
+          "msAfterDown": 398,
+          "mode": "return-neutral",
+          "sampleCenter": 293.5,
+          "storedX": 240
+        },
+        {
+          "file": "090.jpg",
+          "msAfterDown": 448,
+          "mode": "return-neutral",
+          "sampleCenter": 292,
+          "storedX": 240
+        },
+        {
+          "file": "091.jpg",
+          "msAfterDown": 481,
+          "mode": "return-neutral",
+          "sampleCenter": 289.5,
+          "storedX": 240
+        },
+        {
+          "file": "092.jpg",
+          "msAfterDown": 531,
+          "mode": "return-neutral",
+          "sampleCenter": 286,
+          "storedX": 240
+        },
+        {
+          "file": "093.jpg",
+          "msAfterDown": 564,
+          "mode": "return-neutral",
+          "sampleCenter": 281.5,
+          "storedX": 240
+        },
+        {
+          "file": "094.jpg",
+          "msAfterDown": 614,
+          "mode": "return-neutral",
+          "sampleCenter": 274.5,
+          "storedX": 240
+        },
+        {
+          "file": "095.jpg",
+          "msAfterDown": 648,
+          "mode": "return-neutral",
+          "sampleCenter": 267.5,
+          "storedX": 240
+        },
+        {
+          "file": "096.jpg",
+          "msAfterDown": 698,
+          "mode": "return-neutral",
+          "sampleCenter": 260,
+          "storedX": 240
+        },
+        {
+          "file": "097.jpg",
+          "msAfterDown": 731,
+          "mode": "return-neutral",
+          "sampleCenter": 254,
+          "storedX": 240
+        },
+        {
+          "file": "098.jpg",
+          "msAfterDown": 781,
+          "mode": "return-neutral",
+          "sampleCenter": 250,
+          "storedX": 240
+        },
+        {
+          "file": "099.jpg",
+          "msAfterDown": 814,
+          "mode": "release",
+          "sampleCenter": 244.5,
+          "storedX": 240
+        },
+        {
+          "file": "100.jpg",
+          "msAfterDown": 864,
+          "mode": "release",
+          "sampleCenter": 245,
+          "storedX": 240
+        },
+        {
+          "file": "101.jpg",
+          "msAfterDown": 898,
+          "mode": "release",
+          "sampleCenter": 245,
+          "storedX": 240
+        },
+        {
+          "file": "102.jpg",
+          "msAfterDown": 948,
+          "mode": "release",
+          "sampleCenter": 245,
+          "storedX": 240
+        },
+        {
+          "file": "103.jpg",
+          "msAfterDown": 981,
+          "mode": "release",
+          "sampleCenter": 245,
+          "storedX": 240
+        },
+        {
+          "file": "104.jpg",
+          "msAfterDown": 1031,
+          "mode": "release",
+          "sampleCenter": 245,
+          "storedX": 240
+        },
+        {
+          "file": "105.jpg",
+          "msAfterDown": 1064,
+          "mode": "release",
+          "sampleCenter": 245,
+          "storedX": 240
+        },
+        {
+          "file": "106.jpg",
+          "msAfterDown": 1114,
+          "mode": "release",
+          "sampleCenter": 244.5,
+          "storedX": 240
+        },
+        {
+          "file": "107.jpg",
+          "msAfterDown": 1164,
+          "mode": "release",
+          "sampleCenter": 244.5,
+          "storedX": 240
+        },
+        {
+          "file": "108.jpg",
+          "msAfterDown": 1198,
+          "mode": "release",
+          "sampleCenter": 244.5,
+          "storedX": 240
+        },
+        {
+          "file": "109.jpg",
+          "msAfterDown": 1248,
+          "mode": "release",
+          "sampleCenter": 244,
+          "storedX": 240
+        },
+        {
+          "file": "110.jpg",
+          "msAfterDown": 1281,
+          "mode": "release",
+          "sampleCenter": 244,
+          "storedX": 240
+        },
+        {
+          "file": "111.jpg",
+          "msAfterDown": 1331,
+          "mode": "release",
+          "sampleCenter": 244,
+          "storedX": 240
+        },
+        {
+          "file": "112.jpg",
+          "msAfterDown": 1364,
+          "mode": "release",
+          "sampleCenter": 244,
+          "storedX": 240
+        },
+        {
+          "file": "113.jpg",
+          "msAfterDown": 1398,
+          "mode": "release",
+          "sampleCenter": 243.5,
+          "storedX": 240
+        },
+        {
+          "file": "114.jpg",
+          "msAfterDown": 1448,
+          "mode": "release",
+          "sampleCenter": 243.5,
+          "storedX": 240
+        },
+        {
+          "file": "115.jpg",
+          "msAfterDown": 1481,
+          "mode": "release",
+          "sampleCenter": 243,
+          "storedX": 240
+        },
+        {
+          "file": "116.jpg",
+          "msAfterDown": 1531,
+          "mode": "release",
+          "sampleCenter": 243,
+          "storedX": 240
+        },
+        {
+          "file": "117.jpg",
+          "msAfterDown": 1564,
+          "mode": "release",
+          "sampleCenter": 245.5,
+          "storedX": 240
+        },
+        {
+          "file": "118.jpg",
+          "msAfterDown": 1614,
+          "mode": "release",
+          "sampleCenter": 246,
+          "storedX": 240
+        },
+        {
+          "file": "119.jpg",
+          "msAfterDown": 1664,
+          "mode": "release",
+          "sampleCenter": 245.5,
+          "storedX": 240
+        },
+        {
+          "file": "120.jpg",
+          "msAfterDown": 1698,
+          "mode": "release",
+          "sampleCenter": 246,
+          "storedX": 240
+        },
+        {
+          "file": "121.jpg",
+          "msAfterDown": 1731,
+          "mode": "release",
+          "sampleCenter": 245.5,
+          "storedX": 240
+        },
+        {
+          "file": "122.jpg",
+          "msAfterDown": 1781,
+          "mode": "release",
+          "sampleCenter": 246,
+          "storedX": 240
+        },
+        {
+          "file": "123.jpg",
+          "msAfterDown": 1814,
+          "mode": "release",
+          "sampleCenter": 246,
+          "storedX": 240
+        },
+        {
+          "file": "124.jpg",
+          "msAfterDown": 1864,
+          "mode": "release",
+          "sampleCenter": 246,
+          "storedX": 240
+        },
+        {
+          "file": "125.jpg",
+          "msAfterDown": 1914,
+          "mode": "release",
+          "sampleCenter": 246,
+          "storedX": 240
+        },
+        {
+          "file": "126.jpg",
+          "msAfterDown": 1948,
+          "mode": "release",
+          "sampleCenter": 246.5,
+          "storedX": 240
+        },
+        {
+          "file": "127.jpg",
+          "msAfterDown": 1981,
+          "mode": "blend-release",
+          "sampleCenter": 246.5,
+          "storedX": 240
+        },
+        {
+          "file": "128.jpg",
+          "msAfterDown": 2031,
+          "mode": "blend-release",
+          "sampleCenter": 245.5,
+          "storedX": 240
+        },
+        {
+          "file": "129.jpg",
+          "msAfterDown": 2098,
+          "mode": "blend-release",
+          "sampleCenter": 240.5,
+          "storedX": 240
+        },
+        {
+          "file": "130.jpg",
+          "msAfterDown": 2131,
+          "mode": "blend-release",
+          "sampleCenter": 236,
+          "storedX": 240
+        },
+        {
+          "file": "131.jpg",
+          "msAfterDown": 2181,
+          "mode": "handoff",
+          "sampleCenter": 238,
+          "storedX": 240
+        },
+        {
+          "file": "132.jpg",
+          "msAfterDown": 2198,
+          "mode": "handoff",
+          "sampleCenter": 238,
+          "storedX": 239
+        },
+        {
+          "file": "133.jpg",
+          "msAfterDown": 2214,
+          "mode": "handoff",
+          "sampleCenter": 236,
+          "storedX": 238
+        },
+        {
+          "file": "134.jpg",
+          "msAfterDown": 2231,
+          "mode": "handoff",
+          "sampleCenter": 233.5,
+          "storedX": 235
+        },
+        {
+          "file": "135.jpg",
+          "msAfterDown": 2248,
+          "mode": "handoff",
+          "sampleCenter": 230,
+          "storedX": 232
+        },
+        {
+          "file": "136.jpg",
+          "msAfterDown": 2264,
+          "mode": "handoff",
+          "sampleCenter": 226,
+          "storedX": 228
+        },
+        {
+          "file": "137.jpg",
+          "msAfterDown": 2281,
+          "mode": "handoff",
+          "sampleCenter": 221.5,
+          "storedX": 223
+        },
+        {
+          "file": "138.jpg",
+          "msAfterDown": 2298,
+          "mode": "handoff",
+          "sampleCenter": 216,
+          "storedX": 218
+        },
+        {
+          "file": "139.jpg",
+          "msAfterDown": 2314,
+          "mode": "handoff",
+          "sampleCenter": 210,
+          "storedX": 212
+        },
+        {
+          "file": "140.jpg",
+          "msAfterDown": 2331,
+          "mode": "handoff",
+          "sampleCenter": 204,
+          "storedX": 205
+        },
+        {
+          "file": "141.jpg",
+          "msAfterDown": 2348,
+          "mode": "handoff",
+          "sampleCenter": 197.5,
+          "storedX": 198
+        },
+        {
+          "file": "142.jpg",
+          "msAfterDown": 2364,
+          "mode": "handoff",
+          "sampleCenter": 191.5,
+          "storedX": 191
+        },
+        {
+          "file": "143.jpg",
+          "msAfterDown": 2381,
+          "mode": "handoff",
+          "sampleCenter": 184,
+          "storedX": 184
+        },
+        {
+          "file": "144.jpg",
+          "msAfterDown": 2398,
+          "mode": "handoff",
+          "sampleCenter": 176.5,
+          "storedX": 177
+        },
+        {
+          "file": "145.jpg",
+          "msAfterDown": 2414,
+          "mode": "handoff",
+          "sampleCenter": 168,
+          "storedX": 169
+        },
+        {
+          "file": "146.jpg",
+          "msAfterDown": 2431,
+          "mode": "handoff",
+          "sampleCenter": 159.5,
+          "storedX": 162
+        },
+        {
+          "file": "147.jpg",
+          "msAfterDown": 2448,
+          "mode": "handoff",
+          "sampleCenter": 151.5,
+          "storedX": 154
+        },
+        {
+          "file": "148.jpg",
+          "msAfterDown": 2464,
+          "mode": "handoff",
+          "sampleCenter": 145.5,
+          "storedX": 147
+        },
+        {
+          "file": "149.jpg",
+          "msAfterDown": 2481,
+          "mode": "handoff",
+          "sampleCenter": 139,
+          "storedX": 140
+        },
+        {
+          "file": "150.jpg",
+          "msAfterDown": 2498,
+          "mode": "handoff",
+          "sampleCenter": 133,
+          "storedX": 134
+        },
+        {
+          "file": "151.jpg",
+          "msAfterDown": 2514,
+          "mode": "handoff",
+          "sampleCenter": 126.5,
+          "storedX": 128
+        },
+        {
+          "file": "152.jpg",
+          "msAfterDown": 2531,
+          "mode": "handoff",
+          "sampleCenter": 121.5,
+          "storedX": 123
+        },
+        {
+          "file": "153.jpg",
+          "msAfterDown": 2548,
+          "mode": "handoff",
+          "sampleCenter": 116.5,
+          "storedX": 118
+        },
+        {
+          "file": "154.jpg",
+          "msAfterDown": 2564,
+          "mode": "handoff",
+          "sampleCenter": 112,
+          "storedX": 114
+        },
+        {
+          "file": "155.jpg",
+          "msAfterDown": 2581,
+          "mode": "handoff",
+          "sampleCenter": 109,
+          "storedX": 110
+        },
+        {
+          "file": "156.jpg",
+          "msAfterDown": 2598,
+          "mode": "handoff",
+          "sampleCenter": 106.5,
+          "storedX": 108
+        },
+        {
+          "file": "157.jpg",
+          "msAfterDown": 2614,
+          "mode": "handoff",
+          "sampleCenter": 105,
+          "storedX": 106
+        },
+        {
+          "file": "158.jpg",
+          "msAfterDown": 2631,
+          "mode": "idle",
+          "sampleCenter": 104.5,
+          "storedX": 106
+        },
+        {
+          "file": "159.jpg",
+          "msAfterDown": 2648,
+          "mode": "idle",
+          "sampleCenter": 104.5,
+          "storedX": 106
+        },
+        {
+          "file": "160.jpg",
+          "msAfterDown": 2764,
+          "mode": "idle",
+          "sampleCenter": 104.5,
+          "storedX": 106
+        },
+        {
+          "file": "161.jpg",
+          "msAfterDown": 2881,
+          "mode": "idle",
+          "sampleCenter": 104.5,
+          "storedX": 106
+        }
+      ]
+    },
+    {
+      "name": "a2-release",
+      "hash": "5582a1a9191c643b88ce9ed6d683401f200632848c4bfcb96bccbb3566f883e9",
+      "start": 10641.1,
+      "swipeMs": 168,
+      "reofferToApproachMs": 139,
+      "reofferToCaughtMs": 2154,
+      "crossing": [
+        {
+          "file": "219.jpg",
+          "msAfterDown": 116,
+          "mode": "return-neutral",
+          "sampleCenter": 170,
+          "storedX": 172
+        },
+        {
+          "file": "220.jpg",
+          "msAfterDown": 133,
+          "mode": "return-neutral",
+          "sampleCenter": 153,
+          "storedX": 155
+        },
+        {
+          "file": "221.jpg",
+          "msAfterDown": 150,
+          "mode": "return-neutral",
+          "sampleCenter": 141.5,
+          "storedX": 145
+        }
+      ],
+      "storedPositionCrossing": {
+        "file": "220.jpg",
+        "msAfterDown": 133,
+        "mode": "return-neutral",
+        "sampleCenter": 153,
+        "storedX": 155
+      },
+      "shots": [
+        {
+          "file": "212.jpg",
+          "msAfterDown": -52,
+          "mode": "holding",
+          "sampleCenter": 293.5,
+          "storedX": 240
+        },
+        {
+          "file": "213.jpg",
+          "msAfterDown": 16,
+          "mode": "return-neutral",
+          "sampleCenter": 284.5,
+          "storedX": 286
+        },
+        {
+          "file": "214.jpg",
+          "msAfterDown": 33,
+          "mode": "return-neutral",
+          "sampleCenter": 273,
+          "storedX": 276
+        },
+        {
+          "file": "216.jpg",
+          "msAfterDown": 66,
+          "mode": "return-neutral",
+          "sampleCenter": 235,
+          "storedX": 239
+        },
+        {
+          "file": "217.jpg",
+          "msAfterDown": 83,
+          "mode": "return-neutral",
+          "sampleCenter": 215.5,
+          "storedX": 216
+        },
+        {
+          "file": "218.jpg",
+          "msAfterDown": 99,
+          "mode": "return-neutral",
+          "sampleCenter": 192,
+          "storedX": 193
+        },
+        {
+          "file": "219.jpg",
+          "msAfterDown": 116,
+          "mode": "return-neutral",
+          "sampleCenter": 170,
+          "storedX": 172
+        },
+        {
+          "file": "220.jpg",
+          "msAfterDown": 133,
+          "mode": "return-neutral",
+          "sampleCenter": 153,
+          "storedX": 155
+        },
+        {
+          "file": "221.jpg",
+          "msAfterDown": 150,
+          "mode": "return-neutral",
+          "sampleCenter": 141.5,
+          "storedX": 145
+        },
+        {
+          "file": "222.jpg",
+          "msAfterDown": 166,
+          "mode": "return-neutral",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "223.jpg",
+          "msAfterDown": 183,
+          "mode": "return-neutral",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "224.jpg",
+          "msAfterDown": 216,
+          "mode": "return-neutral",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "225.jpg",
+          "msAfterDown": 266,
+          "mode": "return-neutral",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "226.jpg",
+          "msAfterDown": 298,
+          "mode": "return-neutral",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "227.jpg",
+          "msAfterDown": 332,
+          "mode": "return-neutral",
+          "sampleCenter": 138.5,
+          "storedX": 141
+        },
+        {
+          "file": "228.jpg",
+          "msAfterDown": 365,
+          "mode": "return-neutral",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "229.jpg",
+          "msAfterDown": 399,
+          "mode": "return-neutral",
+          "sampleCenter": 137.5,
+          "storedX": 141
+        },
+        {
+          "file": "230.jpg",
+          "msAfterDown": 433,
+          "mode": "return-neutral",
+          "sampleCenter": 137.5,
+          "storedX": 141
+        },
+        {
+          "file": "231.jpg",
+          "msAfterDown": 466,
+          "mode": "return-neutral",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "232.jpg",
+          "msAfterDown": 516,
+          "mode": "return-neutral",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "233.jpg",
+          "msAfterDown": 564,
+          "mode": "return-neutral",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "234.jpg",
+          "msAfterDown": 581,
+          "mode": "return-neutral",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "235.jpg",
+          "msAfterDown": 616,
+          "mode": "return-neutral",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "236.jpg",
+          "msAfterDown": 648,
+          "mode": "return-neutral",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "237.jpg",
+          "msAfterDown": 683,
+          "mode": "return-neutral",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "238.jpg",
+          "msAfterDown": 729,
+          "mode": "release",
+          "sampleCenter": 138.5,
+          "storedX": 141
+        },
+        {
+          "file": "239.jpg",
+          "msAfterDown": 748,
+          "mode": "release",
+          "sampleCenter": 138.5,
+          "storedX": 141
+        },
+        {
+          "file": "240.jpg",
+          "msAfterDown": 783,
+          "mode": "release",
+          "sampleCenter": 138.5,
+          "storedX": 141
+        },
+        {
+          "file": "241.jpg",
+          "msAfterDown": 816,
+          "mode": "release",
+          "sampleCenter": 138.5,
+          "storedX": 141
+        },
+        {
+          "file": "242.jpg",
+          "msAfterDown": 849,
+          "mode": "release",
+          "sampleCenter": 138.5,
+          "storedX": 141
+        },
+        {
+          "file": "243.jpg",
+          "msAfterDown": 883,
+          "mode": "release",
+          "sampleCenter": 138.5,
+          "storedX": 141
+        },
+        {
+          "file": "244.jpg",
+          "msAfterDown": 916,
+          "mode": "release",
+          "sampleCenter": 138.5,
+          "storedX": 141
+        },
+        {
+          "file": "245.jpg",
+          "msAfterDown": 949,
+          "mode": "release",
+          "sampleCenter": 138.5,
+          "storedX": 141
+        },
+        {
+          "file": "246.jpg",
+          "msAfterDown": 983,
+          "mode": "release",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "247.jpg",
+          "msAfterDown": 1016,
+          "mode": "release",
+          "sampleCenter": 138.5,
+          "storedX": 141
+        },
+        {
+          "file": "248.jpg",
+          "msAfterDown": 1048,
+          "mode": "release",
+          "sampleCenter": 139,
+          "storedX": 141
+        },
+        {
+          "file": "249.jpg",
+          "msAfterDown": 1083,
+          "mode": "release",
+          "sampleCenter": 138.5,
+          "storedX": 141
+        },
+        {
+          "file": "250.jpg",
+          "msAfterDown": 1116,
+          "mode": "release",
+          "sampleCenter": 139,
+          "storedX": 141
+        },
+        {
+          "file": "251.jpg",
+          "msAfterDown": 1148,
+          "mode": "release",
+          "sampleCenter": 138.5,
+          "storedX": 141
+        },
+        {
+          "file": "252.jpg",
+          "msAfterDown": 1183,
+          "mode": "release",
+          "sampleCenter": 138.5,
+          "storedX": 141
+        },
+        {
+          "file": "253.jpg",
+          "msAfterDown": 1216,
+          "mode": "release",
+          "sampleCenter": 139,
+          "storedX": 141
+        },
+        {
+          "file": "254.jpg",
+          "msAfterDown": 1249,
+          "mode": "release",
+          "sampleCenter": 139,
+          "storedX": 141
+        },
+        {
+          "file": "255.jpg",
+          "msAfterDown": 1283,
+          "mode": "release",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "256.jpg",
+          "msAfterDown": 1316,
+          "mode": "release",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "257.jpg",
+          "msAfterDown": 1348,
+          "mode": "release",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "258.jpg",
+          "msAfterDown": 1383,
+          "mode": "release",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "259.jpg",
+          "msAfterDown": 1415,
+          "mode": "release",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "260.jpg",
+          "msAfterDown": 1449,
+          "mode": "release",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "261.jpg",
+          "msAfterDown": 1498,
+          "mode": "release",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "262.jpg",
+          "msAfterDown": 1514,
+          "mode": "release",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "263.jpg",
+          "msAfterDown": 1549,
+          "mode": "release",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "264.jpg",
+          "msAfterDown": 1583,
+          "mode": "release",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "265.jpg",
+          "msAfterDown": 1616,
+          "mode": "release",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "266.jpg",
+          "msAfterDown": 1665,
+          "mode": "idle",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "267.jpg",
+          "msAfterDown": 1749,
+          "mode": "idle",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "268.jpg",
+          "msAfterDown": 1783,
+          "mode": "idle",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "269.jpg",
+          "msAfterDown": 1865,
+          "mode": "idle",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "270.jpg",
+          "msAfterDown": 1899,
+          "mode": "idle",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "271.jpg",
+          "msAfterDown": 1983,
+          "mode": "idle",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "272.jpg",
+          "msAfterDown": 2016,
+          "mode": "idle",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "273.jpg",
+          "msAfterDown": 2098,
+          "mode": "idle",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "274.jpg",
+          "msAfterDown": 2116,
+          "mode": "idle",
+          "sampleCenter": 137.5,
+          "storedX": 141
+        },
+        {
+          "file": "275.jpg",
+          "msAfterDown": 2198,
+          "mode": "idle",
+          "sampleCenter": 137.5,
+          "storedX": 141
+        },
+        {
+          "file": "276.jpg",
+          "msAfterDown": 2233,
+          "mode": "idle",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "277.jpg",
+          "msAfterDown": 2315,
+          "mode": "idle",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "278.jpg",
+          "msAfterDown": 2332,
+          "mode": "idle",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "279.jpg",
+          "msAfterDown": 2416,
+          "mode": "idle",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "280.jpg",
+          "msAfterDown": 2449,
+          "mode": "idle",
+          "sampleCenter": 137.5,
+          "storedX": 141
+        },
+        {
+          "file": "281.jpg",
+          "msAfterDown": 2532,
+          "mode": "idle",
+          "sampleCenter": 137.5,
+          "storedX": 141
+        },
+        {
+          "file": "282.jpg",
+          "msAfterDown": 2566,
+          "mode": "idle",
+          "sampleCenter": 137.5,
+          "storedX": 141
+        },
+        {
+          "file": "283.jpg",
+          "msAfterDown": 2647,
+          "mode": "idle",
+          "sampleCenter": 137.5,
+          "storedX": 141
+        },
+        {
+          "file": "284.jpg",
+          "msAfterDown": 2683,
+          "mode": "idle",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "285.jpg",
+          "msAfterDown": 2766,
+          "mode": "idle",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "286.jpg",
+          "msAfterDown": 2783,
+          "mode": "idle",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "287.jpg",
+          "msAfterDown": 2866,
+          "mode": "idle",
+          "sampleCenter": 138,
+          "storedX": 141
+        },
+        {
+          "file": "288.jpg",
+          "msAfterDown": 2900,
+          "mode": "idle",
+          "sampleCenter": 138,
+          "storedX": 141
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "snowdrop-room-3d",
+  "version": "0.1.0",
+  "private": true,
+  "description": "松鼠小屋 · 离线方屏实时三维桌宠",
+  "type": "module",
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node qa/interactions.cjs && node qa/motion.cjs && node qa/regressions.cjs && node qa/interruptions.cjs && node qa/longlife.cjs && node qa/layout.cjs",
+    "snapshots": "node qa/check.cjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.10",
+    "playwright-core": "1.65.1"
+  }
+}

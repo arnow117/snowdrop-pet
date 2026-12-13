@@ -1,0 +1,15 @@
+<div id="snowdrop-video-smoke">
+  <video muted playsinline autoplay preload="auto" width="600" height="600" src="__VIDEO_DATA__"></video>
+  <button class="btn" type="button">重播</button>
+</div>
+<style>
+  #snowdrop-video-smoke video { display: block; width: min(100%, 600px); height: auto; }
+</style>
+<script>
+  (() => {
+    const root = document.getElementById('snowdrop-video-smoke');
+    const video = root.querySelector('video');
+    root.querySelector('button').addEventListener('click', () => { video.currentTime = 0; video.play().catch(() => {}); });
+    video.play().catch(() => {});
+  })();
+</script>

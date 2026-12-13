@@ -1,0 +1,40 @@
+{
+  "captures": [
+    {
+      "target": 90,
+      "before": 90.17490000002705,
+      "after": 91.17450000002707
+    },
+    {
+      "target": 95,
+      "before": 95.17410000002712,
+      "after": 96
+    }
+  ],
+  "trace": [
+    {
+      "event": "approach",
+      "time": 173.39999999850988
+    },
+    {
+      "event": "contact",
+      "time": 3008,
+      "frame": 96
+    },
+    {
+      "event": "missed",
+      "time": 3025.1999999955297,
+      "reason": "interrupted"
+    },
+    {
+      "event": "drag-start",
+      "time": 3025.1999999955297,
+      "mode": "miss",
+      "frame": 96.0668
+    },
+    {
+      "event": "pointerup",
+      "time": 3066.6999999955297
+    }
+  ]
+}

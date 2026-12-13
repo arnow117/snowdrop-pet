@@ -1,0 +1,20 @@
+const path = require('path');
+const fs = require('fs');
+const nodeModules = process.env.SNOWDROP_NODE_MODULES || path.resolve(__dirname, '../../../../../node_modules');
+const esbuild = require(path.join(nodeModules, 'esbuild'));
+const { chromium } = require(path.join(nodeModules, 'playwright-core'));
+const here = __dirname;
+(async () => {
+  await esbuild.build({entryPoints:[path.join(here,'harness.js')], bundle:true, loader:{'.png':'dataurl'}, outfile:path.join(here,'harness.bundle.js'), nodePaths:[nodeModules]});
+  fs.writeFileSync(path.join(here,'harness.html'), '<!doctype html><html><body><script src="harness.bundle.js"></script></body></html>');
+  const browser = await chromium.launch({executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless:true, args:['--no-sandbox','--enable-unsafe-swiftshader']});
+  const page = await browser.newPage({viewport:{width:800,height:800}});
+  page.on('pageerror', error => console.error(error));
+  await page.goto('file://' + path.join(here,'harness.html'));
+  await page.waitForFunction(() => window.metrics);
+  await page.waitForTimeout(1500);
+  await page.evaluate(() => window.renderAgain());
+  await page.screenshot({path:path.join(here,'first.png')});
+  console.log(await page.evaluate(() => window.metrics));
+  await browser.close();
+})().catch(error => {console.error(error); process.exit(1)});

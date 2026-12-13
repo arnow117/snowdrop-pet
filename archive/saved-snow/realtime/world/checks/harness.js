@@ -1,0 +1,14 @@
+import * as THREE from 'three';
+import { createWorld } from '../index.js';
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(28, 1, 0.1, 100);
+camera.position.set(0, 1.75, 6.25); camera.lookAt(0, 1.14, 0.5);
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setSize(800, 800); renderer.setPixelRatio(1);
+renderer.outputColorSpace = THREE.SRGBColorSpace; renderer.toneMapping = THREE.NoToneMapping;
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+document.body.style.margin = '0'; document.body.appendChild(renderer.domElement);
+const world = createWorld({ scene, renderer, quality: 'high' });
+world.update({time: 1, chime: 0.2}, 0.016); renderer.render(scene, camera);
+window.renderAgain = () => renderer.render(scene, camera);
+window.metrics = {calls: renderer.info.render.calls, triangles: renderer.info.render.triangles, ball: world.ball.position.toArray(), bed: world.bed.position.toArray(), chime: world.chime.position.toArray()};

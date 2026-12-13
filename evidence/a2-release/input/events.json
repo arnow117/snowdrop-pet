@@ -1,0 +1,460 @@
+{
+  "hash": "5582a1a9191c643b88ce9ed6d683401f200632848c4bfcb96bccbb3566f883e9",
+  "errors": [],
+  "runs": [
+    {
+      "c": {
+        "id": "contact",
+        "mode": "nudge",
+        "frame": 96,
+        "x": 245,
+        "y": 424
+      },
+      "s0": {
+        "mode": "nudge",
+        "frame": 96,
+        "x": 0.5,
+        "z": 0.88,
+        "result": "pending",
+        "fatigue": 0.4008799999999991,
+        "t": 12832
+      },
+      "atUp": {
+        "mode": "miss",
+        "frame": 96,
+        "x": 0.19375000000000003,
+        "z": 0.84875,
+        "result": "missed",
+        "fatigue": 0.4008799999999991,
+        "t": 12832
+      },
+      "early": {
+        "mode": "miss",
+        "frame": 94,
+        "x": 0.19375000000000003,
+        "z": 0.84875,
+        "result": "missed",
+        "fatigue": 0.3986399999999991,
+        "t": 12897
+      },
+      "end": {
+        "mode": "miss",
+        "frame": 81,
+        "x": 0.19375000000000003,
+        "z": 0.84875,
+        "result": "missed",
+        "fatigue": 0.38015999999999894,
+        "t": 13437
+      },
+      "trace": [
+        {
+          "event": "approach",
+          "time": 10000
+        },
+        {
+          "event": "contact",
+          "time": 12832,
+          "frame": 96
+        },
+        {
+          "event": "missed",
+          "time": 12832,
+          "reason": "interrupted"
+        },
+        {
+          "event": "drag-start",
+          "time": 12832,
+          "mode": "miss",
+          "frame": 96
+        },
+        {
+          "event": "pointerup",
+          "time": 12832
+        }
+      ]
+    },
+    {
+      "c": {
+        "id": "lift-base",
+        "mode": "lifting",
+        "frame": 99.5,
+        "x": 245,
+        "y": 427
+      },
+      "s0": {
+        "mode": "lifting",
+        "frame": 99,
+        "x": 0.5,
+        "z": 0.88,
+        "result": "caught",
+        "fatigue": 0.38239999999999896,
+        "t": 7010
+      },
+      "atUp": {
+        "mode": "unlift",
+        "frame": 99,
+        "x": 0.20208333333333334,
+        "z": 0.8520833333333333,
+        "result": "missed",
+        "fatigue": 0.38239999999999896,
+        "t": 7010
+      },
+      "early": {
+        "mode": "miss",
+        "frame": 97,
+        "x": 0.20208333333333334,
+        "z": 0.8520833333333333,
+        "result": "missed",
+        "fatigue": 0.38015999999999894,
+        "t": 7075
+      },
+      "end": {
+        "mode": "miss",
+        "frame": 85,
+        "x": 0.20208333333333334,
+        "z": 0.8520833333333333,
+        "result": "missed",
+        "fatigue": 0.3616799999999988,
+        "t": 7615
+      },
+      "trace": [
+        {
+          "event": "approach",
+          "time": 3660
+        },
+        {
+          "event": "contact",
+          "time": 6496,
+          "frame": 96
+        },
+        {
+          "event": "caught",
+          "time": 7008,
+          "frame": 99
+        },
+        {
+          "event": "drag-start",
+          "time": 7010,
+          "mode": "lifting",
+          "frame": 99
+        },
+        {
+          "event": "missed",
+          "time": 7010,
+          "reason": "lifting-interrupted"
+        },
+        {
+          "event": "released-to-pointer",
+          "time": 7010
+        },
+        {
+          "event": "pointerup",
+          "time": 7010
+        }
+      ]
+    },
+    {
+      "c": {
+        "id": "lift-mid",
+        "mode": "lifting",
+        "frame": 109,
+        "x": 244,
+        "y": 380
+      },
+      "s0": {
+        "mode": "lifting",
+        "frame": 109,
+        "x": 0.5,
+        "z": 0.88,
+        "result": "caught",
+        "fatigue": 0.3639199999999988,
+        "t": 11541
+      },
+      "atUp": {
+        "mode": "unlift",
+        "frame": 109,
+        "x": 0.20416666666666666,
+        "z": 0.8611111111111148,
+        "result": "missed",
+        "fatigue": 0.3639199999999988,
+        "t": 11541
+      },
+      "early": {
+        "mode": "unlift",
+        "frame": 107,
+        "x": 0.20416666666666666,
+        "z": 0.8611111111111148,
+        "result": "missed",
+        "fatigue": 0.3616799999999988,
+        "t": 11606
+      },
+      "end": {
+        "mode": "miss",
+        "frame": 94,
+        "x": 0.20416666666666666,
+        "z": 0.8611111111111148,
+        "result": "missed",
+        "fatigue": 0.3426399999999986,
+        "t": 12146
+      },
+      "trace": [
+        {
+          "event": "approach",
+          "time": 7663
+        },
+        {
+          "event": "contact",
+          "time": 10512,
+          "frame": 96
+        },
+        {
+          "event": "caught",
+          "time": 11024,
+          "frame": 99
+        },
+        {
+          "event": "drag-start",
+          "time": 11541,
+          "mode": "lifting",
+          "frame": 109.23999999999978
+        },
+        {
+          "event": "missed",
+          "time": 11541,
+          "reason": "lifting-interrupted"
+        },
+        {
+          "event": "released-to-pointer",
+          "time": 11541
+        },
+        {
+          "event": "pointerup",
+          "time": 11541
+        }
+      ]
+    },
+    {
+      "c": {
+        "id": "tilt-edge",
+        "mode": "holding",
+        "frame": 60,
+        "x": 320,
+        "y": 347
+      },
+      "s0": {
+        "mode": "holding",
+        "frame": 60,
+        "x": 0.5,
+        "z": 0.88,
+        "result": "caught",
+        "fatigue": 0.2278399999999976,
+        "t": 19976
+      },
+      "atUp": {
+        "mode": "return-neutral",
+        "frame": 60,
+        "x": 0.14166666666666666,
+        "z": 0.8518433333333337,
+        "result": "caught",
+        "fatigue": 0.2278399999999976,
+        "t": 19976
+      },
+      "early": {
+        "mode": "return-neutral",
+        "frame": 61,
+        "x": 0.14166666666666666,
+        "z": 0.8518433333333337,
+        "result": "caught",
+        "fatigue": 0.22559999999999758,
+        "t": 20041
+      },
+      "end": {
+        "mode": "return-neutral",
+        "frame": 77,
+        "x": 0.14166666666666666,
+        "z": 0.8518433333333337,
+        "result": "caught",
+        "fatigue": 0.2065599999999974,
+        "t": 20581
+      },
+      "trace": [
+        {
+          "event": "approach",
+          "time": 12194
+        },
+        {
+          "event": "contact",
+          "time": 15056,
+          "frame": 96
+        },
+        {
+          "event": "caught",
+          "time": 15568,
+          "frame": 99
+        },
+        {
+          "event": "drag-start",
+          "time": 19976,
+          "mode": "holding",
+          "frame": 60.1919999999997
+        },
+        {
+          "event": "released-to-pointer",
+          "time": 19976
+        },
+        {
+          "event": "pointerup",
+          "time": 19976
+        }
+      ]
+    },
+    {
+      "c": {
+        "id": "tilt-reverse",
+        "mode": "holding",
+        "frame": 60,
+        "x": 284,
+        "y": 348,
+        "reverse": true
+      },
+      "s0": {
+        "mode": "holding",
+        "frame": 60,
+        "x": 0.5,
+        "z": 0.88,
+        "result": "caught",
+        "fatigue": 0.2278399999999976,
+        "t": 28411
+      },
+      "atUp": {
+        "mode": "return-neutral",
+        "frame": 69,
+        "x": 0.8312499999999999,
+        "z": 0.8643433333333338,
+        "result": "caught",
+        "fatigue": 0.2166399999999975,
+        "t": 28721
+      },
+      "early": {
+        "mode": "return-neutral",
+        "frame": 70,
+        "x": 0.8312499999999999,
+        "z": 0.8643433333333338,
+        "result": "caught",
+        "fatigue": 0.21439999999999748,
+        "t": 28786
+      },
+      "end": {
+        "mode": "release",
+        "frame": 5,
+        "x": 0.8312499999999999,
+        "z": 0.8643433333333338,
+        "result": "caught",
+        "fatigue": 0.19591999999999732,
+        "t": 29326
+      },
+      "trace": [
+        {
+          "event": "approach",
+          "time": 20629
+        },
+        {
+          "event": "contact",
+          "time": 23488,
+          "frame": 96
+        },
+        {
+          "event": "caught",
+          "time": 24000,
+          "frame": 99
+        },
+        {
+          "event": "drag-start",
+          "time": 28411,
+          "mode": "holding",
+          "frame": 60.1919999999997
+        },
+        {
+          "event": "released-to-pointer",
+          "time": 28411
+        },
+        {
+          "event": "pointerup",
+          "time": 28721
+        }
+      ]
+    },
+    {
+      "c": {
+        "id": "tap-only",
+        "mode": "holding",
+        "frame": 60,
+        "x": 292,
+        "y": 349,
+        "tap": true
+      },
+      "s0": {
+        "mode": "holding",
+        "frame": 60,
+        "x": 0.5,
+        "z": 0.88,
+        "result": "caught",
+        "fatigue": 0.2278399999999976,
+        "t": 37140
+      },
+      "atUp": {
+        "mode": "holding",
+        "frame": 60,
+        "x": 0.5,
+        "z": 0.88,
+        "result": "caught",
+        "fatigue": 0.2278399999999976,
+        "t": 37140
+      },
+      "early": {
+        "mode": "holding",
+        "frame": 61,
+        "x": 0.5,
+        "z": 0.88,
+        "result": "caught",
+        "fatigue": 0.22559999999999758,
+        "t": 37205
+      },
+      "end": {
+        "mode": "holding",
+        "frame": 71,
+        "x": 0.5,
+        "z": 0.88,
+        "result": "caught",
+        "fatigue": 0.2065599999999974,
+        "t": 37745
+      },
+      "trace": [
+        {
+          "event": "approach",
+          "time": 29374
+        },
+        {
+          "event": "contact",
+          "time": 32224,
+          "frame": 96
+        },
+        {
+          "event": "caught",
+          "time": 32736,
+          "frame": 99
+        },
+        {
+          "event": "drag-start",
+          "time": 37140,
+          "mode": "holding",
+          "frame": 60.1919999999997
+        },
+        {
+          "event": "pointerup",
+          "time": 37140
+        }
+      ]
+    }
+  ]
+}

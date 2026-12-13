@@ -1,0 +1,46 @@
+{
+  "events": [
+    {
+      "event": "approach",
+      "time": 145.19999999552965
+    },
+    {
+      "event": "drag-start",
+      "time": 4265.29999999702,
+      "mode": "approach",
+      "frame": 95.06610000005406
+    },
+    {
+      "event": "missed",
+      "time": 4344.69999999553
+    },
+    {
+      "event": "pointerup",
+      "time": 4581.29999999702
+    },
+    {
+      "event": "drag-start",
+      "time": 4712.19999999553,
+      "mode": "miss",
+      "frame": 92.39650000005403
+    },
+    {
+      "event": "pointerup",
+      "time": 5116.5999999940395
+    },
+    {
+      "event": "approach",
+      "time": 10328.89999999851
+    },
+    {
+      "event": "contact",
+      "time": 13945.69999999553,
+      "frame": 96
+    },
+    {
+      "event": "caught",
+      "time": 14478.79999999702,
+      "frame": 99
+    }
+  ]
+}

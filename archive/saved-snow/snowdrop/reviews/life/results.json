@@ -1,0 +1,168 @@
+{
+  "err": [],
+  "external": [],
+  "report": [
+    {
+      "id": "opening",
+      "state": {
+        "mode": "idle",
+        "quiet": false,
+        "muted": true,
+        "clip": "attention",
+        "pending": null,
+        "available": [
+          "attention",
+          "greet",
+          "play",
+          "sleep"
+        ],
+        "paused": false,
+        "resting": false
+      }
+    },
+    {
+      "id": "shifted-ball",
+      "state": {
+        "mode": "play",
+        "quiet": false,
+        "muted": true,
+        "clip": "play",
+        "pending": null,
+        "available": [
+          "attention",
+          "greet",
+          "play",
+          "sleep"
+        ],
+        "paused": false,
+        "resting": false
+      }
+    },
+    {
+      "id": "greet",
+      "state": {
+        "mode": "greet",
+        "quiet": true,
+        "muted": true,
+        "clip": "greet",
+        "pending": null,
+        "available": [
+          "attention",
+          "greet",
+          "play",
+          "sleep"
+        ],
+        "paused": false,
+        "resting": false
+      }
+    },
+    {
+      "id": "play",
+      "state": {
+        "mode": "play",
+        "quiet": true,
+        "muted": true,
+        "clip": "play",
+        "pending": null,
+        "available": [
+          "attention",
+          "greet",
+          "play",
+          "sleep"
+        ],
+        "paused": false,
+        "resting": false
+      }
+    },
+    {
+      "id": "sleep",
+      "state": {
+        "mode": "sleep",
+        "quiet": true,
+        "muted": true,
+        "clip": "falling",
+        "pending": null,
+        "available": [
+          "attention",
+          "greet",
+          "play",
+          "sleep"
+        ],
+        "paused": false,
+        "resting": true
+      }
+    },
+    {
+      "id": "wake",
+      "state": {
+        "mode": "wake",
+        "quiet": true,
+        "muted": true,
+        "clip": "waking",
+        "pending": null,
+        "available": [
+          "attention",
+          "greet",
+          "play",
+          "sleep"
+        ],
+        "paused": false,
+        "resting": false
+      }
+    },
+    {
+      "id": "small",
+      "state": {
+        "mode": "wake",
+        "quiet": false,
+        "muted": true,
+        "clip": "waking",
+        "pending": null,
+        "available": [
+          "attention",
+          "greet",
+          "play",
+          "sleep"
+        ],
+        "paused": false,
+        "resting": false
+      }
+    },
+    {
+      "id": "phone",
+      "state": {
+        "mode": "attention",
+        "quiet": false,
+        "muted": true,
+        "clip": "attention",
+        "pending": null,
+        "available": [
+          "attention",
+          "greet",
+          "play",
+          "sleep"
+        ],
+        "paused": false,
+        "resting": false
+      }
+    },
+    {
+      "id": "desktop",
+      "state": {
+        "mode": "attention",
+        "quiet": false,
+        "muted": true,
+        "clip": "attention",
+        "pending": null,
+        "available": [
+          "attention",
+          "greet",
+          "play",
+          "sleep"
+        ],
+        "paused": false,
+        "resting": false
+      }
+    }
+  ]
+}

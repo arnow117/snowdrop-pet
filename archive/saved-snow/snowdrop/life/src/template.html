@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <title>小屋</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; background: #c6c1b8; }
+    body { display: grid; place-items: center; font-family: -apple-system, BlinkMacSystemFont, sans-serif; }
+    #stage { position: relative; width: min(100vw, 100vh); height: min(100vw, 100vh); overflow: hidden; background: #c6c1b8 center/cover no-repeat; touch-action: none; }
+    video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; pointer-events: none; }
+    video.active { opacity: 1; }
+    #sleep-frame { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; pointer-events: none; }
+    #sleep-frame.active { opacity: 1; }
+    #controls { position: absolute; top: max(12px, env(safe-area-inset-top)); right: 12px; display: flex; gap: 8px; transition: opacity .35s; }
+    #controls.hidden { opacity: 0; pointer-events: none; }
+    button { border: 0; border-radius: 50%; width: 40px; height: 40px; color: #403c38; background: rgba(255,255,255,.75); font-size: 17px; cursor: pointer; }
+    button:focus-visible { outline: 3px solid #45403a; outline-offset: 2px; }
+    #hint, #notice { position: absolute; left: 50%; transform: translateX(-50%); max-width: 90%; text-align: center; color: white; background: rgba(45,42,38,.75); border-radius: 18px; padding: 8px 13px; font-size: 13px; line-height: 1.4; pointer-events: none; }
+    #hint { top: max(16px, env(safe-area-inset-top)); left: 12px; transform: none; white-space: nowrap; transition: opacity .4s; }
+    #hint.hidden { opacity: 0; }
+    #notice { top: 16px; width: max-content; }
+    #notice:empty { display: none; }
+    #pulse { position: absolute; width: 32px; height: 32px; border: 2px solid rgba(255,255,255,.9); border-radius: 50%; pointer-events: none; opacity: 0; }
+    #pulse.show { animation: feedback .45s ease-out; }
+    @keyframes feedback { from { opacity: .9; } to { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { #pulse.show { animation: none; } }
+  </style>
+</head>
+<body>
+  <main id="stage" aria-label="小屋。轻触松鼠、彩球、左侧小窝或风铃。" tabindex="0">
+    <video id="a" muted playsinline preload="auto" aria-hidden="true"></video>
+    <video id="b" muted playsinline preload="auto" aria-hidden="true"></video>
+    <img id="sleep-frame" alt="" aria-hidden="true">
+    <div id="pulse" aria-hidden="true"></div>
+    <div id="controls">
+      <button id="sound" type="button" aria-label="打开声音" aria-pressed="false">♪</button>
+      <button id="quiet" type="button" aria-label="进入纯净模式" aria-pressed="false">◌</button>
+    </div>
+    <div id="hint">试试点脸、彩球和小窝</div>
+    <div id="notice" role="status" aria-live="polite"></div>
+  </main>
+  <script id="assets" type="application/json">__ASSETS__</script>
+  <script>__APP__</script>
+</body>
+</html>

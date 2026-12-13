@@ -1,0 +1,6 @@
+CHECK 103 ROOM 44 CURVES 174162 MESH 77 EXTERNAL [] LIBS [] FRAME 13 END 620
+CAM Snowdrop camera BALL (0.0, -0.699999988079071, 0.5699999928474426)
+Blender 4.5.17 LTS (hash 2f5ec98689b8 built 2026-11-24 01:48:15)
+Read blend: "archive/saved-snow/snowdrop/scene/snow.blend"
+
+Blender quit

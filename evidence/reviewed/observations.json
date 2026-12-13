@@ -1,0 +1,286 @@
+{
+  "hash": "bd831d87f24c6ce96b5d42a136a05ef0c702fa613c979b929aafac2d237e280b",
+  "network": [],
+  "errors": [],
+  "events": [
+    {
+      "event": "approach",
+      "time": 819.6000000014901
+    },
+    {
+      "event": "drag-start",
+      "time": 4378.10000000149,
+      "mode": "approach",
+      "frame": 94.24409999998704
+    },
+    {
+      "event": "missed",
+      "time": 4528.20000000298
+    },
+    {
+      "event": "pointerup",
+      "time": 4774.70000000298
+    },
+    {
+      "event": "drag-start",
+      "time": 5111.30000000447,
+      "mode": "miss",
+      "frame": 90.20889999998704
+    },
+    {
+      "event": "pointerup",
+      "time": 5674.70000000298
+    },
+    {
+      "event": "approach",
+      "time": 10492.90000000596
+    },
+    {
+      "event": "contact",
+      "time": 14127.20000000298,
+      "frame": 96
+    },
+    {
+      "event": "caught",
+      "time": 14644.60000000149,
+      "frame": 99
+    },
+    {
+      "event": "request-release",
+      "time": 19077.80000000447
+    },
+    {
+      "event": "pointerup",
+      "time": 19253.80000000447
+    },
+    {
+      "event": "neutral",
+      "time": 19894.5
+    },
+    {
+      "event": "grounded",
+      "time": 21061.10000000149
+    },
+    {
+      "event": "handoff-start",
+      "time": 21259.30000000447
+    },
+    {
+      "event": "released",
+      "time": 21709
+    },
+    {
+      "event": "ignored",
+      "time": 22577.10000000149,
+      "reason": "out-of-reach",
+      "fatigue": 0.23819349999999986
+    }
+  ],
+  "stills": [
+    {
+      "name": "01-start",
+      "mode": "idle",
+      "frame": 51.3,
+      "result": "none",
+      "x": 0.5,
+      "z": 0.88,
+      "fatigue": 0,
+      "drag": false,
+      "t": 795
+    },
+    {
+      "name": "02-away",
+      "mode": "miss",
+      "frame": 93.7,
+      "result": "missed",
+      "x": 0.7899999830457899,
+      "z": 0.8700000339084202,
+      "fatigue": 0.3617535000000015,
+      "drag": false,
+      "t": 4775
+    },
+    {
+      "name": "03-miss",
+      "mode": "miss",
+      "frame": 93.2,
+      "result": "missed",
+      "x": 0.7899999830457899,
+      "z": 0.8700000339084202,
+      "fatigue": 0.3600035000000015,
+      "drag": false,
+      "t": 4820
+    },
+    {
+      "name": "04-return",
+      "mode": "miss",
+      "frame": 84.7,
+      "result": "missed",
+      "x": 0.530000008477105,
+      "z": 0.8799999660915798,
+      "fatigue": 0.33025350000000114,
+      "drag": false,
+      "t": 5675
+    },
+    {
+      "name": "05-near",
+      "mode": "approach",
+      "frame": 88.2,
+      "result": "pending",
+      "x": 0.530000008477105,
+      "z": 0.8799999660915798,
+      "fatigue": 0.5572675000000009,
+      "drag": false,
+      "t": 13461
+    },
+    {
+      "name": "06-hug",
+      "mode": "holding",
+      "frame": 30.9,
+      "result": "caught",
+      "x": 0.5,
+      "z": 0.88,
+      "fatigue": 0.41843649999999977,
+      "drag": false,
+      "t": 17434
+    },
+    {
+      "name": "07-unheld",
+      "mode": "idle",
+      "frame": 43.7,
+      "result": "caught",
+      "x": 0.21999999152289496,
+      "z": 0.8700000339084202,
+      "fatigue": 0.24577799999999972,
+      "drag": false,
+      "t": 22365
+    }
+  ],
+  "interception": {
+    "mode": "approach",
+    "frame": 94.2,
+    "result": "pending",
+    "x": 0.5,
+    "z": 0.88,
+    "fatigue": 0.37516900000000153,
+    "drag": true,
+    "t": 4379
+  },
+  "exercise": "single journey, return during miss at 53%, no replay clicks, short handoff, blank wall",
+  "checks": {
+    "afterHug": {
+      "mode": "holding",
+      "frame": 60.3,
+      "result": "caught",
+      "x": 0.5,
+      "z": 0.88,
+      "fatigue": 0.3612710000000002,
+      "drag": false,
+      "t": 19070
+    },
+    "unheld": {
+      "mode": "idle",
+      "frame": 44,
+      "result": "caught",
+      "x": 0.21999999152289496,
+      "z": 0.8700000339084202,
+      "fatigue": 0.24461249999999973,
+      "drag": false,
+      "t": 22402
+    },
+    "beforeTaps": {
+      "mode": "idle",
+      "frame": 48,
+      "result": "ignored",
+      "x": 0.21999999152289496,
+      "z": 0.8700000339084202,
+      "fatigue": 0.2288624999999998,
+      "drag": false,
+      "t": 22854
+    },
+    "afterTaps": {
+      "mode": "idle",
+      "frame": 50.3,
+      "result": "ignored",
+      "x": 0.21999999152289496,
+      "z": 0.8700000339084202,
+      "fatigue": 0.22011249999999988,
+      "drag": false,
+      "t": 23108
+    }
+  },
+  "final": [
+    {
+      "event": "approach",
+      "time": 819.6000000014901
+    },
+    {
+      "event": "drag-start",
+      "time": 4378.10000000149,
+      "mode": "approach",
+      "frame": 94.24409999998704
+    },
+    {
+      "event": "missed",
+      "time": 4528.20000000298
+    },
+    {
+      "event": "pointerup",
+      "time": 4774.70000000298
+    },
+    {
+      "event": "drag-start",
+      "time": 5111.30000000447,
+      "mode": "miss",
+      "frame": 90.20889999998704
+    },
+    {
+      "event": "pointerup",
+      "time": 5674.70000000298
+    },
+    {
+      "event": "approach",
+      "time": 10492.90000000596
+    },
+    {
+      "event": "contact",
+      "time": 14127.20000000298,
+      "frame": 96
+    },
+    {
+      "event": "caught",
+      "time": 14644.60000000149,
+      "frame": 99
+    },
+    {
+      "event": "request-release",
+      "time": 19077.80000000447
+    },
+    {
+      "event": "pointerup",
+      "time": 19253.80000000447
+    },
+    {
+      "event": "neutral",
+      "time": 19894.5
+    },
+    {
+      "event": "grounded",
+      "time": 21061.10000000149
+    },
+    {
+      "event": "handoff-start",
+      "time": 21259.30000000447
+    },
+    {
+      "event": "released",
+      "time": 21709
+    },
+    {
+      "event": "ignored",
+      "time": 22577.10000000149,
+      "reason": "out-of-reach",
+      "fatigue": 0.23819349999999986
+    }
+  ],
+  "video": "evidence/reviewed/page@ac07cc1badc75f59b2737ce11852e914.webm"
+}

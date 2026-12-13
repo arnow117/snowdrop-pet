@@ -1,0 +1,141 @@
+<div id="snowdrop-film">
+  <div class="snowdrop-stage" aria-label="轻点松鼠的耳朵、脸、小爪、彩球或左边的小窝可以互动。">
+    <video data-clip="attention" muted playsinline preload="auto" aria-hidden="true"></video>
+    <video data-clip="greet" muted playsinline preload="auto" aria-hidden="true"></video>
+    <video data-clip="play" muted playsinline preload="auto" aria-hidden="true"></video>
+  </div>
+  <p class="snowdrop-hint text-small" aria-live="polite">轻点耳朵、脸、小爪、彩球或小窝</p>
+  <div class="snowdrop-controls viz-controls">
+    <button type="button" class="btn" data-action="attention">歪歪头</button>
+    <button type="button" class="btn btn-primary" data-action="greet">击个掌</button>
+    <button type="button" class="btn" data-action="play">拍拍球</button>
+  </div>
+</div>
+<style>
+  #snowdrop-film { width: 100%; }
+  #snowdrop-film .snowdrop-stage { position: relative; width: min(100%, 640px); aspect-ratio: 1; overflow: hidden; touch-action: manipulation; }
+  #snowdrop-film video { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: contain; visibility: hidden; }
+  #snowdrop-film video.is-active { visibility: visible; }
+  #snowdrop-film .snowdrop-hint, #snowdrop-film .snowdrop-controls { margin-top: calc(var(--font-size-base) * .5); }
+</style>
+<script>
+(() => {
+  const media = __FILM_ASSETS__;
+  const root = document.getElementById('snowdrop-film');
+  const stage = root.querySelector('.snowdrop-stage');
+  const hint = root.querySelector('.snowdrop-hint');
+  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  const names = ['attention', 'greet', 'play'];
+  const videos = Object.fromEntries(names.map(name => [name, root.querySelector(`[data-clip="${name}"]`)]));
+  let selected = 'attention';
+  let generation = 0;
+  let lastSaved = null;
+  let pointer = null;
+  let pauseAt = null;
+  let bedWaiting = false;
+
+  names.forEach(name => {
+    videos[name].poster = media.poster;
+    videos[name].src = media[name];
+    videos[name].muted = true;
+  });
+
+  function show(name) {
+    names.forEach(key => videos[key].classList.toggle('is-active', key === name));
+  }
+
+  function save() {
+    if (window.openai && typeof window.openai.setWidgetState === 'function') {
+      const privateContent = { selected };
+      lastSaved = JSON.stringify(privateContent);
+      window.openai.setWidgetState({ modelContent: null, privateContent }).catch(() => {});
+    }
+  }
+
+  function restore(state) {
+    const saved = state?.privateContent;
+    if (!saved || typeof saved !== 'object' || JSON.stringify(saved) === lastSaved) return false;
+    if (!names.includes(saved.selected)) return false;
+    generation++;
+    names.forEach(name => videos[name].pause());
+    pauseAt = null;
+    bedWaiting = false;
+    selected = saved.selected;
+    show(selected);
+    return true;
+  }
+
+  async function activate(name, fromUser, options = {}) {
+    if (!names.includes(name)) return;
+    const token = ++generation;
+    selected = name;
+    names.forEach(key => videos[key].pause());
+    const video = videos[name];
+    if (!options.resume) video.currentTime = 0;
+    pauseAt = options.pauseAt || null;
+    bedWaiting = false;
+    if (fromUser) save();
+    try {
+      await video.play();
+      if (token !== generation) {
+        if (selected !== name) video.pause();
+        return;
+      }
+      show(name);
+      hint.textContent = '轻点耳朵、脸、小爪、彩球或小窝';
+      if (pauseAt !== null) watchPause(video, token);
+    } catch (_) {
+      if (token === generation && fromUser) hint.textContent = '视频暂时无法播放，请再点一次';
+    }
+  }
+
+  function watchPause(video, token) {
+    if (token !== generation || pauseAt === null) return;
+    if (video.currentTime >= pauseAt || video.ended) {
+      video.pause();
+      pauseAt = null;
+      bedWaiting = true;
+      return;
+    }
+    requestAnimationFrame(() => watchPause(video, token));
+  }
+
+  function actionAt(clientX, clientY) {
+    const bounds = stage.getBoundingClientRect();
+    const x = (clientX - bounds.left) / bounds.width;
+    const y = (clientY - bounds.top) / bounds.height;
+    const visible = stage.querySelector('video.is-active');
+    const dropped = visible?.dataset.clip === 'greet' && visible.currentTime >= 1.3 && visible.currentTime <= 4.2;
+    const ballY = dropped ? .875 : .70;
+    const ball = ((x - .505) / .12) ** 2 + ((y - ballY) / .12) ** 2 <= 1;
+    if (ball) return 'play';
+    if (x >= .04 && x <= .3 && y >= .58 && y <= .9) return 'bed';
+    if (x >= .25 && x <= .75 && y >= .19 && y <= .34 && (x <= .42 || x >= .58)) return 'attention';
+    if (x >= .2 && x <= .8 && y >= .29 && y <= .93) return 'greet';
+    return null;
+  }
+
+  stage.addEventListener('pointerdown', event => {
+    if (event.isPrimary) pointer = { x: event.clientX, y: event.clientY };
+  });
+  stage.addEventListener('pointerup', event => {
+    if (!pointer) return;
+    const distance = Math.hypot(event.clientX - pointer.x, event.clientY - pointer.y);
+    pointer = null;
+    if (distance >= 8) return;
+    const action = actionAt(event.clientX, event.clientY);
+    if (action === 'bed') {
+      if (selected === 'attention' && bedWaiting) activate('attention', true, { resume: true });
+      else activate('attention', true, { pauseAt: 3 });
+    } else if (action) activate(action, true);
+  });
+  stage.addEventListener('pointercancel', () => { pointer = null; });
+  root.querySelectorAll('[data-action]').forEach(button => {
+    button.addEventListener('click', () => activate(button.dataset.action, true));
+  });
+  window.addEventListener('openai:set_globals', event => restore(event.detail?.globals?.widgetState));
+  show(selected);
+  const restored = restore(window.openai?.widgetState);
+  if (!restored && !reduceMotion.matches) activate('attention', false);
+})();
+</script>

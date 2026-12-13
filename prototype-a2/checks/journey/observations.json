@@ -1,0 +1,310 @@
+{
+  "retryMs": 3707,
+  "retryTrace": [
+    {
+      "event": "approach",
+      "time": 164.19999999552965
+    },
+    {
+      "event": "drag-start",
+      "time": 2917,
+      "mode": "approach",
+      "frame": 95.14710000001368
+    },
+    {
+      "event": "pointerup",
+      "time": 2949.7999999970198
+    },
+    {
+      "event": "missed",
+      "time": 2998
+    },
+    {
+      "event": "drag-start",
+      "time": 3082,
+      "mode": "miss",
+      "frame": 94.14870000001372
+    },
+    {
+      "event": "pointerup",
+      "time": 3166
+    },
+    {
+      "event": "approach",
+      "time": 3764.7999999970198
+    },
+    {
+      "event": "contact",
+      "time": 5281.79999999702,
+      "frame": 96
+    },
+    {
+      "event": "caught",
+      "time": 5781.79999999702,
+      "frame": 99
+    }
+  ],
+  "firstMoveMs": 19,
+  "initial": {
+    "x": 0.5,
+    "z": 0.88,
+    "height": 0,
+    "vx": 0,
+    "vz": 0,
+    "rotation": 0
+  },
+  "afterFirst": {
+    "x": 0.5416666666666666,
+    "z": 0.74362425,
+    "height": 0,
+    "vx": 0,
+    "vz": 0,
+    "rotation": -0.4375,
+    "heldBlend": 0.609375
+  },
+  "end": {
+    "x": 0.15833333333333333,
+    "z": 0.8707075833333333,
+    "height": 0,
+    "vx": 0,
+    "vz": 0,
+    "rotation": -3.120833333333333,
+    "heldBlend": 0
+  },
+  "releaseFrames": [
+    {
+      "mode": "return-neutral",
+      "frame": 65.46399999999987,
+      "x": 0.15833333333333333
+    },
+    {
+      "mode": "return-neutral",
+      "frame": 69.19639999999991,
+      "x": 0.15833333333333333
+    },
+    {
+      "mode": "return-neutral",
+      "frame": 72.92879999999991,
+      "x": 0.15833333333333333
+    },
+    {
+      "mode": "return-neutral",
+      "frame": 76.66399999999992,
+      "x": 0.15833333333333333
+    },
+    {
+      "mode": "release",
+      "frame": 0,
+      "x": 0.15833333333333333
+    },
+    {
+      "mode": "release",
+      "frame": 4.001999999999989,
+      "x": 0.15833333333333333
+    },
+    {
+      "mode": "release",
+      "frame": 8.001000000000023,
+      "x": 0.15833333333333333
+    },
+    {
+      "mode": "release",
+      "frame": 12.003000000000016,
+      "x": 0.15833333333333333
+    },
+    {
+      "mode": "release",
+      "frame": 15.998999999999988,
+      "x": 0.15833333333333333
+    },
+    {
+      "mode": "release",
+      "frame": 20.00399999999999,
+      "x": 0.15833333333333333
+    },
+    {
+      "mode": "release",
+      "frame": 24.501000000000037,
+      "x": 0.15833333333333333
+    },
+    {
+      "mode": "release",
+      "frame": 27.99899999999999,
+      "x": 0.15833333333333333
+    },
+    {
+      "mode": "idle",
+      "frame": 39.04939999999999,
+      "x": 0.15833333333333333
+    },
+    {
+      "mode": "idle",
+      "frame": 40.24909999999997,
+      "x": 0.15833333333333333
+    },
+    {
+      "mode": "idle",
+      "frame": 41.44969999999996,
+      "x": 0.15833333333333333
+    },
+    {
+      "mode": "idle",
+      "frame": 42.649399999999964,
+      "x": 0.15833333333333333
+    }
+  ],
+  "interruptResults": [
+    {
+      "phase": "nudge",
+      "after": {
+        "mode": "miss",
+        "frame": 81.26800000000011,
+        "direction": 1,
+        "time": 0,
+        "ball": {
+          "x": 0.75,
+          "z": 0.88,
+          "height": 0,
+          "vx": 0,
+          "vz": 0,
+          "rotation": 1.75
+        },
+        "pointer": null,
+        "pending": null,
+        "interest": 1,
+        "attempts": 1,
+        "result": "missed",
+        "idleTimer": 0,
+        "intentTimer": 0.35,
+        "fatigue": 0.37809150000000175,
+        "freeBall": true,
+        "gripStart": {
+          "x": 0.5,
+          "z": 0.88,
+          "rotation": 0
+        }
+      },
+      "trace": [
+        {
+          "event": "approach",
+          "time": 170.5
+        },
+        {
+          "event": "contact",
+          "time": 3011.3000000044703,
+          "frame": 96
+        },
+        {
+          "event": "missed",
+          "time": 3028.2000000029802,
+          "reason": "interrupted"
+        },
+        {
+          "event": "drag-start",
+          "time": 3028.2000000029802,
+          "mode": "miss",
+          "frame": 96.0664
+        },
+        {
+          "event": "pointerup",
+          "time": 3046.60000000149
+        }
+      ]
+    },
+    {
+      "phase": "blend-catch",
+      "after": {
+        "mode": "miss",
+        "frame": 82.33520000000014,
+        "direction": 1,
+        "time": 0,
+        "ball": {
+          "x": 0.75,
+          "z": 0.88,
+          "height": 0,
+          "vx": 0,
+          "vz": 0,
+          "rotation": 1.75
+        },
+        "pointer": null,
+        "pending": null,
+        "interest": 1,
+        "attempts": 1,
+        "result": "missed",
+        "idleTimer": 0,
+        "intentTimer": 0.35,
+        "fatigue": 0.3687535000000018,
+        "freeBall": true,
+        "gripStart": {
+          "x": 0.5,
+          "z": 0.88,
+          "rotation": 0
+        },
+        "blend": 0.0668000000000011
+      },
+      "trace": [
+        {
+          "event": "approach",
+          "time": 166.89999999850988
+        },
+        {
+          "event": "contact",
+          "time": 3008.89999999851,
+          "frame": 96
+        },
+        {
+          "event": "missed",
+          "time": 3293.10000000149,
+          "reason": "interrupted"
+        },
+        {
+          "event": "drag-start",
+          "time": 3293.10000000149,
+          "mode": "miss",
+          "frame": 97.1336
+        },
+        {
+          "event": "pointerup",
+          "time": 3310.39999999851
+        }
+      ]
+    }
+  ],
+  "lift": 105.00000000000001,
+  "liftInterrupted": {
+    "mode": "unlift",
+    "frame": 103.73120000000004,
+    "direction": 1,
+    "time": 0,
+    "ball": {
+      "x": 0.20833333333333334,
+      "z": 0.8500166666666663,
+      "height": 0,
+      "vx": 0,
+      "vz": 0,
+      "rotation": -2.0999999999999996,
+      "heldBlend": 0
+    },
+    "pointer": null,
+    "pending": null,
+    "interest": 1,
+    "attempts": 1,
+    "result": "missed",
+    "idleTimer": 0,
+    "intentTimer": 0.35,
+    "fatigue": 0.3687570000000018,
+    "freeBall": true,
+    "gripStart": {
+      "x": 0.5,
+      "z": 0.88,
+      "rotation": 0
+    },
+    "blend": 1
+  },
+  "mobile": {
+    "second": 0.5,
+    "moved": 0.25,
+    "cancelled": null
+  },
+  "errors": []
+}

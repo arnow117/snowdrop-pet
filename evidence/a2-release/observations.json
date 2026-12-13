@@ -1,0 +1,792 @@
+{
+  "hash": "5582a1a9191c643b88ce9ed6d683401f200632848c4bfcb96bccbb3566f883e9",
+  "network": [],
+  "errors": [],
+  "events": [
+    {
+      "event": "approach",
+      "time": 865.3999999985099
+    },
+    {
+      "event": "drag-start",
+      "time": 3224.7000000029802,
+      "mode": "approach",
+      "frame": 93.34799999996008
+    },
+    {
+      "event": "missed",
+      "time": 3455.3000000044703
+    },
+    {
+      "event": "pointerup",
+      "time": 3600.39999999851
+    },
+    {
+      "event": "drag-start",
+      "time": 3773.60000000149,
+      "mode": "miss",
+      "frame": 88.5467999999602
+    },
+    {
+      "event": "pointerup",
+      "time": 4085
+    },
+    {
+      "event": "approach",
+      "time": 4223.70000000298
+    },
+    {
+      "event": "contact",
+      "time": 5740.39999999851,
+      "frame": 96
+    },
+    {
+      "event": "caught",
+      "time": 6239.10000000149,
+      "frame": 99
+    },
+    {
+      "event": "drag-start",
+      "time": 10641.20000000298,
+      "mode": "holding",
+      "frame": 59.997600000000006
+    },
+    {
+      "event": "released-to-pointer",
+      "time": 10655.10000000149
+    },
+    {
+      "event": "pointerup",
+      "time": 10809.5
+    },
+    {
+      "event": "ignored",
+      "time": 12656.60000000149,
+      "reason": "out-of-reach",
+      "fatigue": 0.28701400000000094
+    }
+  ],
+  "stills": [
+    {
+      "name": "01-start",
+      "mode": "idle",
+      "frame": 51.2,
+      "result": "none",
+      "x": 0.5,
+      "z": 0.88,
+      "fatigue": 0,
+      "drag": false,
+      "t": 833
+    },
+    {
+      "name": "02-away",
+      "mode": "miss",
+      "frame": 92.9,
+      "result": "missed",
+      "x": 0.7899999830457899,
+      "z": 0.8700000678168404,
+      "fatigue": 0.40433450000000126,
+      "drag": false,
+      "t": 3601
+    },
+    {
+      "name": "03-miss",
+      "mode": "miss",
+      "frame": 89.7,
+      "result": "missed",
+      "x": 0.7899999830457899,
+      "z": 0.8700000678168404,
+      "fatigue": 0.39966900000000133,
+      "drag": false,
+      "t": 3727
+    },
+    {
+      "name": "04-return",
+      "mode": "recover",
+      "frame": 81.3,
+      "result": "missed",
+      "x": 0.530000008477105,
+      "z": 0.88,
+      "fatigue": 0.5874190000000015,
+      "drag": false,
+      "t": 4085
+    },
+    {
+      "name": "05-near",
+      "mode": "approach",
+      "frame": 88.2,
+      "result": "pending",
+      "x": 0.530000008477105,
+      "z": 0.88,
+      "fatigue": 0.5524190000000012,
+      "drag": false,
+      "t": 5076
+    },
+    {
+      "name": "06-hug",
+      "mode": "holding",
+      "frame": 55.8,
+      "result": "caught",
+      "x": 0.5,
+      "z": 0.88,
+      "fatigue": 0.36576050000000165,
+      "drag": false,
+      "t": 10408
+    },
+    {
+      "name": "07-unheld",
+      "mode": "return-neutral",
+      "frame": 74.9,
+      "result": "caught",
+      "x": 0.29416664971245654,
+      "z": 0.8929162005750869,
+      "fatigue": 0.33892950000000144,
+      "drag": false,
+      "t": 11181
+    },
+    {
+      "name": "08-rest",
+      "mode": "idle",
+      "frame": 41.1,
+      "result": "ignored",
+      "x": 0.29416664971245654,
+      "z": 0.8929162005750869,
+      "fatigue": 0.28701400000000094,
+      "drag": false,
+      "t": 12659
+    }
+  ],
+  "interception": {
+    "mode": "approach",
+    "frame": 93.3,
+    "result": "pending",
+    "x": 0.5,
+    "z": 0.88,
+    "fatigue": 0.4171690000000011,
+    "drag": true,
+    "t": 3225
+  },
+  "exercise": "Normal launch, withdrawal during approach, return near x=.53, no additional invitation, short drag ball from tilted paws, repeated blank wall taps",
+  "checks": {
+    "afterHug": {
+      "mode": "holding",
+      "frame": 59.7,
+      "result": "caught",
+      "x": 0.5,
+      "z": 0.88,
+      "fatigue": 0.3581760000000016,
+      "drag": false,
+      "t": 10624
+    },
+    "unheld": {
+      "mode": "idle",
+      "frame": 58.2,
+      "result": "ignored",
+      "x": 0.29416664971245654,
+      "z": 0.8929162005750869,
+      "fatigue": 0.22051400000000027,
+      "drag": false,
+      "t": 14561
+    },
+    "beforeTaps": {
+      "mode": "idle",
+      "frame": 58.2,
+      "result": "ignored",
+      "x": 0.29416664971245654,
+      "z": 0.8929162005750869,
+      "fatigue": 0.22051400000000027,
+      "drag": false,
+      "t": 14562
+    },
+    "afterTaps": {
+      "mode": "idle",
+      "frame": 60.5,
+      "result": "ignored",
+      "x": 0.29416664971245654,
+      "z": 0.8929162005750869,
+      "fatigue": 0.21176400000000023,
+      "drag": false,
+      "t": 14817
+    }
+  },
+  "inputs": [
+    {
+      "type": "pointerdown",
+      "id": 1,
+      "x": 0.5,
+      "y": 0.435,
+      "t": 865.3,
+      "mode": "idle",
+      "frame": 51.55
+    },
+    {
+      "type": "pointerup",
+      "id": 1,
+      "x": 0.5,
+      "y": 0.435,
+      "t": 865.5,
+      "mode": "approach",
+      "frame": 51.55
+    },
+    {
+      "type": "pointerdown",
+      "id": 1,
+      "x": 0.5,
+      "y": 0.88,
+      "t": 3224.6,
+      "mode": "approach",
+      "frame": 93.35
+    },
+    {
+      "type": "pointermove",
+      "id": 1,
+      "x": 0.5042,
+      "y": 0.8799,
+      "t": 3240,
+      "mode": "approach",
+      "frame": 93.35
+    },
+    {
+      "type": "pointermove",
+      "id": 1,
+      "x": 0.5166,
+      "y": 0.8794,
+      "t": 3273.8,
+      "mode": "approach",
+      "frame": 93.75
+    },
+    {
+      "type": "pointermove",
+      "id": 1,
+      "x": 0.5365,
+      "y": 0.8787,
+      "t": 3290.1,
+      "mode": "approach",
+      "frame": 93.95
+    },
+    {
+      "type": "pointermove",
+      "id": 1,
+      "x": 0.5626,
+      "y": 0.8778,
+      "t": 3307.1,
+      "mode": "approach",
+      "frame": 94.15
+    },
+    {
+      "type": "pointermove",
+      "id": 1,
+      "x": 0.5936,
+      "y": 0.8768,
+      "t": 3323.8,
+      "mode": "approach",
+      "frame": 94.35
+    },
+    {
+      "type": "pointermove",
+      "id": 1,
+      "x": 0.6275,
+      "y": 0.8756,
+      "t": 3340.4,
+      "mode": "approach",
+      "frame": 94.55
+    },
+    {
+      "type": "pointermove",
+      "id": 1,
+      "x": 0.6625,
+      "y": 0.8744,
+      "t": 3355.9,
+      "mode": "approach",
+      "frame": 94.75
+    },
+    {
+      "type": "pointermove",
+      "id": 1,
+      "x": 0.6964,
+      "y": 0.8732,
+      "t": 3373.6,
+      "mode": "approach",
+      "frame": 94.95
+    },
+    {
+      "type": "pointermove",
+      "id": 1,
+      "x": 0.7274,
+      "y": 0.8722,
+      "t": 3390.4,
+      "mode": "approach",
+      "frame": 95.15
+    },
+    {
+      "type": "pointermove",
+      "id": 1,
+      "x": 0.7535,
+      "y": 0.8713,
+      "t": 3407.1,
+      "mode": "approach",
+      "frame": 95.35
+    },
+    {
+      "type": "pointermove",
+      "id": 1,
+      "x": 0.7734,
+      "y": 0.8706,
+      "t": 3423.3,
+      "mode": "approach",
+      "frame": 95.55
+    },
+    {
+      "type": "pointermove",
+      "id": 1,
+      "x": 0.7858,
+      "y": 0.8701,
+      "t": 3440.4,
+      "mode": "approach",
+      "frame": 95.75
+    },
+    {
+      "type": "pointermove",
+      "id": 1,
+      "x": 0.79,
+      "y": 0.87,
+      "t": 3455.1,
+      "mode": "approach",
+      "frame": 95.95
+    },
+    {
+      "type": "pointerup",
+      "id": 1,
+      "x": 0.79,
+      "y": 0.87,
+      "t": 3600.4,
+      "mode": "miss",
+      "frame": 92.95
+    },
+    {
+      "type": "pointerdown",
+      "id": 1,
+      "x": 0.79,
+      "y": 0.87,
+      "t": 3773.6,
+      "mode": "miss",
+      "frame": 88.55
+    },
+    {
+      "type": "pointermove",
+      "id": 1,
+      "x": 0.7836,
+      "y": 0.8702,
+      "t": 3788.7,
+      "mode": "miss",
+      "frame": 88.55
+    },
+    {
+      "type": "pointermove",
+      "id": 1,
+      "x": 0.7652,
+      "y": 0.871,
+      "t": 3807,
+      "mode": "miss",
+      "frame": 88.15
+    },
+    {
+      "type": "pointermove",
+      "id": 1,
+      "x": 0.7364,
+      "y": 0.8721,
+      "t": 3822.1,
+      "mode": "miss",
+      "frame": 87.75
+    },
+    {
+      "type": "pointermove",
+      "id": 1,
+      "x": 0.7002,
+      "y": 0.8735,
+      "t": 3840.1,
+      "mode": "miss",
+      "frame": 87.35
+    },
+    {
+      "type": "pointermove",
+      "id": 1,
+      "x": 0.66,
+      "y": 0.875,
+      "t": 3857,
+      "mode": "miss",
+      "frame": 86.95
+    },
+    {
+      "type": "pointermove",
+      "id": 1,
+      "x": 0.6198,
+      "y": 0.8765,
+      "t": 3873.7,
+      "mode": "miss",
+      "frame": 86.55
+    },
+    {
+      "type": "pointermove",
+      "id": 1,
+      "x": 0.5836,
+      "y": 0.8779,
+      "t": 3888.9,
+      "mode": "miss",
+      "frame": 86.15
+    },
+    {
+      "type": "pointermove",
+      "id": 1,
+      "x": 0.5548,
+      "y": 0.879,
+      "t": 3906.7,
+      "mode": "miss",
+      "frame": 85.75
+    },
+    {
+      "type": "pointermove",
+      "id": 1,
+      "x": 0.5364,
+      "y": 0.8798,
+      "t": 3923.7,
+      "mode": "miss",
+      "frame": 85.35
+    },
+    {
+      "type": "pointermove",
+      "id": 1,
+      "x": 0.53,
+      "y": 0.88,
+      "t": 3940.4,
+      "mode": "miss",
+      "frame": 84.95
+    },
+    {
+      "type": "pointerup",
+      "id": 1,
+      "x": 0.53,
+      "y": 0.88,
+      "t": 4084.9,
+      "mode": "miss",
+      "frame": 81.35
+    },
+    {
+      "type": "pointerdown",
+      "id": 1,
+      "x": 0.53,
+      "y": 0.7,
+      "t": 10641.1,
+      "mode": "holding",
+      "frame": 60
+    },
+    {
+      "type": "pointermove",
+      "id": 1,
+      "x": 0.5224,
+      "y": 0.7042,
+      "t": 10654.9,
+      "mode": "holding",
+      "frame": 60
+    },
+    {
+      "type": "pointermove",
+      "id": 1,
+      "x": 0.5004,
+      "y": 0.7162,
+      "t": 10673.4,
+      "mode": "return-neutral",
+      "frame": 60.46
+    },
+    {
+      "type": "pointermove",
+      "id": 1,
+      "x": 0.4661,
+      "y": 0.735,
+      "t": 10690.1,
+      "mode": "return-neutral",
+      "frame": 60.93
+    },
+    {
+      "type": "pointermove",
+      "id": 1,
+      "x": 0.4229,
+      "y": 0.7587,
+      "t": 10706.8,
+      "mode": "return-neutral",
+      "frame": 61.4
+    },
+    {
+      "type": "pointermove",
+      "id": 1,
+      "x": 0.375,
+      "y": 0.785,
+      "t": 10723.4,
+      "mode": "return-neutral",
+      "frame": 61.87
+    },
+    {
+      "type": "pointermove",
+      "id": 1,
+      "x": 0.3271,
+      "y": 0.8113,
+      "t": 10740.1,
+      "mode": "return-neutral",
+      "frame": 62.33
+    },
+    {
+      "type": "pointermove",
+      "id": 1,
+      "x": 0.2839,
+      "y": 0.835,
+      "t": 10756.7,
+      "mode": "return-neutral",
+      "frame": 62.8
+    },
+    {
+      "type": "pointermove",
+      "id": 1,
+      "x": 0.2496,
+      "y": 0.8538,
+      "t": 10773.4,
+      "mode": "return-neutral",
+      "frame": 63.26
+    },
+    {
+      "type": "pointermove",
+      "id": 1,
+      "x": 0.2276,
+      "y": 0.8658,
+      "t": 10790.1,
+      "mode": "return-neutral",
+      "frame": 63.73
+    },
+    {
+      "type": "pointermove",
+      "id": 1,
+      "x": 0.22,
+      "y": 0.87,
+      "t": 10806.7,
+      "mode": "return-neutral",
+      "frame": 64.2
+    },
+    {
+      "type": "pointerup",
+      "id": 1,
+      "x": 0.22,
+      "y": 0.87,
+      "t": 10809.5,
+      "mode": "return-neutral",
+      "frame": 64.66
+    },
+    {
+      "type": "pointerdown",
+      "id": 1,
+      "x": 0.05,
+      "y": 0.25,
+      "t": 14562.2,
+      "mode": "idle",
+      "frame": 58.25
+    },
+    {
+      "type": "pointerup",
+      "id": 1,
+      "x": 0.05,
+      "y": 0.25,
+      "t": 14562.4,
+      "mode": "idle",
+      "frame": 58.25
+    },
+    {
+      "type": "pointerdown",
+      "id": 1,
+      "x": 0.05,
+      "y": 0.25,
+      "t": 14562.7,
+      "mode": "idle",
+      "frame": 58.25
+    },
+    {
+      "type": "pointerup",
+      "id": 1,
+      "x": 0.05,
+      "y": 0.25,
+      "t": 14562.8,
+      "mode": "idle",
+      "frame": 58.25
+    },
+    {
+      "type": "pointerdown",
+      "id": 1,
+      "x": 0.05,
+      "y": 0.25,
+      "t": 14563.1,
+      "mode": "idle",
+      "frame": 58.25
+    },
+    {
+      "type": "pointerup",
+      "id": 1,
+      "x": 0.05,
+      "y": 0.25,
+      "t": 14563.1,
+      "mode": "idle",
+      "frame": 58.25
+    },
+    {
+      "type": "pointerdown",
+      "id": 1,
+      "x": 0.05,
+      "y": 0.25,
+      "t": 14563.2,
+      "mode": "idle",
+      "frame": 58.25
+    },
+    {
+      "type": "pointerup",
+      "id": 1,
+      "x": 0.05,
+      "y": 0.25,
+      "t": 14563.3,
+      "mode": "idle",
+      "frame": 58.25
+    },
+    {
+      "type": "pointerdown",
+      "id": 1,
+      "x": 0.05,
+      "y": 0.25,
+      "t": 14563.6,
+      "mode": "idle",
+      "frame": 58.25
+    },
+    {
+      "type": "pointerup",
+      "id": 1,
+      "x": 0.05,
+      "y": 0.25,
+      "t": 14563.6,
+      "mode": "idle",
+      "frame": 58.25
+    },
+    {
+      "type": "pointerdown",
+      "id": 1,
+      "x": 0.05,
+      "y": 0.25,
+      "t": 14563.9,
+      "mode": "idle",
+      "frame": 58.25
+    },
+    {
+      "type": "pointerup",
+      "id": 1,
+      "x": 0.05,
+      "y": 0.25,
+      "t": 14563.9,
+      "mode": "idle",
+      "frame": 58.25
+    },
+    {
+      "type": "pointerdown",
+      "id": 1,
+      "x": 0.05,
+      "y": 0.25,
+      "t": 14564.3,
+      "mode": "idle",
+      "frame": 58.25
+    },
+    {
+      "type": "pointerup",
+      "id": 1,
+      "x": 0.05,
+      "y": 0.25,
+      "t": 14564.3,
+      "mode": "idle",
+      "frame": 58.25
+    },
+    {
+      "type": "pointerdown",
+      "id": 1,
+      "x": 0.05,
+      "y": 0.25,
+      "t": 14564.4,
+      "mode": "idle",
+      "frame": 58.25
+    },
+    {
+      "type": "pointerup",
+      "id": 1,
+      "x": 0.05,
+      "y": 0.25,
+      "t": 14564.4,
+      "mode": "idle",
+      "frame": 58.25
+    }
+  ],
+  "final": [
+    {
+      "event": "approach",
+      "time": 865.3999999985099
+    },
+    {
+      "event": "drag-start",
+      "time": 3224.7000000029802,
+      "mode": "approach",
+      "frame": 93.34799999996008
+    },
+    {
+      "event": "missed",
+      "time": 3455.3000000044703
+    },
+    {
+      "event": "pointerup",
+      "time": 3600.39999999851
+    },
+    {
+      "event": "drag-start",
+      "time": 3773.60000000149,
+      "mode": "miss",
+      "frame": 88.5467999999602
+    },
+    {
+      "event": "pointerup",
+      "time": 4085
+    },
+    {
+      "event": "approach",
+      "time": 4223.70000000298
+    },
+    {
+      "event": "contact",
+      "time": 5740.39999999851,
+      "frame": 96
+    },
+    {
+      "event": "caught",
+      "time": 6239.10000000149,
+      "frame": 99
+    },
+    {
+      "event": "drag-start",
+      "time": 10641.20000000298,
+      "mode": "holding",
+      "frame": 59.997600000000006
+    },
+    {
+      "event": "released-to-pointer",
+      "time": 10655.10000000149
+    },
+    {
+      "event": "pointerup",
+      "time": 10809.5
+    },
+    {
+      "event": "ignored",
+      "time": 12656.60000000149,
+      "reason": "out-of-reach",
+      "fatigue": 0.28701400000000094
+    }
+  ],
+  "video": "evidence/a2-release/page@bf629c855020fada377358211bd4d85f.webm"
+}

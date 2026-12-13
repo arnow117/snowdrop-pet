@@ -1,0 +1,2948 @@
+{
+  "method": "Offline fixed-camera diagnostic on copies, no pet code changes. For each weighted arm try camera-ray offsets with common scale parameter between -0.012 and 0.012. Use earliest eligible ray/sphere front intersection. Check signed closest triangle separation from ideal analytic sphere, over 86 poses. No pointer. Units are percent of sphere radius.",
+  "summary": {
+    "freq": 30,
+    "poses": 86,
+    "noRays": 0,
+    "mean_median_p95_max_pct_before": [
+      5.771377947129713,
+      5.901006532937786,
+      8.817364382590915,
+      13.13774508120705
+    ],
+    "mean_median_p95_max_pct_after": [
+      0.0028173884787567388,
+      6.446797192016615e-12,
+      0.02066848026055768,
+      0.05746436924641034
+    ],
+    "maxDrift": 5.627077414027152e-14,
+    "maxMovePct": 26.701076013646475
+  },
+  "samples": [
+    {
+      "time": 0.1,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.370089796835793,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 6.948801891394959e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 225,
+        "vertex": 4612,
+        "scaleDelta": 0.0037975837221235764,
+        "maxMotionPct": 9.681862337403071,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.392569096131762,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -3.540454195615682e-12,
+          "negTriangle": 6
+        },
+        "rayCount": 210,
+        "vertex": 4636,
+        "scaleDelta": 0.004469240883840486,
+        "maxMotionPct": 11.375908882670144,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 0.2,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.501990896803911,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -6.948801891394959e-12,
+          "negTriangle": 6
+        },
+        "rayCount": 224,
+        "vertex": 4612,
+        "scaleDelta": 0.0038927882807191505,
+        "maxMotionPct": 9.924117720954706,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.533936839201682,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 1.3871182482822636e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 208,
+        "vertex": 4636,
+        "scaleDelta": 0.00457019697515193,
+        "maxMotionPct": 11.632320444383383,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 0.3,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.62601702436236,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 6.063688342491038e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 223,
+        "vertex": 4612,
+        "scaleDelta": 0.003982405954609192,
+        "maxMotionPct": 10.152126769697848,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.666721058125189,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 8.150971039906253e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 205,
+        "vertex": 4636,
+        "scaleDelta": 0.0046652552937473946,
+        "maxMotionPct": 11.873718787539921,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 0.4,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.742675343520871,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 1.0409992187108797e-11,
+          "negTriangle": 0
+        },
+        "rayCount": 221,
+        "vertex": 4612,
+        "scaleDelta": 0.0040667778648535435,
+        "maxMotionPct": 10.3667673827727,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.79151492843953,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -3.421558345762917e-12,
+          "negTriangle": 6
+        },
+        "rayCount": 205,
+        "vertex": 4636,
+        "scaleDelta": 0.00475475587299834,
+        "maxMotionPct": 12.100979087801484,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 0.5,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.851135580067056,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 3.5008222456647607e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 220,
+        "vertex": 4612,
+        "scaleDelta": 0.004145296068164939,
+        "maxMotionPct": 10.566498975152264,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.907488846427948,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 3.646139395484807e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 204,
+        "vertex": 4636,
+        "scaleDelta": 0.004838054647437362,
+        "maxMotionPct": 12.312473050690786,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 0.6,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.950141536826317,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.0000739849267180363,
+          "negTriangle": 2
+        },
+        "rayCount": 219,
+        "vertex": 4612,
+        "scaleDelta": 0.0042170237164465,
+        "maxMotionPct": 10.748943361308509,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 7.013317399270253,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 5.707000792932742e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 201,
+        "vertex": 4636,
+        "scaleDelta": 0.004914161464417033,
+        "maxMotionPct": 12.505691928807057,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 0.7,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 6.038296230390925,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.0002929614182928245,
+          "negTriangle": 2
+        },
+        "rayCount": 216,
+        "vertex": 4612,
+        "scaleDelta": 0.004280935568575561,
+        "maxMotionPct": 10.911497069816912,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 7.107526063595849,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 9.855144887795891e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 200,
+        "vertex": 4636,
+        "scaleDelta": 0.004981987174094149,
+        "maxMotionPct": 12.677875428764429,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 0.8,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 6.114302915704922,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.000597022482366391,
+          "negTriangle": 2
+        },
+        "rayCount": 216,
+        "vertex": 4612,
+        "scaleDelta": 0.00433607464768504,
+        "maxMotionPct": 11.05173021084761,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 7.188734414566846,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 1.1189420536143593e-11,
+          "negTriangle": 0
+        },
+        "rayCount": 200,
+        "vertex": 4636,
+        "scaleDelta": 0.005040517147114398,
+        "maxMotionPct": 12.826452232733079,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 0.9,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 6.177040403765886,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.0009327662812246023,
+          "negTriangle": 2
+        },
+        "rayCount": 214,
+        "vertex": 4612,
+        "scaleDelta": 0.004381616067157479,
+        "maxMotionPct": 11.167548535900137,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 7.255734853075302,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 4.095301494928587e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 199,
+        "vertex": 4636,
+        "scaleDelta": 0.005088857357718357,
+        "maxMotionPct": 12.949156708838307,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 1,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 6.225598069728234,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.0012348586794548894,
+          "negTriangle": 2
+        },
+        "rayCount": 212,
+        "vertex": 4612,
+        "scaleDelta": 0.004416871956010704,
+        "maxMotionPct": 11.2572058601817,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 7.3075928730181845,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 5.24462804350532e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 198,
+        "vertex": 4636,
+        "scaleDelta": 0.005126304218882716,
+        "maxMotionPct": 13.044206479126458,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 1.1,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 6.259320594244364,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.0014731766303433017,
+          "negTriangle": 6
+        },
+        "rayCount": 211,
+        "vertex": 4612,
+        "scaleDelta": 0.004441367391349926,
+        "maxMotionPct": 11.319497151518075,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 7.343586766810436,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 1.572067348053232e-11,
+          "negTriangle": 0
+        },
+        "rayCount": 197,
+        "vertex": 4636,
+        "scaleDelta": 0.005152312246672119,
+        "maxMotionPct": 13.110219643036004,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 1.2,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 6.277817732525971,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.001610816939840149,
+          "negTriangle": 2
+        },
+        "rayCount": 210,
+        "vertex": 4612,
+        "scaleDelta": 0.004454806104840614,
+        "maxMotionPct": 11.353670872941096,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 7.363326839113482,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 1.1691425235521936e-11,
+          "negTriangle": 0
+        },
+        "rayCount": 195,
+        "vertex": 4636,
+        "scaleDelta": 0.005166581464068676,
+        "maxMotionPct": 13.146436905478984,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 1.3,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 6.28097361119443,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.0016408234477352061,
+          "negTriangle": 2
+        },
+        "rayCount": 210,
+        "vertex": 4612,
+        "scaleDelta": 0.004457111193018726,
+        "maxMotionPct": 11.35953257965966,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 7.366694694404456,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 6.156162892376522e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 195,
+        "vertex": 4636,
+        "scaleDelta": 0.005169016250837544,
+        "maxMotionPct": 13.152616688453731,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 1.4,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 6.268952184142842,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.0015505011608676956,
+          "negTriangle": 2
+        },
+        "rayCount": 211,
+        "vertex": 4612,
+        "scaleDelta": 0.004448381078115515,
+        "maxMotionPct": 11.337332619025915,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 7.35386593566324,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 1.2550117484458576e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 197,
+        "vertex": 4636,
+        "scaleDelta": 0.005159742013274959,
+        "maxMotionPct": 13.129077482614427,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 1.5,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 6.242192917096136,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.001354596179950219,
+          "negTriangle": 6
+        },
+        "rayCount": 211,
+        "vertex": 4612,
+        "scaleDelta": 0.004428941645134632,
+        "maxMotionPct": 11.28789905218549,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 7.325306426859003,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 4.967204393848868e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 198,
+        "vertex": 4636,
+        "scaleDelta": 0.005139101719405792,
+        "maxMotionPct": 13.076689080184343,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 1.6,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 6.201400645195555,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.001081262786271568,
+          "negTriangle": 6
+        },
+        "rayCount": 213,
+        "vertex": 4612,
+        "scaleDelta": 0.0043993156010209145,
+        "maxMotionPct": 11.21255970602657,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 7.281761453719449,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -7.213014891067771e-12,
+          "negTriangle": 6
+        },
+        "rayCount": 198,
+        "vertex": 4636,
+        "scaleDelta": 0.005107647431143336,
+        "maxMotionPct": 12.996851188612688,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 1.7,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 6.147529890749004,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.0007672218668720264,
+          "negTriangle": 2
+        },
+        "rayCount": 214,
+        "vertex": 4612,
+        "scaleDelta": 0.004360205340961265,
+        "maxMotionPct": 11.113098739342574,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 7.224239886121954,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -5.997635092572835e-12,
+          "negTriangle": 6
+        },
+        "rayCount": 200,
+        "vertex": 4636,
+        "scaleDelta": 0.005066127129141895,
+        "maxMotionPct": 12.891460165732429,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 1.8,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 6.081764078939311,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.0004564281101386908,
+          "negTriangle": 6
+        },
+        "rayCount": 216,
+        "vertex": 4612,
+        "scaleDelta": 0.004312481015948277,
+        "maxMotionPct": 10.991726538132305,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 7.153993019612079,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 8.890767438990127e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 200,
+        "vertex": 4636,
+        "scaleDelta": 0.005015467284198882,
+        "maxMotionPct": 12.762865013177821,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 1.9,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 6.005490222368886,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.00019624843344340196,
+          "negTriangle": 2
+        },
+        "rayCount": 218,
+        "vertex": 4612,
+        "scaleDelta": 0.004257160933799131,
+        "maxMotionPct": 10.851030123878889,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 7.072491309660339,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 2.9988175462864176e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 200,
+        "vertex": 4636,
+        "scaleDelta": 0.004956751758911526,
+        "maxMotionPct": 12.613814090353115,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 2,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.920269755797935,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.00003340637943964715,
+          "negTriangle": 2
+        },
+        "rayCount": 219,
+        "vertex": 4612,
+        "scaleDelta": 0.004195389150094986,
+        "maxMotionPct": 10.69391642845785,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.981410453422888,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -1.7173844978732787e-13,
+          "negTriangle": 6
+        },
+        "rayCount": 203,
+        "vertex": 4636,
+        "scaleDelta": 0.004891197719741669,
+        "maxMotionPct": 12.447394253622253,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 2.1,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.827806286306826,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -3.685771345435729e-12,
+          "negTriangle": 6
+        },
+        "rayCount": 220,
+        "vertex": 4612,
+        "scaleDelta": 0.004128410919935321,
+        "maxMotionPct": 10.523550120897658,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.8825694387694,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 1.3910814432773557e-11,
+          "negTriangle": 0
+        },
+        "rayCount": 204,
+        "vertex": 4636,
+        "scaleDelta": 0.004820129298744202,
+        "maxMotionPct": 12.266964274747709,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 2.2,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.729911078650671,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -9.247454988548425e-13,
+          "negTriangle": 6
+        },
+        "rayCount": 222,
+        "vertex": 4612,
+        "scaleDelta": 0.0040575467049137615,
+        "maxMotionPct": 10.343287732020292,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.777900254895922,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 1.0436413487076078e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 205,
+        "vertex": 4636,
+        "scaleDelta": 0.004744949765124407,
+        "maxMotionPct": 12.076084446790684,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 2.3,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.628467119498271,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 9.907987487730454e-13,
+          "negTriangle": 0
+        },
+        "rayCount": 223,
+        "vertex": 4612,
+        "scaleDelta": 0.003984165421522912,
+        "maxMotionPct": 10.156609804657293,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.669412946049994,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 2.1797572473007e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 205,
+        "vertex": 4636,
+        "scaleDelta": 0.004667112952976282,
+        "maxMotionPct": 11.87844425335351,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 2.4,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.525392597840994,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 9.538089288188517e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 223,
+        "vertex": 4612,
+        "scaleDelta": 0.003909657581892434,
+        "maxMotionPct": 9.967052711133185,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.559156847418941,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 3.2630305459592296e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 208,
+        "vertex": 4636,
+        "scaleDelta": 0.004588094648052321,
+        "maxMotionPct": 11.677789870699181,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 2.5,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.422604522209508,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -4.253829294732275e-12,
+          "negTriangle": 6
+        },
+        "rayCount": 225,
+        "vertex": 4612,
+        "scaleDelta": 0.0038354089206633635,
+        "maxMotionPct": 9.77814163918573,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.449181932541122,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -1.941965547595169e-12,
+          "negTriangle": 6
+        },
+        "rayCount": 209,
+        "vertex": 4636,
+        "scaleDelta": 0.00450936456796458,
+        "maxMotionPct": 11.477853103569108,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 2.6,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.3219566875353665,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 6.473218491983897e-13,
+          "negTriangle": 0
+        },
+        "rayCount": 226,
+        "vertex": 4612,
+        "scaleDelta": 0.0037627750283810713,
+        "maxMotionPct": 9.593326065983575,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.341501054735655,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 7.530070490675146e-13,
+          "negTriangle": 0
+        },
+        "rayCount": 210,
+        "vertex": 4636,
+        "scaleDelta": 0.004432359486586712,
+        "maxMotionPct": 11.282283148826219,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 2.7,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.225241754244179,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -6.499639791951178e-12,
+          "negTriangle": 6
+        },
+        "rayCount": 229,
+        "vertex": 4612,
+        "scaleDelta": 0.00369305742970516,
+        "maxMotionPct": 9.415918836473253,
+        "maxProjectedDeltaPixels": 5.1879090383252024e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.238053789121281,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -4.161354744846791e-12,
+          "negTriangle": 6
+        },
+        "rayCount": 210,
+        "vertex": 4636,
+        "scaleDelta": 0.004358457959940276,
+        "maxMotionPct": 11.094582349434196,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 2.8,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.134176169003766,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 1.8362803477260443e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 233,
+        "vertex": 4612,
+        "scaleDelta": 0.0036274814581802595,
+        "maxMotionPct": 9.249039747196742,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.140672490609871,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 3.1045027461555423e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 210,
+        "vertex": 4636,
+        "scaleDelta": 0.00428895701516252,
+        "maxMotionPct": 10.918046863764435,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 2.9,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.050348334859057,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 4.821887244028821e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 235,
+        "vertex": 4612,
+        "scaleDelta": 0.0035671761962912107,
+        "maxMotionPct": 9.095564329991426,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.051051083035709,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 4.346303844617759e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 215,
+        "vertex": 4636,
+        "scaleDelta": 0.004225051072640262,
+        "maxMotionPct": 10.755712947611562,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 3,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 4.975191956545291,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 6.433586542032975e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 236,
+        "vertex": 4612,
+        "scaleDelta": 0.0035131566717159224,
+        "maxMotionPct": 8.958078335581297,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 5.970716991769561,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 7.569702440626067e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 215,
+        "vertex": 4636,
+        "scaleDelta": 0.004167813287634381,
+        "maxMotionPct": 10.610309337377291,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 3.1,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 4.909962555773879,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -1.809859047758763e-12,
+          "negTriangle": 6
+        },
+        "rayCount": 236,
+        "vertex": 4612,
+        "scaleDelta": 0.003466308434048493,
+        "maxMotionPct": 8.838838249963699,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 5.901006532937786,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 4.6633594442251336e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 216,
+        "vertex": 4636,
+        "scaleDelta": 0.004118179426650936,
+        "maxMotionPct": 10.484216044989944,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 3.2,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 4.855717401887959,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -5.548472993129054e-12,
+          "negTriangle": 6
+        },
+        "rayCount": 238,
+        "vertex": 4612,
+        "scaleDelta": 0.0034273745809669798,
+        "maxMotionPct": 8.739738037003674,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 5.8430439821084335,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 6.446797192016615e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 217,
+        "vertex": 4636,
+        "scaleDelta": 0.0040769343360513854,
+        "maxMotionPct": 10.379429729693499,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 3.3,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 4.813299032836929,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -5.4692090932272105e-12,
+          "negTriangle": 6
+        },
+        "rayCount": 240,
+        "vertex": 4612,
+        "scaleDelta": 0.003396945261329387,
+        "maxMotionPct": 8.662282195020394,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 5.7977244681684965,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -4.13493344487951e-12,
+          "negTriangle": 6
+        },
+        "rayCount": 217,
+        "vertex": 4636,
+        "scaleDelta": 0.004044701018047103,
+        "maxMotionPct": 10.297535704210178,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 3.4,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 4.783322482596597,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -1.2946436983967793e-12,
+          "negTriangle": 6
+        },
+        "rayCount": 240,
+        "vertex": 4612,
+        "scaleDelta": 0.0033754496539271095,
+        "maxMotionPct": 8.607565140710578,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 5.765700776631345,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 5.363523893358086e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 217,
+        "vertex": 4636,
+        "scaleDelta": 0.004021932300873443,
+        "maxMotionPct": 10.239686559403921,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 3.5,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 4.766166284720905,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -1.4663821481841072e-12,
+          "negTriangle": 6
+        },
+        "rayCount": 240,
+        "vertex": 4612,
+        "scaleDelta": 0.0033631504043658556,
+        "maxMotionPct": 8.576256890018792,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 5.747374101528493,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -7.001644491329521e-13,
+          "negTriangle": 6
+        },
+        "rayCount": 218,
+        "vertex": 4636,
+        "scaleDelta": 0.004008905075465918,
+        "maxMotionPct": 10.206587352287718,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 3.6,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 4.761967286944221,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 1.2906805034016872e-11,
+          "negTriangle": 0
+        },
+        "rayCount": 240,
+        "vertex": 4612,
+        "scaleDelta": 0.0033601404963270465,
+        "maxMotionPct": 8.568594986474807,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 5.742888755228302,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 2.681761946679043e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 218,
+        "vertex": 4636,
+        "scaleDelta": 0.004005717066614345,
+        "maxMotionPct": 10.198487287685774,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 3.7,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 4.770619286576506,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 7.754651540397035e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 240,
+        "vertex": 4612,
+        "scaleDelta": 0.0033663425353192,
+        "maxMotionPct": 8.584382628298764,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 5.752130828184202,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 5.812685992801866e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 217,
+        "vertex": 4636,
+        "scaleDelta": 0.004012286111783281,
+        "maxMotionPct": 10.215177832902484,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 3.8,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 4.791775477685104,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 9.670195788024923e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 240,
+        "vertex": 4612,
+        "scaleDelta": 0.003381510429212531,
+        "maxMotionPct": 8.622992956952274,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 5.77473078157624,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 6.076898992474678e-13,
+          "negTriangle": 0
+        },
+        "rayCount": 217,
+        "vertex": 4636,
+        "scaleDelta": 0.0040283519298109915,
+        "maxMotionPct": 10.255997223028675,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 3.9,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 4.82485468484018,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 5.2182067435380396e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 240,
+        "vertex": 4612,
+        "scaleDelta": 0.003405233458466661,
+        "maxMotionPct": 8.683379487255971,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 5.81006995000399,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -2.1137039973824968e-13,
+          "negTriangle": 6
+        },
+        "rayCount": 217,
+        "vertex": 4636,
+        "scaleDelta": 0.004053480373340523,
+        "maxMotionPct": 10.319841339311248,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 4,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 4.869051340379697,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 4.2141973447813535e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 238,
+        "vertex": 4612,
+        "scaleDelta": 0.003436942734774684,
+        "maxMotionPct": 8.7640926696526,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 5.857290923445679,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 2.774236496564527e-13,
+          "negTriangle": 0
+        },
+        "rayCount": 216,
+        "vertex": 4636,
+        "scaleDelta": 0.0040870701681179344,
+        "maxMotionPct": 10.405180961976058,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 4.1,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 4.9233491388053565,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 1.4293923282299136e-11,
+          "negTriangle": 0
+        },
+        "rayCount": 236,
+        "vertex": 4612,
+        "scaleDelta": 0.003475920048751524,
+        "maxMotionPct": 8.863302576144582,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 5.915311762518109,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 6.526061091918459e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 216,
+        "vertex": 4636,
+        "scaleDelta": 0.004128362146231579,
+        "maxMotionPct": 10.51008540474566,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 4.2,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 4.98653826982773,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 6.0108457425564755e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 236,
+        "vertex": 4612,
+        "scaleDelta": 0.0035213091007293418,
+        "maxMotionPct": 8.978827681514252,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 5.982843974421173,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -1.0476045437027e-11,
+          "negTriangle": 6
+        },
+        "rayCount": 215,
+        "vertex": 4636,
+        "scaleDelta": 0.004176450976201895,
+        "maxMotionPct": 10.632252524291895,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 4.3,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.057236088587194,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 6.539271741902099e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 235,
+        "vertex": 4612,
+        "scaleDelta": 0.003572129092233034,
+        "maxMotionPct": 9.108169667165562,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.05841413593385,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 6.31469069218021e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 213,
+        "vertex": 4636,
+        "scaleDelta": 0.004230299377258939,
+        "maxMotionPct": 10.769045055843941,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 4.4,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.133911026868682,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 8.058496490020769e-13,
+          "negTriangle": 0
+        },
+        "rayCount": 233,
+        "vertex": 4612,
+        "scaleDelta": 0.0036272906278191908,
+        "maxMotionPct": 9.24855410272429,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.140388993204103,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -1.875912297676966e-12,
+          "negTriangle": 6
+        },
+        "rayCount": 210,
+        "vertex": 4636,
+        "scaleDelta": 0.004288754777500126,
+        "maxMotionPct": 10.917533154634336,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 4.5,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.214909483349069,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 6.209005492311085e-13,
+          "negTriangle": 0
+        },
+        "rayCount": 229,
+        "vertex": 4612,
+        "scaleDelta": 0.003685613835696433,
+        "maxMotionPct": 9.396976755474439,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.227003796447856,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -1.3474862983313417e-12,
+          "negTriangle": 6
+        },
+        "rayCount": 210,
+        "vertex": 4636,
+        "scaleDelta": 0.004350568332672111,
+        "maxMotionPct": 11.074542913706647,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 4.6,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.298485356145502,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 8.930399388941049e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 226,
+        "vertex": 4612,
+        "scaleDelta": 0.0037458485628529825,
+        "maxMotionPct": 9.550255144797857,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.316393543418816,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 4.042458894994026e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 210,
+        "vertex": 4636,
+        "scaleDelta": 0.004414416167493496,
+        "maxMotionPct": 11.236710490590012,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 4.7,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.382831800516315,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 7.794283490347957e-13,
+          "negTriangle": 0
+        },
+        "rayCount": 225,
+        "vertex": 4612,
+        "scaleDelta": 0.003806696435896262,
+        "maxMotionPct": 9.705084796947023,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.406626712620887,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 3.5008222456647607e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 210,
+        "vertex": 4636,
+        "scaleDelta": 0.004478922631845794,
+        "maxMotionPct": 11.400541301078409,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 4.8,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.466118088527738,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 6.843116691525834e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 224,
+        "vertex": 4612,
+        "scaleDelta": 0.0038668345058923137,
+        "maxMotionPct": 9.858099473331,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.4957409709187885,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 7.397963990838739e-13,
+          "negTriangle": 0
+        },
+        "rayCount": 209,
+        "vertex": 4636,
+        "scaleDelta": 0.004542685285632508,
+        "maxMotionPct": 11.562473542515987,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 4.9,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.546540481306796,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 7.477227890740583e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 223,
+        "vertex": 4612,
+        "scaleDelta": 0.003924940117625342,
+        "maxMotionPct": 10.005934451590385,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.581780246473984,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 4.3595144946014e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 207,
+        "vertex": 4636,
+        "scaleDelta": 0.004604301240239916,
+        "maxMotionPct": 11.718945095415597,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 5,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.622314605036928,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 3.5272435456320415e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 223,
+        "vertex": 4612,
+        "scaleDelta": 0.003979716564382452,
+        "maxMotionPct": 10.145291741700808,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.662832473082561,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -8.758660939153722e-12,
+          "negTriangle": 6
+        },
+        "rayCount": 206,
+        "vertex": 4636,
+        "scaleDelta": 0.004662394396839353,
+        "maxMotionPct": 11.86646263462595,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 5.1,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.691726409092059,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 9.39277213836847e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 222,
+        "vertex": 4612,
+        "scaleDelta": 0.004029919015582806,
+        "maxMotionPct": 10.2730059365953,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.737067242098341,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 7.503649190707865e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 205,
+        "vertex": 4636,
+        "scaleDelta": 0.004715643037879191,
+        "maxMotionPct": 12.001671573545494,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 5.2,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.753171782140558,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 6.209005492311085e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 221,
+        "vertex": 4612,
+        "scaleDelta": 0.004074380140545175,
+        "maxMotionPct": 10.386109238709318,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.80277254859448,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 2.311863747137106e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 205,
+        "vertex": 4636,
+        "scaleDelta": 0.004762807155204607,
+        "maxMotionPct": 12.121425284887009,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 5.3,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.805189631665488,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 6.2750587422292874e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 220,
+        "vertex": 4612,
+        "scaleDelta": 0.004112034804110598,
+        "maxMotionPct": 10.481894087058215,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.8583897936108515,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -7.886758040233442e-12,
+          "negTriangle": 6
+        },
+        "rayCount": 205,
+        "vertex": 4636,
+        "scaleDelta": 0.004802754841359169,
+        "maxMotionPct": 12.222851901608912,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 5.4,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.846492585285323,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 1.6116992980041538e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 220,
+        "vertex": 4612,
+        "scaleDelta": 0.004141943184441166,
+        "maxMotionPct": 10.557971748178344,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.902546207288142,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 2.351495697088028e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 204,
+        "vertex": 4636,
+        "scaleDelta": 0.004834487039030888,
+        "maxMotionPct": 12.30341692500072,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 5.5,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.875994532244816,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.0000022497411940150352,
+          "negTriangle": 2
+        },
+        "rayCount": 219,
+        "vertex": 4612,
+        "scaleDelta": 0.004163311663711644,
+        "maxMotionPct": 10.612325237371307,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.934083889966825,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 2.813868446515449e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 203,
+        "vertex": 4636,
+        "scaleDelta": 0.00485715993973912,
+        "maxMotionPct": 12.360979859366342,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 5.6,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.892834280804831,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.0000097851260649656,
+          "negTriangle": 2
+        },
+        "rayCount": 219,
+        "vertex": 4612,
+        "scaleDelta": 0.004175510872839849,
+        "maxMotionPct": 10.643355014767776,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.952084729944389,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 7.358332040887817e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 203,
+        "vertex": 4636,
+        "scaleDelta": 0.004870104352626692,
+        "maxMotionPct": 12.393843169069296,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 5.7,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.896394692971983,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.000012056936574523805,
+          "negTriangle": 2
+        },
+        "rayCount": 219,
+        "vertex": 4612,
+        "scaleDelta": 0.004178090331918849,
+        "maxMotionPct": 10.649916053804182,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.955890546068335,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -6.631746291787584e-12,
+          "negTriangle": 6
+        },
+        "rayCount": 203,
+        "vertex": 4636,
+        "scaleDelta": 0.004872841428992691,
+        "maxMotionPct": 12.400792017248975,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 5.8,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.886316769250306,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.000006240035789897908,
+          "negTriangle": 2
+        },
+        "rayCount": 219,
+        "vertex": 4612,
+        "scaleDelta": 0.004170789218253201,
+        "maxMotionPct": 10.631345106886613,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.945117917840048,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -2.2986530971534654e-12,
+          "negTriangle": 6
+        },
+        "rayCount": 203,
+        "vertex": 4636,
+        "scaleDelta": 0.004865094225657618,
+        "maxMotionPct": 12.381123490424063,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 5.9,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.8625082887749125,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -3.826024853117046e-8,
+          "negTriangle": 2
+        },
+        "rayCount": 220,
+        "vertex": 4612,
+        "scaleDelta": 0.0041535429099386345,
+        "maxMotionPct": 10.587477284483322,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.919667301163401,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 5.6541581929981794e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 204,
+        "vertex": 4636,
+        "scaleDelta": 0.004846794718540215,
+        "maxMotionPct": 12.334664334949272,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 6,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.825146759175661,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 1.809859047758763e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 220,
+        "vertex": 4612,
+        "scaleDelta": 0.004126485089002596,
+        "maxMotionPct": 10.518651405286194,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.879726179260199,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 4.967204393848868e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 204,
+        "vertex": 4636,
+        "scaleDelta": 0.004818086028194557,
+        "maxMotionPct": 12.26177660796942,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 6.1,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.774676589900119,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 4.980415043832508e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 221,
+        "vertex": 4612,
+        "scaleDelta": 0.004089945336952061,
+        "maxMotionPct": 10.425703948260173,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.825766159814084,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -4.993625693816149e-12,
+          "negTriangle": 6
+        },
+        "rayCount": 205,
+        "vertex": 4636,
+        "scaleDelta": 0.004779319784943281,
+        "maxMotionPct": 12.16335106089064,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 6.2,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.7118005660800035,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 1.4069342232577245e-11,
+          "negTriangle": 0
+        },
+        "rayCount": 222,
+        "vertex": 4612,
+        "scaleDelta": 0.004044442308370311,
+        "maxMotionPct": 10.309951820468285,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.758534094847081,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 2.1533359473334188e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 205,
+        "vertex": 4636,
+        "scaleDelta": 0.004731048730898468,
+        "maxMotionPct": 12.040788498114015,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 6.3,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.6374658607137125,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 7.397963990838739e-13,
+          "negTriangle": 0
+        },
+        "rayCount": 223,
+        "vertex": 4612,
+        "scaleDelta": 0.003990672715667998,
+        "maxMotionPct": 10.173164524341226,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.679037462719763,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 5.522051693161773e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 205,
+        "vertex": 4636,
+        "scaleDelta": 0.004674014820008621,
+        "maxMotionPct": 11.895969764058254,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 6.4,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.552844974392759,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 2.0476507474642937e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 223,
+        "vertex": 4612,
+        "scaleDelta": 0.003929496492052209,
+        "maxMotionPct": 10.017526644218124,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.588524405580034,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 8.890767438990127e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 207,
+        "vertex": 4636,
+        "scaleDelta": 0.004609133224714457,
+        "maxMotionPct": 11.731215380922396,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 6.5,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": 5.459312127829088,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -4.0292482450103846e-12,
+          "negTriangle": 6
+        },
+        "rayCount": 225,
+        "vertex": 4612,
+        "scaleDelta": 0.003861918612966031,
+        "maxMotionPct": 9.84559185642481,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 6.488458954525485,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 5.033257643767071e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 209,
+        "vertex": 4636,
+        "scaleDelta": 0.004537472781444674,
+        "maxMotionPct": 11.549236169855728,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 6.6,
+      "guard": 0.14904226617617441,
+      "left": {
+        "before": {
+          "distPct": 6.130822380165402,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -1.6645418979387164e-12,
+          "negTriangle": 6
+        },
+        "rayCount": 223,
+        "vertex": 4548,
+        "scaleDelta": 0.004339756060667277,
+        "maxMotionPct": 11.06216826017474,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 5.149149851567809,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 4.2009866947977125e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 242,
+        "vertex": 4636,
+        "scaleDelta": 0.0035077818663220572,
+        "maxMotionPct": 8.927539644422344,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 6.7,
+      "guard": 0.29475517441090415,
+      "left": {
+        "before": {
+          "distPct": 7.824595860889426,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -4.518042294405087e-12,
+          "negTriangle": 6
+        },
+        "rayCount": 192,
+        "vertex": 4548,
+        "scaleDelta": 0.005630928636574772,
+        "maxMotionPct": 14.347661834167253,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 2.5843609671328953,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -8.164181689889894e-12,
+          "negTriangle": 6
+        },
+        "rayCount": 346,
+        "vertex": 4636,
+        "scaleDelta": 0.00170802119353608,
+        "maxMotionPct": 4.346033235457085,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 6.8,
+      "guard": 0.4338837391175582,
+      "left": {
+        "before": {
+          "distPct": 8.999222610156604,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 3.989616295059463e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 182,
+        "vertex": 4484,
+        "scaleDelta": 0.006523554773431028,
+        "maxMotionPct": 16.61280837867037,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 0.6406079358705231,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.03920606994104541,
+          "negTriangle": 5
+        },
+        "rayCount": 431,
+        "vertex": 4635,
+        "scaleDelta": 0.0004537966796089865,
+        "maxMotionPct": 1.1543345104519445,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 6.9,
+      "guard": 0.563320058063622,
+      "left": {
+        "before": {
+          "distPct": 9.427997854747021,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.0008569840786821805,
+          "negTriangle": 2
+        },
+        "rayCount": 196,
+        "vertex": 4484,
+        "scaleDelta": 0.006805173152705235,
+        "maxMotionPct": 17.31917277751666,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": -0.5093827282099416,
+          "negTriangle": 31
+        },
+        "after": {
+          "distPct": -0.0002797315570120795,
+          "negTriangle": 6
+        },
+        "rayCount": 505,
+        "vertex": 4571,
+        "scaleDelta": -0.00034305333611284183,
+        "maxMotionPct": 0.8723566562954649,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 7,
+      "guard": 0.6801727377709191,
+      "left": {
+        "before": {
+          "distPct": 9.303965548313188,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.00015530052010366286,
+          "negTriangle": 6
+        },
+        "rayCount": 245,
+        "vertex": 3268,
+        "scaleDelta": 0.0064695805568038,
+        "maxMotionPct": 16.454820644852987,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": -1.0261344844866884,
+          "negTriangle": 54
+        },
+        "after": {
+          "distPct": -0.00000980052482132733,
+          "negTriangle": 6
+        },
+        "rayCount": 534,
+        "vertex": 4571,
+        "scaleDelta": -0.0006858639517265397,
+        "maxMotionPct": 1.7435630155513493,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 7.1,
+      "guard": 0.7818314824680298,
+      "left": {
+        "before": {
+          "distPct": 8.817364382590915,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.000020483948029769325,
+          "negTriangle": 6
+        },
+        "rayCount": 296,
+        "vertex": 3332,
+        "scaleDelta": 0.005951687268056727,
+        "maxMotionPct": 15.128780699439407,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": -1.082384226988392,
+          "negTriangle": 60
+        },
+        "after": {
+          "distPct": -0.0010690570535093402,
+          "negTriangle": 3
+        },
+        "rayCount": 541,
+        "vertex": 4571,
+        "scaleDelta": -0.0007235931158316999,
+        "maxMotionPct": 1.8389697119445296,
+        "maxProjectedDeltaPixels": 5.033011044967376e-14
+      }
+    },
+    {
+      "time": 7.2,
+      "guard": 0.8660254037844386,
+      "left": {
+        "before": {
+          "distPct": 8.093952372015234,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.0067455749198646366,
+          "negTriangle": 8
+        },
+        "rayCount": 348,
+        "vertex": 3460,
+        "scaleDelta": 0.0053664536002395735,
+        "maxMotionPct": 13.634106081291819,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": -0.8240916616394363,
+          "negTriangle": 53
+        },
+        "after": {
+          "distPct": -0.040134319416056496,
+          "negTriangle": 6
+        },
+        "rayCount": 544,
+        "vertex": 4571,
+        "scaleDelta": -0.0005444974540281811,
+        "maxMotionPct": 1.3834844600251748,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 7.3,
+      "guard": 0.9308737486442042,
+      "left": {
+        "before": {
+          "distPct": 6.772279810173275,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 7.781072840364317e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 377,
+        "vertex": 2052,
+        "scaleDelta": 0.004597275399458534,
+        "maxMotionPct": 11.674829574139586,
+        "maxProjectedDeltaPixels": 5.1879090383252024e-14
+      },
+      "right": {
+        "before": {
+          "distPct": -0.3718807390255935,
+          "negTriangle": 28
+        },
+        "after": {
+          "distPct": -0.020648508198014046,
+          "negTriangle": 5
+        },
+        "rayCount": 529,
+        "vertex": 4570,
+        "scaleDelta": -0.00025446084304148187,
+        "maxMotionPct": 0.6464246764588236,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 7.4,
+      "guard": 0.9749279121818235,
+      "left": {
+        "before": {
+          "distPct": 4.984193734770466,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 1.3673022733068026e-11,
+          "negTriangle": 0
+        },
+        "rayCount": 407,
+        "vertex": 1988,
+        "scaleDelta": 0.0032673658259416705,
+        "maxMotionPct": 8.294644694677114,
+        "maxProjectedDeltaPixels": 5.1879090383252024e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 0.2466865599208002,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.005817270029228531,
+          "negTriangle": 8
+        },
+        "rayCount": 502,
+        "vertex": 4634,
+        "scaleDelta": 0.00019013370189679968,
+        "maxMotionPct": 0.4829431473788691,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 7.5,
+      "guard": 0.9972037971811801,
+      "left": {
+        "before": {
+          "distPct": 3.4595865877951417,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 2.1269146473661375e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 434,
+        "vertex": 1988,
+        "scaleDelta": 0.0022091968086461744,
+        "maxMotionPct": 5.60694121363218,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 1.0314400690027699,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.004032388707951646,
+          "negTriangle": 2
+        },
+        "rayCount": 468,
+        "vertex": 4634,
+        "scaleDelta": 0.000803424593520008,
+        "maxMotionPct": 2.0405335643495723,
+        "maxProjectedDeltaPixels": 5.033011044967376e-14
+      }
+    },
+    {
+      "time": 7.6,
+      "guard": 0.9972037971811801,
+      "left": {
+        "before": {
+          "distPct": 2.218779757525849,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.012603007829914779,
+          "negTriangle": 3
+        },
+        "rayCount": 486,
+        "vertex": 1988,
+        "scaleDelta": 0.001413402853873702,
+        "maxMotionPct": 3.586674210419633,
+        "maxProjectedDeltaPixels": 5.1879090383252024e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 1.985998818726245,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.0149556987045205,
+          "negTriangle": 7
+        },
+        "rayCount": 416,
+        "vertex": 4634,
+        "scaleDelta": 0.0015873183885999342,
+        "maxMotionPct": 4.031308436339091,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 7.7,
+      "guard": 0.9749279121818235,
+      "left": {
+        "before": {
+          "distPct": 1.286356604136689,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.02066848026055768,
+          "negTriangle": 3
+        },
+        "rayCount": 513,
+        "vertex": 2053,
+        "scaleDelta": 0.0008277247671428789,
+        "maxMotionPct": 2.100339902270678,
+        "maxProjectedDeltaPixels": 5.1879090383252024e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 3.0887868613650267,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.04583315778224172,
+          "negTriangle": 6
+        },
+        "rayCount": 368,
+        "vertex": 4636,
+        "scaleDelta": 0.002511150583232702,
+        "maxMotionPct": 6.377630085234454,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 7.8,
+      "guard": 0.9308737486442039,
+      "left": {
+        "before": {
+          "distPct": 0.6965352771519971,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.00025134240242790236,
+          "negTriangle": 2
+        },
+        "rayCount": 551,
+        "vertex": 2053,
+        "scaleDelta": 0.00044318929662812145,
+        "maxMotionPct": 1.1246407275451644,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 4.314320897475523,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.0009878656385293861,
+          "negTriangle": 2
+        },
+        "rayCount": 308,
+        "vertex": 4636,
+        "scaleDelta": 0.0033608047816606756,
+        "maxMotionPct": 8.53601305063329,
+        "maxProjectedDeltaPixels": 5.033011044967376e-14
+      }
+    },
+    {
+      "time": 7.9,
+      "guard": 0.866025403784438,
+      "left": {
+        "before": {
+          "distPct": 0.08466587594621865,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.014027368348044687,
+          "negTriangle": 3
+        },
+        "rayCount": 586,
+        "vertex": 4293,
+        "scaleDelta": 0.000059075310142153725,
+        "maxMotionPct": 0.14993196456421268,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 5.634716705120615,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -6.97522319136224e-12,
+          "negTriangle": 6
+        },
+        "rayCount": 241,
+        "vertex": 4636,
+        "scaleDelta": 0.004290183003032189,
+        "maxMotionPct": 10.89764755124689,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 8,
+      "guard": 0.7818314824680289,
+      "left": {
+        "before": {
+          "distPct": -1.1232595905024465,
+          "negTriangle": 67
+        },
+        "after": {
+          "distPct": -0.049743000418299425,
+          "negTriangle": 6
+        },
+        "rayCount": 618,
+        "vertex": 4293,
+        "scaleDelta": -0.0006392077101702309,
+        "maxMotionPct": 1.6226909064813695,
+        "maxProjectedDeltaPixels": 5.1879090383252024e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 7.010638856839072,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 5.02004699378343e-13,
+          "negTriangle": 0
+        },
+        "rayCount": 192,
+        "vertex": 4636,
+        "scaleDelta": 0.005286612178063921,
+        "maxMotionPct": 13.430703045401406,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 8.1,
+      "guard": 0.6801727377709177,
+      "left": {
+        "before": {
+          "distPct": -2.2404124174074993,
+          "negTriangle": 151
+        },
+        "after": {
+          "distPct": -0.03419008274270432,
+          "negTriangle": 6
+        },
+        "rayCount": 646,
+        "vertex": 4358,
+        "scaleDelta": -0.0013076224273397274,
+        "maxMotionPct": 3.3206442776338116,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 8.363481850036344,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.007385983510649993,
+          "negTriangle": 6
+        },
+        "rayCount": 145,
+        "vertex": 4636,
+        "scaleDelta": 0.00633298321516329,
+        "maxMotionPct": 16.092087714175356,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 8.2,
+      "guard": 0.5633200580636196,
+      "left": {
+        "before": {
+          "distPct": -3.1954892617555566,
+          "negTriangle": 206
+        },
+        "after": {
+          "distPct": -0.01853454263047525,
+          "negTriangle": 8
+        },
+        "rayCount": 668,
+        "vertex": 4422,
+        "scaleDelta": -0.0018777980102974157,
+        "maxMotionPct": 4.770610230736309,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 9.548828727108464,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -0.024871166394836594,
+          "negTriangle": 3
+        },
+        "rayCount": 99,
+        "vertex": 4637,
+        "scaleDelta": 0.007345800884356324,
+        "maxMotionPct": 18.669963567561645,
+        "maxProjectedDeltaPixels": 5.1879090383252024e-14
+      }
+    },
+    {
+      "time": 8.3,
+      "guard": 0.433883739117555,
+      "left": {
+        "before": {
+          "distPct": -3.931270033364422,
+          "negTriangle": 238
+        },
+        "after": {
+          "distPct": -0.015592936032209742,
+          "negTriangle": 6
+        },
+        "rayCount": 674,
+        "vertex": 4486,
+        "scaleDelta": -0.0023124817947813847,
+        "maxMotionPct": 5.877938035744238,
+        "maxProjectedDeltaPixels": 5.1879090383252024e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 10.641664965077627,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": -2.2193891972516216e-12,
+          "negTriangle": 6
+        },
+        "rayCount": 71,
+        "vertex": 4637,
+        "scaleDelta": 0.008240505440654688,
+        "maxMotionPct": 20.94955891021437,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 8.4,
+      "guard": 0.29475517441090077,
+      "left": {
+        "before": {
+          "distPct": -4.365652946151045,
+          "negTriangle": 237
+        },
+        "after": {
+          "distPct": -0.02443218917610939,
+          "negTriangle": 4
+        },
+        "rayCount": 660,
+        "vertex": 4550,
+        "scaleDelta": -0.0025691179193743086,
+        "maxMotionPct": 6.534101827965033,
+        "maxProjectedDeltaPixels": 5.1879090383252024e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 11.612003636799315,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 3.381926395811995e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 39,
+        "vertex": 4637,
+        "scaleDelta": 0.009086799010848967,
+        "maxMotionPct": 23.10807728196222,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 8.5,
+      "guard": 0.14904226617617075,
+      "left": {
+        "before": {
+          "distPct": -4.391406858853592,
+          "negTriangle": 197
+        },
+        "after": {
+          "distPct": -0.05746436924641034,
+          "negTriangle": 8
+        },
+        "rayCount": 633,
+        "vertex": 4614,
+        "scaleDelta": -0.00258415190804262,
+        "maxMotionPct": 6.576651658141243,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 12.449783675033597,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 5.812685992801866e-12,
+          "negTriangle": 0
+        },
+        "rayCount": 27,
+        "vertex": 4637,
+        "scaleDelta": 0.00984960127847434,
+        "maxMotionPct": 25.056297907534443,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    },
+    {
+      "time": 8.6,
+      "guard": 0,
+      "left": {
+        "before": {
+          "distPct": -3.9811707544134753,
+          "negTriangle": 149
+        },
+        "after": {
+          "distPct": -0.010747691881167424,
+          "negTriangle": 3
+        },
+        "rayCount": 590,
+        "vertex": 4613,
+        "scaleDelta": -0.002400454537968444,
+        "maxMotionPct": 6.113505799579804,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      },
+      "right": {
+        "before": {
+          "distPct": 13.13774508120705,
+          "negTriangle": 0
+        },
+        "after": {
+          "distPct": 1.026467503728875e-11,
+          "negTriangle": 0
+        },
+        "rayCount": 19,
+        "vertex": 4637,
+        "scaleDelta": 0.010492372392611804,
+        "maxMotionPct": 26.701076013646475,
+        "maxProjectedDeltaPixels": 5.627077414027152e-14
+      }
+    }
+  ]
+}

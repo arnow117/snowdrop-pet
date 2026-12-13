@@ -1,0 +1,137 @@
+{
+  "outcomes": [
+    {
+      "mode": "holding",
+      "result": "caught",
+      "fatigue": 0.34491499999999864,
+      "trace": [
+        {
+          "event": "contact",
+          "time": 3008,
+          "frame": 96
+        },
+        {
+          "event": "caught",
+          "time": 3520,
+          "frame": 99
+        }
+      ]
+    },
+    {
+      "mode": "holding",
+      "result": "caught",
+      "fatigue": 0.6365949999999968,
+      "trace": [
+        {
+          "event": "contact",
+          "time": 8960,
+          "frame": 96
+        },
+        {
+          "event": "caught",
+          "time": 9472,
+          "frame": 99
+        }
+      ]
+    },
+    {
+      "mode": "idle",
+      "result": "ignored",
+      "fatigue": 0.5901149999999964,
+      "trace": [
+        {
+          "event": "pointerup",
+          "time": 10586
+        },
+        {
+          "event": "ignored",
+          "time": 11872,
+          "reason": "tired",
+          "fatigue": 0.5901149999999964
+        }
+      ]
+    }
+  ],
+  "recovered": {
+    "mode": "holding",
+    "fatigue": 0.3420799999999986,
+    "trace": [
+      {
+        "event": "approach",
+        "time": 1
+      },
+      {
+        "event": "contact",
+        "time": 3008,
+        "frame": 96
+      },
+      {
+        "event": "caught",
+        "time": 3520,
+        "frame": 99
+      },
+      {
+        "event": "drag-start",
+        "time": 4611,
+        "mode": "holding",
+        "frame": 0.612
+      },
+      {
+        "event": "released-to-pointer",
+        "time": 4626
+      },
+      {
+        "event": "pointerup",
+        "time": 4654
+      },
+      {
+        "event": "approach",
+        "time": 5936
+      },
+      {
+        "event": "contact",
+        "time": 8960,
+        "frame": 96
+      },
+      {
+        "event": "caught",
+        "time": 9472,
+        "frame": 99
+      },
+      {
+        "event": "drag-start",
+        "time": 10569,
+        "mode": "holding",
+        "frame": 0.612
+      },
+      {
+        "event": "released-to-pointer",
+        "time": 10585
+      },
+      {
+        "event": "pointerup",
+        "time": 10586
+      },
+      {
+        "event": "ignored",
+        "time": 11872,
+        "reason": "tired",
+        "fatigue": 0.5901149999999964
+      },
+      {
+        "event": "approach",
+        "time": 29887
+      },
+      {
+        "event": "contact",
+        "time": 32816,
+        "frame": 96
+      },
+      {
+        "event": "caught",
+        "time": 33328,
+        "frame": 99
+      }
+    ]
+  }
+}

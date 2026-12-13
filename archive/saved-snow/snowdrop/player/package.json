@@ -1,0 +1,14 @@
+{
+  "name": "snowdrop-player",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "离线、触摸优先的松鼠桌宠播放器，单文件 HTML",
+  "scripts": {
+    "build": "node build.cjs",
+    "check": "node build.cjs --check",
+    "test:unit": "node --test test/unit.test.js",
+    "test:e2e": "node test/e2e.check.js",
+    "test": "node --test test/unit.test.js && node test/e2e.check.js"
+  }
+}

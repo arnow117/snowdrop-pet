@@ -1,0 +1,357 @@
+<div id="saved-snow-studio">
+  <canvas id="snow-studio-cinema" width="960" height="540" role="img" aria-label="雪夜的窗前，小仓鼠抱着彩虹球。拖动画面可从左右查看。"></canvas>
+  <div class="snow-view viz-row">
+    <label for="snow-studio-angle">视角</label>
+    <input id="snow-studio-angle" class="form-range" type="range" min="0" max="24" step="1" value="12" aria-label="视角，左至右">
+    <span class="text-small text-muted">拖动画面或调整视角</span>
+  </div>
+  <div class="snow-caption" aria-live="polite">窗外下雪了。你在做什么？</div>
+  <div class="snow-actions viz-controls">
+    <button type="button" class="btn btn-primary" data-action="meeting">我在开会</button>
+    <button type="button" class="btn" data-action="together">一起看雪</button>
+  </div>
+  <div class="snow-ending viz-controls" hidden>
+    <label class="form-label" for="snow-studio-words">写下名字或短句</label>
+    <input id="snow-studio-words" class="form-control" type="text" maxlength="32" placeholder="HANSEN" autocomplete="off" aria-label="写下名字或短句，最多八个字">
+    <button type="button" class="btn btn-primary" data-action="again">再下一场</button>
+    <button type="button" class="btn" data-action="reset">重新选择</button>
+  </div>
+</div>
+<style>
+  #saved-snow-studio { width: 100%; }
+  #saved-snow-studio canvas { display: block; width: 100%; height: auto; touch-action: pan-y; }
+  #saved-snow-studio .snow-view { margin-top: calc(var(--font-size-base) * .5); }
+  #saved-snow-studio .snow-view input { width: min(12rem, 45%); }
+  #saved-snow-studio .snow-caption, #saved-snow-studio .snow-actions, #saved-snow-studio .snow-ending { margin-top: calc(var(--font-size-base) * .5); }
+  #saved-snow-studio .snow-ending input { width: min(10rem, 100%); }
+  #saved-snow-studio .snow-actions[hidden], #saved-snow-studio .snow-ending[hidden], #saved-snow-studio .snow-view[hidden] { display: none; }
+</style>
+<script>
+(() => {
+  const assets = __SNOW_ASSETS__;
+  const root = document.getElementById('saved-snow-studio');
+  const canvas = root.querySelector('#snow-studio-cinema');
+  const context = canvas.getContext('2d');
+  canvas.width = assets.width;
+  canvas.height = assets.height;
+  const angleControl = root.querySelector('#snow-studio-angle');
+  const viewControls = root.querySelector('.snow-view');
+  const caption = root.querySelector('.snow-caption');
+  const actions = root.querySelector('.snow-actions');
+  const ending = root.querySelector('.snow-ending');
+  const input = root.querySelector('#snow-studio-words');
+  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  const allowedPhases = ['start', 'meeting', 'saved', 'together'];
+  const angleKeys = Object.keys(assets.frames).map(Number).sort((a, b) => a - b);
+  const images = new Map();
+  let phase = 'start';
+  let words = 'HANSEN';
+  let angle = 12;
+  let originAngle = 12;
+  let originVisual = null;
+  let transitionSource = null;
+  let transitionBall = null;
+  let lastSavedState = null;
+  let phaseStart = performance.now();
+  let raf = 0;
+  let drag = null;
+
+  function nearestFrame(value) {
+    return angleKeys.reduce((best, current) => Math.abs(current - value) < Math.abs(best - value) ? current : best, angleKeys[0]);
+  }
+
+  function loadImages() {
+    Object.entries({ ...assets.frames, sleep: assets.sleep, wish: assets.wish }).forEach(([key, asset]) => {
+      const image = new Image();
+      images.set(key, image);
+      image.onload = () => draw(performance.now());
+      image.src = asset.url;
+    });
+  }
+
+  function random(seed) {
+    const value = Math.sin(seed * 127.1 + 311.7) * 43758.5453;
+    return value - Math.floor(value);
+  }
+
+  function clamp(value, min, max) {
+    return Math.min(max, Math.max(min, value));
+  }
+
+  function graphemes(value) {
+    if (typeof Intl.Segmenter === 'function') {
+      return Array.from(new Intl.Segmenter(undefined, { granularity: 'grapheme' }).segment(value), item => item.segment);
+    }
+    return Array.from(value);
+  }
+
+  function limit(value) {
+    return graphemes(value).slice(0, 8).join('');
+  }
+
+  function ease(value) {
+    return value * value * (3 - 2 * value);
+  }
+
+  function paintImage(key, alpha = 1) {
+    const image = images.get(String(key));
+    if (!image || !image.complete || !image.naturalWidth) return false;
+    context.globalAlpha = alpha;
+    context.drawImage(image, 0, 0, 960, 540);
+    context.globalAlpha = 1;
+    return true;
+  }
+
+  function scene(time) {
+    if (phase === 'start') {
+      const key = nearestFrame(angle);
+      paintImage(key);
+      return assets.frames[String(key)].ball;
+    }
+    const elapsed = time - phaseStart;
+    const turn = reduceMotion.matches ? 1 : ease(clamp(elapsed / 700, 0, 1));
+    const key = nearestFrame(originAngle + (12 - originAngle) * turn);
+    const source = originVisual || String(key);
+    if (transitionSource) {
+      context.drawImage(transitionSource, 0, 0, 960, 540);
+    } else {
+      paintImage(source);
+    }
+    const target = phase === 'meeting' ? 'sleep' : 'wish';
+    const fade = reduceMotion.matches ? 1 : ease(clamp((elapsed - 550) / 500, 0, 1));
+    paintImage(target, fade);
+    const sourceBall = transitionBall || (originVisual ? assets[originVisual].ball : assets.frames[String(key)].ball);
+    const targetBall = assets[target].ball;
+    return [sourceBall[0] * (1 - fade) + targetBall[0] * fade, sourceBall[1] * (1 - fade) + targetBall[1] * fade];
+  }
+
+  function glow(x, y, radius, alpha, warm = false) {
+    const gradient = context.createRadialGradient(x, y, 0, x, y, radius);
+    gradient.addColorStop(0, warm ? `rgba(255,240,191,${alpha})` : `rgba(224,248,255,${alpha})`);
+    gradient.addColorStop(1, 'rgba(227,244,255,0)');
+    context.fillStyle = gradient;
+    context.fillRect(x - radius, y - radius, radius * 2, radius * 2);
+  }
+
+  function sparkle(x, y, size, alpha, warm = false) {
+    glow(x, y, size * 5, alpha * .24, warm);
+    context.fillStyle = warm ? `rgba(255,246,215,${alpha})` : `rgba(241,253,255,${alpha})`;
+    context.beginPath();
+    context.arc(x, y, size, 0, Math.PI * 2);
+    context.fill();
+  }
+
+  function isForeground(x, y, ball) {
+    const ballX = ball[0] * 960;
+    const ballY = ball[1] * 540;
+    if (Math.hypot(x - ballX, y - ballY) < 30) return false;
+    const hamster = x > ballX - 155 && x < ballX + 155 && y > ballY - 280 && y < ballY + 100;
+    const lamp = x > 90 && x < 310 && y > 145;
+    const tree = x > 640 && y > 110;
+    return hamster || lamp || tree;
+  }
+
+  function makePoints(value) {
+    const mask = document.createElement('canvas');
+    mask.width = 380;
+    mask.height = 80;
+    const brush = mask.getContext('2d');
+    brush.fillStyle = '#fff';
+    brush.textAlign = 'center';
+    brush.textBaseline = 'middle';
+    brush.font = '600 48px sans-serif';
+    brush.fillText(value, 190, 40, 376);
+    const pixels = brush.getImageData(0, 0, 380, 80).data;
+    const result = [];
+    for (let y = 3; y < 77; y += 3) {
+      for (let x = 4; x < 376; x += 3) {
+        if (pixels[(y * 380 + x) * 4 + 3] > 110) result.push([x + 290, y + 35]);
+      }
+    }
+    return result;
+  }
+
+  let points = makePoints(words);
+
+  function textStars(progress, time, ball) {
+    const arrival = 1 - Math.pow(1 - progress, 3);
+    context.save();
+    context.globalCompositeOperation = 'screen';
+    if (progress > .98) {
+      context.textAlign = 'center';
+      context.textBaseline = 'middle';
+      context.font = '600 48px sans-serif';
+      context.fillStyle = 'rgba(255,247,219,.36)';
+      context.fillText(words, 480, 75, 376);
+    }
+    points.forEach((point, index) => {
+      const swirl = Math.sin(progress * Math.PI) * 55;
+      const x = ball[0] * 960 * (1 - arrival) + point[0] * arrival + (random(index + 23) - .5) * swirl;
+      const y = ball[1] * 540 * (1 - arrival) + point[1] * arrival - Math.sin(progress * Math.PI) * (30 + random(index + 71) * 80);
+      if (isForeground(x, y, ball)) return;
+      const twinkle = .65 + random(index + Math.floor(time / 1000)) * .35;
+      context.fillStyle = `rgba(255,247,220,${twinkle})`;
+      context.fillRect(x, y, index % 5 === 0 ? 2.2 : 1.4, index % 5 === 0 ? 2.2 : 1.4);
+      if (index % 55 === 0) sparkle(x, y, 1.8, .8, true);
+    });
+    context.restore();
+  }
+
+  function magicTrail(progress, ball, gathering) {
+    if (progress >= 1) return;
+    context.save();
+    context.globalCompositeOperation = 'screen';
+    for (let i = 0; i < 42; i++) {
+      const p = clamp(progress * 1.45 - i / 84, 0, 1);
+      const amount = gathering ? p : 1 - p;
+      const side = i % 2 ? 1 : -1;
+      const startX = 480 + side * (100 + random(i + 72) * 240);
+      const startY = 60 + random(i + 96) * 145;
+      const x = startX * (1 - amount) + ball[0] * 960 * amount + side * Math.sin(amount * Math.PI) * 55;
+      const y = startY * (1 - amount) + ball[1] * 540 * amount - Math.sin(amount * Math.PI) * 80;
+      if (isForeground(x, y, ball)) continue;
+      sparkle(x, y, .8 + random(i + 119) * 2, .8, !gathering);
+    }
+    context.restore();
+  }
+
+  function draw(time) {
+    context.setTransform(canvas.width / 960, 0, 0, canvas.height / 540, 0, 0);
+    const elapsed = time - phaseStart;
+    const ball = scene(time);
+    const gathering = phase === 'meeting';
+    const progress = reduceMotion.matches ? 1 : clamp((elapsed - 700) / 2200, 0, 1);
+    if (phase === 'saved' || phase === 'together') textStars(progress, time, ball);
+    if (phase !== 'start') magicTrail(progress, ball, gathering);
+  }
+
+  function animate(time) {
+    draw(time);
+    const duration = phase === 'start' ? 0 : phase === 'meeting' ? 3000 : 12000;
+    if (!reduceMotion.matches && time - phaseStart < duration) raf = requestAnimationFrame(animate);
+  }
+
+  function redraw() {
+    cancelAnimationFrame(raf);
+    animate(performance.now());
+  }
+
+  function save() {
+    if (window.openai && typeof window.openai.setWidgetState === 'function') {
+      const privateContent = { phase, words, angle, input: input.value };
+      lastSavedState = JSON.stringify(privateContent);
+      window.openai.setWidgetState({ modelContent: null, privateContent }).catch(() => {});
+    }
+  }
+
+  function setPhase(next, shouldSave = true) {
+    const previous = phase;
+    transitionSource = null;
+    transitionBall = null;
+    if (previous === 'meeting' && (next === 'saved' || next === 'together') && !reduceMotion.matches && performance.now() - phaseStart < 1050) {
+      transitionBall = scene(performance.now());
+      transitionSource = document.createElement('canvas');
+      transitionSource.width = canvas.width;
+      transitionSource.height = canvas.height;
+      transitionSource.getContext('2d').drawImage(canvas, 0, 0);
+    }
+    originAngle = phase === 'start' ? angle : 12;
+    phase = allowedPhases.includes(next) ? next : 'start';
+    originVisual = previous === 'meeting' ? 'sleep' : previous === 'saved' || previous === 'together' ? 'wish' : null;
+    if (phase === 'start') {
+      originAngle = angle;
+      originVisual = null;
+    }
+    phaseStart = performance.now();
+    const finished = phase === 'saved' || phase === 'together';
+    caption.textContent = {
+      start: '窗外下雪了。你在做什么？',
+      meeting: '它没出声，把雪收进了彩虹球。',
+      saved: '刚才下雪了。我给你留了一场。',
+      together: '快看，雪落在你的名字上了。'
+    }[phase];
+    actions.hidden = finished;
+    ending.hidden = !finished;
+    viewControls.hidden = phase !== 'start';
+    if (!finished) {
+      actions.innerHTML = phase === 'start'
+        ? '<button type="button" class="btn btn-primary" data-action="meeting">我在开会</button><button type="button" class="btn" data-action="together">一起看雪</button>'
+        : '<button type="button" class="btn btn-primary" data-action="saved">我忙完了</button>';
+    }
+    canvas.setAttribute('aria-label', phase === 'start' ? '雪夜的窗前，小仓鼠抱着彩虹球。拖动画面可从左右查看。' : phase === 'meeting' ? '仓鼠闭上眼睛，雪花收进怀里的彩虹球。' : `雪花在窗外组成 ${words}，仓鼠抱着彩虹球，圣诞树亮着灯。`);
+    redraw();
+    if (shouldSave) save();
+  }
+
+  function restore(state) {
+    const saved = state?.privateContent;
+    if (!saved || typeof saved !== 'object') return;
+    if (JSON.stringify(saved) === lastSavedState) return;
+    words = typeof saved.words === 'string' && saved.words.trim() ? limit(saved.words.trim()) : 'HANSEN';
+    angle = Number.isFinite(saved.angle) ? clamp(Math.round(saved.angle), 0, 24) : 12;
+    angleControl.value = angle;
+    input.value = typeof saved.input === 'string' ? limit(saved.input) : '';
+    points = makePoints(words);
+    setPhase(saved.phase, false);
+  }
+
+  function changeAngle(value, persist = false) {
+    angle = clamp(Math.round(Number(value)), 0, 24);
+    angleControl.value = angle;
+    if (phase === 'start') redraw();
+    if (persist) save();
+  }
+
+  angleControl.addEventListener('input', () => changeAngle(angleControl.value));
+  angleControl.addEventListener('change', () => save());
+  canvas.addEventListener('pointerdown', event => {
+    if (phase !== 'start' || !event.isPrimary) return;
+    drag = { x: event.clientX, angle };
+    canvas.setPointerCapture(event.pointerId);
+  });
+  canvas.addEventListener('pointermove', event => {
+    if (!drag || phase !== 'start') return;
+    changeAngle(drag.angle + (event.clientX - drag.x) / canvas.clientWidth * 30);
+  });
+  function endDrag() {
+    if (drag) save();
+    drag = null;
+  }
+  canvas.addEventListener('pointerup', endDrag);
+  canvas.addEventListener('pointercancel', endDrag);
+  canvas.addEventListener('lostpointercapture', endDrag);
+  root.addEventListener('click', event => {
+    const action = event.target.closest('button')?.dataset.action;
+    if (!action) return;
+    if (action === 'again') {
+      words = limit(input.value.trim()) || 'HANSEN';
+      input.value = words === 'HANSEN' ? '' : words;
+      points = makePoints(words);
+      setPhase(phase);
+    } else if (action === 'reset') {
+      words = 'HANSEN';
+      input.value = '';
+      angle = 12;
+      angleControl.value = angle;
+      points = makePoints(words);
+      setPhase('start');
+    } else {
+      setPhase(action);
+    }
+  });
+  function limitInput() { input.value = limit(input.value); }
+  input.addEventListener('input', event => { if (!event.isComposing) limitInput(); });
+  input.addEventListener('compositionend', limitInput);
+  input.addEventListener('keydown', event => {
+    if (event.key === 'Enter' && !event.isComposing && event.keyCode !== 229) {
+      event.preventDefault();
+      root.querySelector('[data-action="again"]').click();
+    }
+  });
+  reduceMotion.addEventListener('change', () => setPhase(phase, false));
+  window.addEventListener('openai:set_globals', event => restore(event.detail?.globals?.widgetState));
+  loadImages();
+  restore(window.openai?.widgetState);
+  setPhase(phase, false);
+})();
+</script>

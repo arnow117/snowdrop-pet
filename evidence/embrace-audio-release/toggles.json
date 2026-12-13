@@ -1,0 +1,93 @@
+{
+  "cold": [
+    0,
+    "none",
+    "声",
+    0
+  ],
+  "noGesture": [
+    0,
+    "none",
+    "声",
+    0
+  ],
+  "pat": [
+    2,
+    "running",
+    "声",
+    0
+  ],
+  "hidden": [
+    2,
+    "suspended",
+    "静",
+    2
+  ],
+  "visible": [
+    2,
+    "suspended",
+    "静",
+    2
+  ],
+  "restored": [
+    2,
+    "running",
+    "声",
+    2
+  ],
+  "stationary": [
+    2,
+    "running",
+    "声",
+    2
+  ],
+  "pressedDown": [
+    [
+      [
+        8500,
+        "touch",
+        "hold",
+        0.51,
+        0.6087,
+        0.3,
+        0,
+        0
+      ],
+      [
+        8500,
+        "ask",
+        "hold",
+        0.51,
+        0.6087,
+        0.17,
+        0,
+        90
+      ],
+      [
+        11040,
+        "swish",
+        "drag",
+        0.76,
+        0.21,
+        0.34,
+        0.52,
+        0
+      ]
+    ],
+    "drag",
+    0.21
+  ],
+  "hidden2": [
+    5,
+    "suspended",
+    "静",
+    5
+  ],
+  "back": [
+    5,
+    "running",
+    "声",
+    5
+  ],
+  "issues": []
+}
