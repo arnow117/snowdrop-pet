@@ -1,5 +1,7 @@
 # 松鼠小屋 · Snowdrop
 
+[Agent 从这里开始](AGENTS.md) · [SDLC 项目地图](.sdlc-v1/project.md) · [运行架构](docs/architecture.md) · [开发与验证](docs/development.md) · [文档导航](docs/index.md)
+
 一只抱着彩球的方屏桌宠。慢慢拿走球，它会试着够回来。突然抽走，留意它收起的两只空爪和偷偷看回来的眼神。
 
 ![松鼠在小屋里抱球](evidence/embrace-motion/reclaim-final/start.png)

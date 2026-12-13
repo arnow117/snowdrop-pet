@@ -1,0 +1,959 @@
+{
+  "schemaVersion": 1,
+  "stateMachineVersion": 1,
+  "generator": {
+    "name": "repo-context-creator",
+    "version": 1
+  },
+  "operation": "create",
+  "analyzedCommit": "99d8c904594fcfb38b566387ff03572e14df62bd",
+  "evidenceDigest": "badc79adbe27f271b54cb864002367dda809e2e2744c4764b00b414eabd46ff1",
+  "selectedRepoSkillProfiles": [
+    "feature-change",
+    "troubleshooting",
+    "release-operations",
+    "documentation-maintenance"
+  ],
+  "refinementEvidence": [],
+  "routes": {
+    "agentGuidance": {
+      "destination": "AGENTS.md",
+      "action": "update",
+      "selectedProfiles": [
+        {
+          "id": "workspace-monorepo",
+          "description": "Repository with multiple workspace packages or component manifests.",
+          "confidence": "medium",
+          "reasons": [
+            {
+              "source": "manifests",
+              "detail": "contains 2 non-root manifests"
+            }
+          ]
+        },
+        {
+          "id": "generated-source",
+          "description": "Repository containing generated source or deterministic code generators.",
+          "confidence": "medium",
+          "reasons": []
+        }
+      ],
+      "contributions": [
+        {
+          "section": "Working Rules",
+          "key": "do-not-edit-generated-outputs",
+          "scope": ".",
+          "treatment": "review-candidate",
+          "content": "Do not edit confirmed generated outputs directly (`embrace/generated`); change the source or generator and regenerate them.",
+          "profiles": [
+            "generated-source"
+          ],
+          "evidence": [
+            {
+              "source": "embrace/generated",
+              "detail": "generated output signal"
+            }
+          ]
+        },
+        {
+          "section": "Working Rules",
+          "key": "nearest-scope-instructions",
+          "scope": ".",
+          "treatment": "reviewed-rule",
+          "content": "Keep package-only commands and constraints in the nearest scoped AGENTS.md instead of duplicating them at repository root.",
+          "profiles": [
+            "workspace-monorepo"
+          ],
+          "evidence": [
+            {
+              "source": "candidateScopes",
+              "detail": "multiple component scopes detected"
+            }
+          ]
+        },
+        {
+          "section": "Change Contracts",
+          "key": "regenerate-derived-source",
+          "scope": ".",
+          "treatment": "review-candidate",
+          "content": "When changing a generator or its source schema, regenerate derived outputs and review the generated diff in the same change.",
+          "profiles": [
+            "generated-source"
+          ],
+          "evidence": [
+            {
+              "source": "embrace/generated",
+              "detail": "generated output signal"
+            }
+          ]
+        },
+        {
+          "section": "Verification Strategy",
+          "key": "generated-output-diff",
+          "scope": ".",
+          "treatment": "reviewed-rule",
+          "content": "Run the repository-declared generator and verify that the resulting diff contains only expected generated changes.",
+          "profiles": [
+            "generated-source"
+          ],
+          "evidence": []
+        },
+        {
+          "section": "Documentation Maintenance",
+          "key": "workspace-membership",
+          "scope": ".",
+          "treatment": "reviewed-rule",
+          "content": "Update the repository map and affected scoped instructions when workspace membership or package boundaries change.",
+          "profiles": [
+            "workspace-monorepo"
+          ],
+          "evidence": [
+            {
+              "source": "workspacePatterns",
+              "detail": "workspace membership is machine-declared"
+            }
+          ]
+        },
+        {
+          "section": "Definition of Done",
+          "key": "generated-artifacts-current",
+          "scope": ".",
+          "treatment": "reviewed-rule",
+          "content": "Generated artifacts are current and no unexplained generated diff remains.",
+          "profiles": [
+            "generated-source"
+          ],
+          "evidence": [
+            {
+              "source": "embrace/generated",
+              "detail": "generated output signal"
+            }
+          ]
+        }
+      ],
+      "candidateChildScopes": [],
+      "reason": "Keep stable, repository-specific facts and contributor constraints visible before a change."
+    },
+    "referenceDocuments": [
+      {
+        "profile": "agents",
+        "destination": "reference-document",
+        "action": "update",
+        "targets": [
+          {
+            "path": "AGENTS.md",
+            "scope": ".",
+            "status": "existing"
+          }
+        ],
+        "authority": "mixed",
+        "ownership": "hybrid",
+        "evidence": [
+          "AGENTS.md",
+          "archive/saved-snow/realtime/package.json",
+          "archive/saved-snow/snowdrop/player/package.json",
+          "package.json"
+        ],
+        "reason": [
+          {
+            "source": "repository scan",
+            "detail": "191 source files and 3 manifests detected"
+          }
+        ]
+      },
+      {
+        "profile": "documentation-index",
+        "destination": "reference-document",
+        "action": "update",
+        "targets": [
+          {
+            "path": "docs/index.md",
+            "scope": ".",
+            "status": "existing"
+          }
+        ],
+        "authority": "derived",
+        "ownership": "hybrid",
+        "evidence": [
+          "AGENTS.md",
+          "README.md",
+          "archive/saved-snow/3d/production.md",
+          "archive/saved-snow/3d/reference-blender-45-hair-curves.md",
+          "archive/saved-snow/3d/scene/README.md",
+          "archive/saved-snow/edition-2/review.md",
+          "archive/saved-snow/edition-2/reviews/notes.md",
+          "archive/saved-snow/realtime/README.md",
+          "archive/saved-snow/realtime/contract.md",
+          "archive/saved-snow/realtime/pet/checks/results.md",
+          "archive/saved-snow/realtime/planner/双线需求草案.md",
+          "archive/saved-snow/realtime/planner/现状对照.md",
+          "archive/saved-snow/realtime/review/notes.md",
+          "archive/saved-snow/snowdrop/life/README.md",
+          "archive/saved-snow/snowdrop/player/README.md",
+          "archive/saved-snow/snowdrop/player/VALIDATION.md",
+          "archive/saved-snow/snowdrop/review.md",
+          "archive/saved-snow/snowdrop/reviews/production.md",
+          "docs/architecture.md",
+          "docs/development.md",
+          "docs/index.md",
+          "embrace/README.md",
+          "embrace/cheeks/使用说明.md",
+          "embrace/reclaim/使用说明.md",
+          "embrace/round/使用说明.md",
+          "embrace/抱球镜头评审.md",
+          "evidence/embrace-audio-release/复核.md",
+          "evidence/embrace-motion/cheeks-release/复核.md",
+          "evidence/embrace-motion/final/验收记录.md",
+          "evidence/embrace-motion/reclaim-work/复核.md",
+          "evidence/embrace-motion/round5/复核.md",
+          "planner/algorithm-study/调研与试算.md",
+          "planner/技术路线调研.md",
+          "planner/抱球镜头美术取舍.md",
+          "planner/方屏玩球MVP方案脑暴.md",
+          "planner/松鼠抱球-逐指接触与受力试验.md",
+          "planner/桌宠行为与记忆.md",
+          "plates/README.md",
+          "plates/ground.md",
+          "plates/neutral.md",
+          "plates/reach.md",
+          "plates/room-clear.md",
+          "plates/tilt.md",
+          "plates/torso.md",
+          "prototype-a2/checks/evidence.md",
+          "prototype/checks/evidence.md",
+          "sound/读我.md"
+        ],
+        "reason": [
+          {
+            "source": "document graph",
+            "detail": "47 Markdown documents; primary root docs"
+          }
+        ]
+      },
+      {
+        "profile": "goal-contract",
+        "destination": "reference-document",
+        "action": "interview",
+        "targets": [
+          {
+            "path": "docs/GOAL.md",
+            "scope": ".",
+            "status": "proposed"
+          }
+        ],
+        "authority": "human",
+        "ownership": "reviewed",
+        "evidence": [
+          "AGENTS.md",
+          "README.md"
+        ],
+        "reason": [
+          {
+            "source": "document system",
+            "detail": "software repository needs an explicit goal contract"
+          }
+        ]
+      },
+      {
+        "profile": "product-contract",
+        "destination": "reference-document",
+        "action": "interview",
+        "targets": [
+          {
+            "path": "docs/PRODUCT.md",
+            "scope": ".",
+            "status": "proposed"
+          }
+        ],
+        "authority": "human",
+        "ownership": "reviewed",
+        "evidence": [
+          "AGENTS.md",
+          "README.md"
+        ],
+        "reason": [
+          {
+            "source": "document system",
+            "detail": "software repository needs an explicit product contract"
+          }
+        ]
+      },
+      {
+        "profile": "architecture",
+        "destination": "reference-document",
+        "action": "update",
+        "targets": [
+          {
+            "path": "docs/architecture.md",
+            "scope": ".",
+            "status": "existing"
+          }
+        ],
+        "authority": "mixed",
+        "ownership": "hybrid",
+        "evidence": [
+          "archive/saved-snow/realtime/package.json",
+          "archive/saved-snow/snowdrop/player/package.json",
+          "package.json",
+          "AGENTS.md",
+          "docs/architecture.md"
+        ],
+        "reason": [
+          {
+            "source": "repository scan",
+            "detail": "191 source files; 1 architecture document candidates"
+          }
+        ]
+      },
+      {
+        "profile": "implementation-spec",
+        "destination": "reference-document",
+        "action": "skip",
+        "targets": [
+          {
+            "path": "docs/SPEC-implementation.md",
+            "scope": ".",
+            "status": "proposed"
+          }
+        ],
+        "authority": "mixed",
+        "ownership": "hybrid",
+        "evidence": [
+          "archive/saved-snow/realtime/package.json",
+          "archive/saved-snow/snowdrop/player/package.json",
+          "package.json",
+          "AGENTS.md"
+        ],
+        "reason": [
+          {
+            "source": "SDLC runtime",
+            "detail": "active feature implementation decisions are owned by .sdlc-v1/context/<feature-id>.engineering.md; this profile only preserves durable reference material"
+          }
+        ]
+      },
+      {
+        "profile": "development-guide",
+        "destination": "reference-document",
+        "action": "update",
+        "targets": [
+          {
+            "path": "docs/development.md",
+            "scope": ".",
+            "status": "existing"
+          }
+        ],
+        "authority": "mixed",
+        "ownership": "hybrid",
+        "evidence": [
+          "archive/saved-snow/realtime/package.json",
+          "archive/saved-snow/snowdrop/player/package.json",
+          "package.json",
+          "docs/development.md"
+        ],
+        "reason": [
+          {
+            "source": "declared commands",
+            "detail": "10 package scripts, 0 make targets, 0 CI files"
+          }
+        ]
+      },
+      {
+        "profile": "release-process",
+        "destination": "reference-document",
+        "action": "review",
+        "targets": [
+          {
+            "path": "docs/release-process.md",
+            "scope": ".",
+            "status": "proposed"
+          }
+        ],
+        "authority": "mixed",
+        "ownership": "reviewed",
+        "evidence": [
+          "evidence/embrace-audio-release/复核.md",
+          "evidence/embrace-motion/cheeks-release/复核.md"
+        ],
+        "reason": [
+          {
+            "source": "release signals",
+            "detail": "0 scripts, 0 workflows, 2 documents"
+          }
+        ]
+      }
+    ],
+    "repoLocalSkills": {
+      "destination": ".claude/skills/maintain-repo",
+      "agentsCompatibilityPath": ".agents/skills/maintain-repo",
+      "action": "update",
+      "packaging": "one entry skill with composable task profiles",
+      "profiles": [
+        {
+          "id": "feature-change",
+          "title": "Feature and Refactor Changes",
+          "trigger": "Use when implementing a feature, behavior change, or cross-component refactor.",
+          "applicable": true,
+          "confidence": "high",
+          "destination": ".claude/skills/maintain-repo/references/feature-change.md",
+          "evidence": [
+            "package.json",
+            "embrace/reclaim/embrace/client/app/main.js",
+            "embrace/reclaim/sound/src/voice.js",
+            "embrace/reclaim/embrace/client/app/interaction.js",
+            "embrace/reclaim/embrace/client/app/reclaim.js",
+            "embrace/reclaim/embrace/client/app/character.js",
+            "embrace/reclaim/embrace/client/app/grip-contact.js",
+            "embrace/reclaim/embrace/client/build.cjs",
+            "embrace/reclaim/sound/src/pack.cjs",
+            "embrace/reclaim/tests/reclaim.test.cjs",
+            "embrace/blend/export_web.py",
+            "archive/saved-snow/realtime/package.json",
+            "archive/saved-snow/snowdrop/player/package.json"
+          ],
+          "validation": [
+            "Run `npm run test` when its scope is affected (declared in `package.json`).",
+            "Run `npm run check --workspace snowdrop-player` when its scope is affected (declared in `archive/saved-snow/snowdrop/player/package.json`).",
+            "Run `npm run test --workspace snowdrop-room-3d` when its scope is affected (declared in `archive/saved-snow/realtime/package.json`).",
+            "Run `npm run test --workspace snowdrop-player` when its scope is affected (declared in `archive/saved-snow/snowdrop/player/package.json`).",
+            "Run `npm run test:e2e --workspace snowdrop-player` when its scope is affected (declared in `archive/saved-snow/snowdrop/player/package.json`).",
+            "Run `npm run test:unit --workspace snowdrop-player` when its scope is affected (declared in `archive/saved-snow/snowdrop/player/package.json`)."
+          ],
+          "flows": [
+            {
+              "name": "拿走、扑空与归还",
+              "profiles": [
+                "feature-change",
+                "troubleshooting"
+              ],
+              "entrypoint": "embrace/reclaim/embrace/client/app/main.js",
+              "path": [
+                "embrace/reclaim/embrace/client/app/main.js",
+                "embrace/reclaim/embrace/client/app/interaction.js",
+                "embrace/reclaim/embrace/client/app/reclaim.js",
+                "embrace/reclaim/embrace/client/app/character.js",
+                "embrace/reclaim/embrace/client/app/grip-contact.js"
+              ],
+              "sideEffects": [
+                "球跟手，角色更新伸爪与情绪，接触受状态控制。"
+              ],
+              "failureBehavior": [
+                "抖动或地面拖动不触发抢球，送回、重新抱紧和摸头可打断。"
+              ],
+              "verification": [
+                "npm test",
+                "对照抱球、举球中断、地面拖动与取消后重抓。"
+              ]
+            },
+            {
+              "name": "构建与声音排查",
+              "profiles": [
+                "feature-change",
+                "troubleshooting",
+                "release-operations"
+              ],
+              "entrypoint": "package.json",
+              "path": [
+                "package.json",
+                "embrace/reclaim/embrace/client/build.cjs",
+                "embrace/reclaim/sound/src/pack.cjs",
+                "embrace/reclaim/sound/src/voice.js"
+              ],
+              "sideEffects": [
+                "先写无声页，再写有声页。"
+              ],
+              "failureBehavior": [
+                "检查构建警告、打开的文件、首次交互与 M 键，切回前台复听。"
+              ],
+              "verification": [
+                "npm run build",
+                "断网打开 embrace/reclaim/sound/index.html。"
+              ]
+            }
+          ],
+          "invariants": [
+            {
+              "id": "ball-authority",
+              "statement": "球位只由交互层控制，拿走时解除接触，表演不能反向拖住球。",
+              "scope": [
+                "feature-change",
+                "troubleshooting"
+              ],
+              "evidence": [
+                "embrace/reclaim/embrace/client/app/interaction.js",
+                "embrace/reclaim/embrace/client/app/reclaim.js",
+                "embrace/reclaim/embrace/client/app/character.js"
+              ],
+              "confidence": "high"
+            },
+            {
+              "id": "single-attempt",
+              "statement": "一次有效拿走手势至多试够一次，不能把原地晃动当作抢球。",
+              "scope": [
+                "feature-change",
+                "troubleshooting"
+              ],
+              "evidence": [
+                "embrace/reclaim/embrace/client/app/reclaim.js",
+                "embrace/reclaim/tests/reclaim.test.cjs"
+              ],
+              "confidence": "high"
+            },
+            {
+              "id": "asset-handoff",
+              "statement": "核对导出目录和主线资源目录后再重建两份页面。",
+              "scope": [
+                "feature-change",
+                "troubleshooting",
+                "release-operations"
+              ],
+              "evidence": [
+                "embrace/blend/export_web.py",
+                "embrace/reclaim/embrace/client/build.cjs",
+                "embrace/reclaim/sound/src/pack.cjs"
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "id": "collaboration",
+          "title": "Collaboration and Pull Requests",
+          "trigger": "Use when preparing an issue, branch, review, or pull request.",
+          "applicable": false,
+          "confidence": "high",
+          "destination": ".claude/skills/maintain-repo/references/collaboration.md",
+          "evidence": [
+            "package.json",
+            "AGENTS.md",
+            "docs/index.md",
+            "docs/architecture.md",
+            "docs/development.md",
+            "planner/桌宠行为与记忆.md"
+          ],
+          "validation": [
+            "Satisfy the repository PR template and run the checks named by the applicable CI workflow."
+          ],
+          "flows": [
+            {
+              "name": "追溯变更与验收证据",
+              "profiles": [
+                "documentation-maintenance",
+                "collaboration"
+              ],
+              "entrypoint": "AGENTS.md",
+              "path": [
+                "AGENTS.md",
+                "docs/index.md",
+                "docs/architecture.md",
+                "docs/development.md"
+              ],
+              "sideEffects": [
+                "按修改范围同步指引与验证入口。"
+              ],
+              "failureBehavior": [
+                "索引与 HEAD 不一致时直接检查源码和差异。历史演示不能代表当前主线。"
+              ],
+              "verification": [
+                "验证文档链接在全新克隆中可用，按变更面复核命令。"
+              ]
+            }
+          ],
+          "invariants": [
+            {
+              "id": "scope",
+              "statement": "根目录 npm 命令对应 embrace/reclaim，历史漫游与长期记忆需独立核实。",
+              "scope": [
+                "documentation-maintenance",
+                "collaboration"
+              ],
+              "evidence": [
+                "package.json",
+                "AGENTS.md",
+                "planner/桌宠行为与记忆.md"
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "id": "troubleshooting",
+          "title": "Troubleshooting and Incident Diagnosis",
+          "trigger": "Use when diagnosing failing tests, regressions, runtime failures, or incidents.",
+          "applicable": true,
+          "confidence": "high",
+          "destination": ".claude/skills/maintain-repo/references/troubleshooting.md",
+          "evidence": [
+            "embrace/reclaim/embrace/client/app/main.js",
+            "embrace/reclaim/embrace/client/app/reclaim.js",
+            "embrace/reclaim/embrace/client/app/interaction.js",
+            "package.json",
+            "embrace/reclaim/embrace/client/app/character.js",
+            "embrace/reclaim/embrace/client/app/grip-contact.js",
+            "embrace/reclaim/embrace/client/build.cjs",
+            "embrace/reclaim/sound/src/pack.cjs",
+            "embrace/reclaim/sound/src/voice.js",
+            "embrace/reclaim/tests/reclaim.test.cjs",
+            "embrace/blend/export_web.py",
+            "archive/saved-snow/realtime/package.json",
+            "archive/saved-snow/snowdrop/player/package.json",
+            "archive/saved-snow/snowdrop/player/test/e2e.check.js",
+            "archive/saved-snow/snowdrop/player/test/fixtures/make-scene.js",
+            "archive/saved-snow/snowdrop/player/test/real.check.js",
+            "archive/saved-snow/snowdrop/player/test/unit.test.js"
+          ],
+          "validation": [
+            "Run `npm run test` when its scope is affected (declared in `package.json`).",
+            "Run `npm run check --workspace snowdrop-player` when its scope is affected (declared in `archive/saved-snow/snowdrop/player/package.json`).",
+            "Run `npm run test --workspace snowdrop-room-3d` when its scope is affected (declared in `archive/saved-snow/realtime/package.json`).",
+            "Run `npm run test --workspace snowdrop-player` when its scope is affected (declared in `archive/saved-snow/snowdrop/player/package.json`).",
+            "Run `npm run test:e2e --workspace snowdrop-player` when its scope is affected (declared in `archive/saved-snow/snowdrop/player/package.json`).",
+            "Run `npm run test:unit --workspace snowdrop-player` when its scope is affected (declared in `archive/saved-snow/snowdrop/player/package.json`)."
+          ],
+          "flows": [
+            {
+              "name": "拿走、扑空与归还",
+              "profiles": [
+                "feature-change",
+                "troubleshooting"
+              ],
+              "entrypoint": "embrace/reclaim/embrace/client/app/main.js",
+              "path": [
+                "embrace/reclaim/embrace/client/app/main.js",
+                "embrace/reclaim/embrace/client/app/interaction.js",
+                "embrace/reclaim/embrace/client/app/reclaim.js",
+                "embrace/reclaim/embrace/client/app/character.js",
+                "embrace/reclaim/embrace/client/app/grip-contact.js"
+              ],
+              "sideEffects": [
+                "球跟手，角色更新伸爪与情绪，接触受状态控制。"
+              ],
+              "failureBehavior": [
+                "抖动或地面拖动不触发抢球，送回、重新抱紧和摸头可打断。"
+              ],
+              "verification": [
+                "npm test",
+                "对照抱球、举球中断、地面拖动与取消后重抓。"
+              ]
+            },
+            {
+              "name": "构建与声音排查",
+              "profiles": [
+                "feature-change",
+                "troubleshooting",
+                "release-operations"
+              ],
+              "entrypoint": "package.json",
+              "path": [
+                "package.json",
+                "embrace/reclaim/embrace/client/build.cjs",
+                "embrace/reclaim/sound/src/pack.cjs",
+                "embrace/reclaim/sound/src/voice.js"
+              ],
+              "sideEffects": [
+                "先写无声页，再写有声页。"
+              ],
+              "failureBehavior": [
+                "检查构建警告、打开的文件、首次交互与 M 键，切回前台复听。"
+              ],
+              "verification": [
+                "npm run build",
+                "断网打开 embrace/reclaim/sound/index.html。"
+              ]
+            }
+          ],
+          "invariants": [
+            {
+              "id": "ball-authority",
+              "statement": "球位只由交互层控制，拿走时解除接触，表演不能反向拖住球。",
+              "scope": [
+                "feature-change",
+                "troubleshooting"
+              ],
+              "evidence": [
+                "embrace/reclaim/embrace/client/app/interaction.js",
+                "embrace/reclaim/embrace/client/app/reclaim.js",
+                "embrace/reclaim/embrace/client/app/character.js"
+              ],
+              "confidence": "high"
+            },
+            {
+              "id": "single-attempt",
+              "statement": "一次有效拿走手势至多试够一次，不能把原地晃动当作抢球。",
+              "scope": [
+                "feature-change",
+                "troubleshooting"
+              ],
+              "evidence": [
+                "embrace/reclaim/embrace/client/app/reclaim.js",
+                "embrace/reclaim/tests/reclaim.test.cjs"
+              ],
+              "confidence": "high"
+            },
+            {
+              "id": "asset-handoff",
+              "statement": "核对导出目录和主线资源目录后再重建两份页面。",
+              "scope": [
+                "feature-change",
+                "troubleshooting",
+                "release-operations"
+              ],
+              "evidence": [
+                "embrace/blend/export_web.py",
+                "embrace/reclaim/embrace/client/build.cjs",
+                "embrace/reclaim/sound/src/pack.cjs"
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "id": "release-operations",
+          "title": "Release and Runtime Operations",
+          "trigger": "Use when publishing, deploying, rolling back, or checking release health.",
+          "applicable": true,
+          "confidence": "high",
+          "destination": ".claude/skills/maintain-repo/references/release-operations.md",
+          "evidence": [
+            "embrace/reclaim/embrace/client/app/interaction.js",
+            "package.json",
+            "embrace/reclaim/sound/src/pack.cjs",
+            "embrace/reclaim/embrace/client/build.cjs",
+            "embrace/reclaim/sound/src/voice.js",
+            "embrace/blend/export_web.py",
+            "archive/saved-snow/realtime/review/release/acceptance/ten-minutes.json",
+            "archive/saved-snow/realtime/review/release/frames/auto-matches.json",
+            "archive/saved-snow/realtime/review/release/frames/matches.json"
+          ],
+          "validation": [
+            "Use the declared release verification and dry-run procedure."
+          ],
+          "flows": [
+            {
+              "name": "构建与声音排查",
+              "profiles": [
+                "feature-change",
+                "troubleshooting",
+                "release-operations"
+              ],
+              "entrypoint": "package.json",
+              "path": [
+                "package.json",
+                "embrace/reclaim/embrace/client/build.cjs",
+                "embrace/reclaim/sound/src/pack.cjs",
+                "embrace/reclaim/sound/src/voice.js"
+              ],
+              "sideEffects": [
+                "先写无声页，再写有声页。"
+              ],
+              "failureBehavior": [
+                "检查构建警告、打开的文件、首次交互与 M 键，切回前台复听。"
+              ],
+              "verification": [
+                "npm run build",
+                "断网打开 embrace/reclaim/sound/index.html。"
+              ]
+            }
+          ],
+          "invariants": [
+            {
+              "id": "asset-handoff",
+              "statement": "核对导出目录和主线资源目录后再重建两份页面。",
+              "scope": [
+                "feature-change",
+                "troubleshooting",
+                "release-operations"
+              ],
+              "evidence": [
+                "embrace/blend/export_web.py",
+                "embrace/reclaim/embrace/client/build.cjs",
+                "embrace/reclaim/sound/src/pack.cjs"
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "id": "documentation-maintenance",
+          "title": "Documentation Maintenance",
+          "trigger": "Use when code changes invalidate repository guidance or reference documents.",
+          "applicable": true,
+          "confidence": "high",
+          "destination": ".claude/skills/maintain-repo/references/documentation-maintenance.md",
+          "evidence": [
+            "AGENTS.md",
+            "docs/index.md",
+            "docs/architecture.md",
+            "docs/development.md",
+            "package.json",
+            "planner/桌宠行为与记忆.md",
+            "archive/saved-snow/realtime/package.json",
+            "archive/saved-snow/snowdrop/player/package.json",
+            "README.md",
+            "archive/saved-snow/3d/production.md",
+            "archive/saved-snow/3d/reference-blender-45-hair-curves.md",
+            "archive/saved-snow/3d/scene/README.md",
+            "archive/saved-snow/edition-2/review.md",
+            "archive/saved-snow/edition-2/reviews/notes.md",
+            "archive/saved-snow/realtime/README.md",
+            "archive/saved-snow/realtime/contract.md",
+            "archive/saved-snow/realtime/pet/checks/results.md",
+            "archive/saved-snow/realtime/planner/双线需求草案.md"
+          ],
+          "validation": [
+            "Preserve canonical ownership, remove redundant coverage, and run the repository context audit."
+          ],
+          "flows": [
+            {
+              "name": "追溯变更与验收证据",
+              "profiles": [
+                "documentation-maintenance",
+                "collaboration"
+              ],
+              "entrypoint": "AGENTS.md",
+              "path": [
+                "AGENTS.md",
+                "docs/index.md",
+                "docs/architecture.md",
+                "docs/development.md"
+              ],
+              "sideEffects": [
+                "按修改范围同步指引与验证入口。"
+              ],
+              "failureBehavior": [
+                "索引与 HEAD 不一致时直接检查源码和差异。历史演示不能代表当前主线。"
+              ],
+              "verification": [
+                "验证文档链接在全新克隆中可用，按变更面复核命令。"
+              ]
+            }
+          ],
+          "invariants": [
+            {
+              "id": "scope",
+              "statement": "根目录 npm 命令对应 embrace/reclaim，历史漫游与长期记忆需独立核实。",
+              "scope": [
+                "documentation-maintenance",
+                "collaboration"
+              ],
+              "evidence": [
+                "package.json",
+                "AGENTS.md",
+                "planner/桌宠行为与记忆.md"
+              ],
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "id": "database-change",
+          "title": "Database and Migration Changes",
+          "trigger": "Use when modifying schemas, migrations, persistence formats, or database operations.",
+          "applicable": false,
+          "confidence": "high",
+          "destination": ".claude/skills/maintain-repo/references/database-change.md",
+          "evidence": [
+            "embrace/reclaim/embrace/client/app/reclaim.js",
+            "embrace/reclaim/embrace/client/app/interaction.js",
+            "package.json"
+          ],
+          "validation": [
+            "Run the declared migration safety and migration verification commands."
+          ],
+          "flows": [],
+          "invariants": []
+        },
+        {
+          "id": "security-response",
+          "title": "Security-Sensitive Changes",
+          "trigger": "Use when changing authentication, authorization, secrets, dependencies, or reported vulnerabilities.",
+          "applicable": false,
+          "confidence": "high",
+          "destination": ".claude/skills/maintain-repo/references/security-response.md",
+          "evidence": [
+            "embrace/reclaim/sound/src/voice.js",
+            "embrace/reclaim/embrace/client/app/interaction.js",
+            "AGENTS.md"
+          ],
+          "validation": [
+            "Follow the repository security policy and run only its declared security checks."
+          ],
+          "flows": [],
+          "invariants": []
+        },
+        {
+          "id": "extension-authoring",
+          "title": "Extension and Plugin Authoring",
+          "trigger": "Use when adding or changing an adapter, plugin, extension, provider, or SDK surface.",
+          "applicable": false,
+          "confidence": "high",
+          "destination": ".claude/skills/maintain-repo/references/extension-authoring.md",
+          "evidence": [
+            "embrace/reclaim/embrace/client/app/main.js",
+            "embrace/reclaim/sound/src/voice.js",
+            "package.json"
+          ],
+          "validation": [
+            "Run `npm run test` when its scope is affected (declared in `package.json`).",
+            "Run `npm run check --workspace snowdrop-player` when its scope is affected (declared in `archive/saved-snow/snowdrop/player/package.json`).",
+            "Run `npm run test --workspace snowdrop-room-3d` when its scope is affected (declared in `archive/saved-snow/realtime/package.json`).",
+            "Run `npm run test --workspace snowdrop-player` when its scope is affected (declared in `archive/saved-snow/snowdrop/player/package.json`)."
+          ],
+          "flows": [],
+          "invariants": []
+        }
+      ],
+      "selectedProfileIds": [
+        "feature-change",
+        "troubleshooting",
+        "release-operations",
+        "documentation-maintenance"
+      ],
+      "reason": "Use a task-triggered workflow when correct execution needs ordered evidence, stop conditions, and verification."
+    },
+    "automation": {
+      "destination": "scripts or validators",
+      "action": "reuse",
+      "reason": "Use deterministic code for repeatable scans, transformations, and checks."
+    },
+    "continuousIntegration": {
+      "destination": "existing CI configuration",
+      "action": "propose-only",
+      "evidence": [],
+      "reason": "Only repository owners should make a check mandatory for every contribution."
+    }
+  },
+  "generatedArtifacts": [
+    {
+      "path": ".claude/skills/maintain-repo/SKILL.md",
+      "type": "repo-skill-entry"
+    },
+    {
+      "path": ".claude/skills/maintain-repo/references/documentation-maintenance.md",
+      "type": "repo-skill-profile"
+    },
+    {
+      "path": ".claude/skills/maintain-repo/references/feature-change.md",
+      "type": "repo-skill-profile"
+    },
+    {
+      "path": ".claude/skills/maintain-repo/references/release-operations.md",
+      "type": "repo-skill-profile"
+    },
+    {
+      "path": ".claude/skills/maintain-repo/references/troubleshooting.md",
+      "type": "repo-skill-profile"
+    },
+    {
+      "path": ".repo-context/evidence.json",
+      "type": "repository-evidence-model"
+    },
+    {
+      "path": ".repo-context/manifest.yaml",
+      "type": "repository-context-manifest"
+    },
+    {
+      "path": ".agents/skills/maintain-repo",
+      "type": "compatibility-symlink"
+    }
+  ]
+}

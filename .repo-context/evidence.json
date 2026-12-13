@@ -1,0 +1,2038 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "repo-context-creator",
+    "version": 1
+  },
+  "repository": {
+    "root": ".",
+    "name": "snowdrop-pet",
+    "git": {
+      "branch": "prototype",
+      "origin": "https://github.com/arnow117/snowdrop-pet.git",
+      "dirtyEntryCount": 4
+    }
+  },
+  "analyzedCommit": "99d8c904594fcfb38b566387ff03572e14df62bd",
+  "analysisMethod": {
+    "mode": "native",
+    "passes": [
+      "deterministic inventory and direct-signal scan",
+      "bounded git-history analysis",
+      "documentation ownership and consistency analysis",
+      "AGENTS, document, and repo-skill applicability planning"
+    ],
+    "externalAnalyzers": []
+  },
+  "inventory": {
+    "schemaVersion": 2,
+    "repository": {
+      "root": ".",
+      "name": "snowdrop-pet",
+      "git": {
+        "branch": "prototype",
+        "origin": "https://github.com/arnow117/snowdrop-pet.git",
+        "dirtyEntryCount": 4
+      }
+    },
+    "scan": {
+      "fileCount": 990,
+      "truncated": false,
+      "maxFiles": 30000
+    },
+    "topLevel": [
+      {
+        "path": ".gitignore",
+        "kind": "file"
+      },
+      {
+        "path": "AGENTS.md",
+        "kind": "file"
+      },
+      {
+        "path": "archive/",
+        "kind": "directory"
+      },
+      {
+        "path": "docs/",
+        "kind": "directory"
+      },
+      {
+        "path": "embrace/",
+        "kind": "directory"
+      },
+      {
+        "path": "evidence/",
+        "kind": "directory"
+      },
+      {
+        "path": "LICENSE.three.txt",
+        "kind": "file"
+      },
+      {
+        "path": "package-lock.json",
+        "kind": "file"
+      },
+      {
+        "path": "package.json",
+        "kind": "file"
+      },
+      {
+        "path": "planner/",
+        "kind": "directory"
+      },
+      {
+        "path": "plates/",
+        "kind": "directory"
+      },
+      {
+        "path": "prototype/",
+        "kind": "directory"
+      },
+      {
+        "path": "prototype-a2/",
+        "kind": "directory"
+      },
+      {
+        "path": "README.md",
+        "kind": "file"
+      },
+      {
+        "path": "sound/",
+        "kind": "directory"
+      },
+      {
+        "path": "伸爪与扑空.mp4",
+        "kind": "file"
+      }
+    ],
+    "languages": [
+      {
+        "name": "JavaScript",
+        "fileCount": 116
+      },
+      {
+        "name": "Python",
+        "fileCount": 75
+      }
+    ],
+    "manifests": [
+      "archive/saved-snow/realtime/package.json",
+      "archive/saved-snow/snowdrop/player/package.json",
+      "package.json"
+    ],
+    "packageManager": {
+      "name": "npm",
+      "source": "package-lock.json"
+    },
+    "workspacePatterns": [],
+    "declaredCommands": {
+      "packageScripts": [
+        {
+          "manifest": "archive/saved-snow/realtime/package.json",
+          "name": "build",
+          "command": "node build.cjs",
+          "packageName": "snowdrop-room-3d"
+        },
+        {
+          "manifest": "archive/saved-snow/realtime/package.json",
+          "name": "snapshots",
+          "command": "node qa/check.cjs",
+          "packageName": "snowdrop-room-3d"
+        },
+        {
+          "manifest": "archive/saved-snow/realtime/package.json",
+          "name": "test",
+          "command": "node qa/interactions.cjs && node qa/motion.cjs && node qa/regressions.cjs && node qa/interruptions.cjs && node qa/longlife.cjs && node qa/layout.cjs",
+          "packageName": "snowdrop-room-3d"
+        },
+        {
+          "manifest": "archive/saved-snow/snowdrop/player/package.json",
+          "name": "build",
+          "command": "node build.cjs",
+          "packageName": "snowdrop-player"
+        },
+        {
+          "manifest": "archive/saved-snow/snowdrop/player/package.json",
+          "name": "check",
+          "command": "node build.cjs --check",
+          "packageName": "snowdrop-player"
+        },
+        {
+          "manifest": "archive/saved-snow/snowdrop/player/package.json",
+          "name": "test",
+          "command": "node --test test/unit.test.js && node test/e2e.check.js",
+          "packageName": "snowdrop-player"
+        },
+        {
+          "manifest": "archive/saved-snow/snowdrop/player/package.json",
+          "name": "test:e2e",
+          "command": "node test/e2e.check.js",
+          "packageName": "snowdrop-player"
+        },
+        {
+          "manifest": "archive/saved-snow/snowdrop/player/package.json",
+          "name": "test:unit",
+          "command": "node --test test/unit.test.js",
+          "packageName": "snowdrop-player"
+        },
+        {
+          "manifest": "package.json",
+          "name": "build",
+          "command": "node embrace/reclaim/embrace/client/build.cjs && node embrace/reclaim/sound/src/pack.cjs",
+          "packageName": "snowdrop-pet"
+        },
+        {
+          "manifest": "package.json",
+          "name": "test",
+          "command": "node --test embrace/reclaim/tests/*.cjs",
+          "packageName": "snowdrop-pet"
+        }
+      ],
+      "makeTargets": []
+    },
+    "profileSignals": {
+      "generatedSource": {
+        "directories": [
+          "embrace/generated"
+        ],
+        "bannerFiles": [],
+        "filenameSignals": [],
+        "scriptSources": []
+      },
+      "databaseMigration": {
+        "directories": [],
+        "configFiles": [],
+        "schemaFiles": [],
+        "documentation": [],
+        "scriptSources": []
+      },
+      "publicCollaboration": {
+        "pullRequestTemplates": [],
+        "issueTemplates": [],
+        "contributionDocs": [],
+        "codeOwnerFiles": [],
+        "pullRequestWorkflows": [],
+        "qualityScripts": [],
+        "signalCounts": {
+          "pullRequestTemplates": 0,
+          "issueTemplates": 0,
+          "contributionDocs": 0,
+          "codeOwnerFiles": 0,
+          "pullRequestWorkflows": 0,
+          "qualityScripts": 0
+        },
+        "truncatedFields": [],
+        "templateHeadings": [],
+        "checklistItemCount": 0,
+        "policySignals": {
+          "requiresThinkingPath": false,
+          "requiresIssueLinkOrDescription": false,
+          "requiresVerification": false,
+          "requiresRisks": false,
+          "requiresModelDisclosure": false,
+          "requiresRoadmapReview": false,
+          "forbidsInternalReferences": false,
+          "specifiesBranchNaming": false,
+          "requiresSimplifiedTechnicalEnglish": false
+        }
+      },
+      "testing": {
+        "testFileCount": 4,
+        "sampleTestFiles": [
+          "archive/saved-snow/snowdrop/player/test/e2e.check.js",
+          "archive/saved-snow/snowdrop/player/test/fixtures/make-scene.js",
+          "archive/saved-snow/snowdrop/player/test/real.check.js",
+          "archive/saved-snow/snowdrop/player/test/unit.test.js"
+        ],
+        "configFiles": [],
+        "scriptSources": [
+          {
+            "manifest": "archive/saved-snow/realtime/package.json",
+            "name": "test",
+            "command": "node qa/interactions.cjs && node qa/motion.cjs && node qa/regressions.cjs && node qa/interruptions.cjs && node qa/longlife.cjs && node qa/layout.cjs",
+            "packageName": "snowdrop-room-3d"
+          },
+          {
+            "manifest": "archive/saved-snow/snowdrop/player/package.json",
+            "name": "check",
+            "command": "node build.cjs --check",
+            "packageName": "snowdrop-player"
+          },
+          {
+            "manifest": "archive/saved-snow/snowdrop/player/package.json",
+            "name": "test",
+            "command": "node --test test/unit.test.js && node test/e2e.check.js",
+            "packageName": "snowdrop-player"
+          },
+          {
+            "manifest": "archive/saved-snow/snowdrop/player/package.json",
+            "name": "test:e2e",
+            "command": "node test/e2e.check.js",
+            "packageName": "snowdrop-player"
+          },
+          {
+            "manifest": "archive/saved-snow/snowdrop/player/package.json",
+            "name": "test:unit",
+            "command": "node --test test/unit.test.js",
+            "packageName": "snowdrop-player"
+          },
+          {
+            "manifest": "package.json",
+            "name": "test",
+            "command": "node --test embrace/reclaim/tests/*.cjs",
+            "packageName": "snowdrop-pet"
+          }
+        ]
+      },
+      "releaseOperations": {
+        "files": [
+          "archive/saved-snow/realtime/review/release/acceptance/ten-minutes.json",
+          "archive/saved-snow/realtime/review/release/frames/auto-matches.json",
+          "archive/saved-snow/realtime/review/release/frames/matches.json"
+        ],
+        "workflows": [],
+        "scriptSources": []
+      },
+      "runtimeOperations": {
+        "configFiles": [],
+        "scriptSources": []
+      },
+      "security": {
+        "files": []
+      },
+      "extensions": {
+        "paths": []
+      }
+    },
+    "documentation": {
+      "markdownFileCount": 47,
+      "entrypoints": [
+        "README.md"
+      ],
+      "hasDocDirectory": false,
+      "hasDocsDirectory": true
+    },
+    "guidanceFiles": [
+      {
+        "path": "AGENTS.md",
+        "kind": "root"
+      }
+    ],
+    "ciFiles": [],
+    "candidateScopes": []
+  },
+  "history": {
+    "schemaVersion": 1,
+    "coverage": {
+      "requestedCommitLimit": 200,
+      "inspectedCommitCount": 1
+    },
+    "conventionalCommitTypes": [
+      {
+        "type": "feat",
+        "count": 1
+      }
+    ],
+    "fileHotspots": [
+      {
+        "path": "\"\\344\\274\\270\\347\\210\\252\\344\\270\\216\\346\\211\\221\\347\\251\\272.mp4\"",
+        "commitCount": 1
+      },
+      {
+        "path": "\"archive/saved-snow/realtime/\\345\\215\\210\\347\\235\\241.jpg\"",
+        "commitCount": 1
+      },
+      {
+        "path": "\"archive/saved-snow/realtime/\\345\\260\\217\\345\\261\\213.html\"",
+        "commitCount": 1
+      },
+      {
+        "path": "\"archive/saved-snow/realtime/\\346\\212\\261\\347\\220\\203.jpg\"",
+        "commitCount": 1
+      },
+      {
+        "path": "\"archive/saved-snow/realtime/\\350\\207\\252\\345\\267\\261\\345\\234\\250\\345\\256\\266.mp4\"",
+        "commitCount": 1
+      },
+      {
+        "path": "\"archive/saved-snow/realtime/\\351\\200\\227\\345\\256\\203\\347\\216\\251.mp4\"",
+        "commitCount": 1
+      },
+      {
+        "path": "\"archive/saved-snow/realtime/planner/\\345\\217\\214\\347\\272\\277\\351\\234\\200\\346\\261\\202\\350\\215\\211\\346\\241\\210.md\"",
+        "commitCount": 1
+      },
+      {
+        "path": "\"archive/saved-snow/realtime/planner/\\347\\216\\260\\347\\212\\266\\345\\257\\271\\347\\205\\247.md\"",
+        "commitCount": 1
+      },
+      {
+        "path": "\"archive/saved-snow/snowdrop/\\345\\260\\217\\345\\261\\213.mp4\"",
+        "commitCount": 1
+      },
+      {
+        "path": "\"archive/saved-snow/snowdrop/life/\\345\\260\\217\\345\\261\\213.html\"",
+        "commitCount": 1
+      },
+      {
+        "path": "\"embrace/\\346\\212\\261\\347\\220\\203\\351\\225\\234\\345\\244\\264\\350\\257\\204\\345\\256\\241.md\"",
+        "commitCount": 1
+      },
+      {
+        "path": "\"embrace/cheeks/\\344\\275\\277\\347\\224\\250\\350\\257\\264\\346\\230\\216.md\"",
+        "commitCount": 1
+      },
+      {
+        "path": "\"embrace/reclaim/\\344\\275\\277\\347\\224\\250\\350\\257\\264\\346\\230\\216.md\"",
+        "commitCount": 1
+      },
+      {
+        "path": "\"embrace/round/\\344\\275\\277\\347\\224\\250\\350\\257\\264\\346\\230\\216.md\"",
+        "commitCount": 1
+      },
+      {
+        "path": "\"evidence/a2-release/\\346\\213\\226\\347\\220\\203\\345\\257\\271\\347\\205\\247.mp4\"",
+        "commitCount": 1
+      },
+      {
+        "path": "\"evidence/a2-release/\\350\\277\\236\\347\\273\\255\\350\\257\\225\\347\\216\\251.mp4\"",
+        "commitCount": 1
+      },
+      {
+        "path": "\"evidence/embrace-audio-release/\\345\\244\\215\\346\\240\\270.md\"",
+        "commitCount": 1
+      },
+      {
+        "path": "\"evidence/embrace-motion/cheeks-release/\\345\\244\\215\\346\\240\\270.md\"",
+        "commitCount": 1
+      },
+      {
+        "path": "\"evidence/embrace-motion/final/\\351\\252\\214\\346\\224\\266\\350\\256\\260\\345\\275\\225.md\"",
+        "commitCount": 1
+      },
+      {
+        "path": "\"evidence/embrace-motion/reclaim-work/\\345\\244\\215\\346\\240\\270.md\"",
+        "commitCount": 1
+      },
+      {
+        "path": "\"evidence/embrace-motion/round5/\\345\\244\\215\\346\\240\\270.md\"",
+        "commitCount": 1
+      },
+      {
+        "path": "\"planner/\\346\\212\\200\\346\\234\\257\\350\\267\\257\\347\\272\\277\\350\\260\\203\\347\\240\\224.md\"",
+        "commitCount": 1
+      },
+      {
+        "path": "\"planner/\\346\\212\\261\\347\\220\\203\\351\\225\\234\\345\\244\\264\\347\\276\\216\\346\\234\\257\\345\\217\\226\\350\\210\\215.md\"",
+        "commitCount": 1
+      },
+      {
+        "path": "\"planner/\\346\\226\\271\\345\\261\\217\\347\\216\\251\\347\\220\\203MVP\\346\\226\\271\\346\\241\\210\\350\\204\\221\\346\\232\\264.md\"",
+        "commitCount": 1
+      },
+      {
+        "path": "\"planner/\\346\\235\\276\\351\\274\\240\\346\\212\\261\\347\\220\\203-\\351\\200\\220\\346\\214\\207\\346\\216\\245\\350\\247\\246\\344\\270\\216\\345\\217\\227\\345\\212\\233\\350\\257\\225\\351\\252\\214.md\"",
+        "commitCount": 1
+      },
+      {
+        "path": "\"planner/\\346\\241\\214\\345\\256\\240\\350\\241\\214\\344\\270\\272\\344\\270\\216\\350\\256\\260\\345\\277\\206.md\"",
+        "commitCount": 1
+      },
+      {
+        "path": "\"planner/algorithm-study/\\350\\260\\203\\347\\240\\224\\344\\270\\216\\350\\257\\225\\347\\256\\227.md\"",
+        "commitCount": 1
+      },
+      {
+        "path": "\"sound/\\350\\257\\273\\346\\210\\221.md\"",
+        "commitCount": 1
+      },
+      {
+        "path": ".gitignore",
+        "commitCount": 1
+      },
+      {
+        "path": ".sdlc-v1/context/REQ-001.product.md",
+        "commitCount": 1
+      },
+      {
+        "path": ".sdlc-v1/state.json",
+        "commitCount": 1
+      },
+      {
+        "path": "LICENSE.three.txt",
+        "commitCount": 1
+      },
+      {
+        "path": "README.md",
+        "commitCount": 1
+      },
+      {
+        "path": "archive/saved-snow/3d/production.md",
+        "commitCount": 1
+      },
+      {
+        "path": "archive/saved-snow/3d/reference-blender-45-hair-curves.md",
+        "commitCount": 1
+      },
+      {
+        "path": "archive/saved-snow/3d/scene/README.md",
+        "commitCount": 1
+      },
+      {
+        "path": "archive/saved-snow/3d/scene/build_scene.py",
+        "commitCount": 1
+      },
+      {
+        "path": "archive/saved-snow/3d/scene/diagnose_frame.py",
+        "commitCount": 1
+      },
+      {
+        "path": "archive/saved-snow/3d/scene/frames/00.png",
+        "commitCount": 1
+      },
+      {
+        "path": "archive/saved-snow/3d/scene/frames/01.png",
+        "commitCount": 1
+      },
+      {
+        "path": "archive/saved-snow/3d/scene/frames/02.png",
+        "commitCount": 1
+      },
+      {
+        "path": "archive/saved-snow/3d/scene/frames/03.png",
+        "commitCount": 1
+      },
+      {
+        "path": "archive/saved-snow/3d/scene/frames/04.png",
+        "commitCount": 1
+      },
+      {
+        "path": "archive/saved-snow/3d/scene/frames/05.png",
+        "commitCount": 1
+      },
+      {
+        "path": "archive/saved-snow/3d/scene/frames/06.png",
+        "commitCount": 1
+      },
+      {
+        "path": "archive/saved-snow/3d/scene/frames/07.png",
+        "commitCount": 1
+      },
+      {
+        "path": "archive/saved-snow/3d/scene/frames/08.png",
+        "commitCount": 1
+      },
+      {
+        "path": "archive/saved-snow/3d/scene/frames/09.png",
+        "commitCount": 1
+      },
+      {
+        "path": "archive/saved-snow/3d/scene/frames/10.png",
+        "commitCount": 1
+      },
+      {
+        "path": "archive/saved-snow/3d/scene/frames/11.png",
+        "commitCount": 1
+      }
+    ],
+    "componentHotspots": [
+      {
+        "path": "\"\\344\\274\\270\\347\\210\\252\\344\\270\\216\\346\\211\\221\\347\\251\\272.mp4\"",
+        "commitCount": 1
+      },
+      {
+        "path": "\"archive",
+        "commitCount": 1
+      },
+      {
+        "path": "\"embrace",
+        "commitCount": 1
+      },
+      {
+        "path": "\"evidence",
+        "commitCount": 1
+      },
+      {
+        "path": "\"planner",
+        "commitCount": 1
+      },
+      {
+        "path": "\"sound",
+        "commitCount": 1
+      },
+      {
+        "path": ".gitignore",
+        "commitCount": 1
+      },
+      {
+        "path": ".sdlc-v1",
+        "commitCount": 1
+      },
+      {
+        "path": "LICENSE.three.txt",
+        "commitCount": 1
+      },
+      {
+        "path": "README.md",
+        "commitCount": 1
+      },
+      {
+        "path": "archive",
+        "commitCount": 1
+      },
+      {
+        "path": "embrace",
+        "commitCount": 1
+      },
+      {
+        "path": "evidence",
+        "commitCount": 1
+      },
+      {
+        "path": "package-lock.json",
+        "commitCount": 1
+      },
+      {
+        "path": "package.json",
+        "commitCount": 1
+      },
+      {
+        "path": "planner",
+        "commitCount": 1
+      },
+      {
+        "path": "plates",
+        "commitCount": 1
+      },
+      {
+        "path": "prototype",
+        "commitCount": 1
+      },
+      {
+        "path": "prototype-a2",
+        "commitCount": 1
+      },
+      {
+        "path": "sound",
+        "commitCount": 1
+      }
+    ],
+    "componentCochanges": [
+      {
+        "left": "\"\\344\\274\\270\\347\\210\\252\\344\\270\\216\\346\\211\\221\\347\\251\\272.mp4\"",
+        "right": "\"archive",
+        "commitCount": 1
+      },
+      {
+        "left": "\"\\344\\274\\270\\347\\210\\252\\344\\270\\216\\346\\211\\221\\347\\251\\272.mp4\"",
+        "right": "\"embrace",
+        "commitCount": 1
+      },
+      {
+        "left": "\"\\344\\274\\270\\347\\210\\252\\344\\270\\216\\346\\211\\221\\347\\251\\272.mp4\"",
+        "right": "\"evidence",
+        "commitCount": 1
+      },
+      {
+        "left": "\"\\344\\274\\270\\347\\210\\252\\344\\270\\216\\346\\211\\221\\347\\251\\272.mp4\"",
+        "right": "\"planner",
+        "commitCount": 1
+      },
+      {
+        "left": "\"\\344\\274\\270\\347\\210\\252\\344\\270\\216\\346\\211\\221\\347\\251\\272.mp4\"",
+        "right": "\"sound",
+        "commitCount": 1
+      },
+      {
+        "left": "\"\\344\\274\\270\\347\\210\\252\\344\\270\\216\\346\\211\\221\\347\\251\\272.mp4\"",
+        "right": ".gitignore",
+        "commitCount": 1
+      },
+      {
+        "left": "\"\\344\\274\\270\\347\\210\\252\\344\\270\\216\\346\\211\\221\\347\\251\\272.mp4\"",
+        "right": ".sdlc-v1",
+        "commitCount": 1
+      },
+      {
+        "left": "\"\\344\\274\\270\\347\\210\\252\\344\\270\\216\\346\\211\\221\\347\\251\\272.mp4\"",
+        "right": "LICENSE.three.txt",
+        "commitCount": 1
+      },
+      {
+        "left": "\"\\344\\274\\270\\347\\210\\252\\344\\270\\216\\346\\211\\221\\347\\251\\272.mp4\"",
+        "right": "README.md",
+        "commitCount": 1
+      },
+      {
+        "left": "\"\\344\\274\\270\\347\\210\\252\\344\\270\\216\\346\\211\\221\\347\\251\\272.mp4\"",
+        "right": "archive",
+        "commitCount": 1
+      },
+      {
+        "left": "\"\\344\\274\\270\\347\\210\\252\\344\\270\\216\\346\\211\\221\\347\\251\\272.mp4\"",
+        "right": "embrace",
+        "commitCount": 1
+      },
+      {
+        "left": "\"\\344\\274\\270\\347\\210\\252\\344\\270\\216\\346\\211\\221\\347\\251\\272.mp4\"",
+        "right": "evidence",
+        "commitCount": 1
+      },
+      {
+        "left": "\"\\344\\274\\270\\347\\210\\252\\344\\270\\216\\346\\211\\221\\347\\251\\272.mp4\"",
+        "right": "package-lock.json",
+        "commitCount": 1
+      },
+      {
+        "left": "\"\\344\\274\\270\\347\\210\\252\\344\\270\\216\\346\\211\\221\\347\\251\\272.mp4\"",
+        "right": "package.json",
+        "commitCount": 1
+      },
+      {
+        "left": "\"\\344\\274\\270\\347\\210\\252\\344\\270\\216\\346\\211\\221\\347\\251\\272.mp4\"",
+        "right": "planner",
+        "commitCount": 1
+      },
+      {
+        "left": "\"\\344\\274\\270\\347\\210\\252\\344\\270\\216\\346\\211\\221\\347\\251\\272.mp4\"",
+        "right": "plates",
+        "commitCount": 1
+      },
+      {
+        "left": "\"\\344\\274\\270\\347\\210\\252\\344\\270\\216\\346\\211\\221\\347\\251\\272.mp4\"",
+        "right": "prototype",
+        "commitCount": 1
+      },
+      {
+        "left": "\"\\344\\274\\270\\347\\210\\252\\344\\270\\216\\346\\211\\221\\347\\251\\272.mp4\"",
+        "right": "prototype-a2",
+        "commitCount": 1
+      },
+      {
+        "left": "\"\\344\\274\\270\\347\\210\\252\\344\\270\\216\\346\\211\\221\\347\\251\\272.mp4\"",
+        "right": "sound",
+        "commitCount": 1
+      },
+      {
+        "left": "\"archive",
+        "right": "\"embrace",
+        "commitCount": 1
+      },
+      {
+        "left": "\"archive",
+        "right": "\"evidence",
+        "commitCount": 1
+      },
+      {
+        "left": "\"archive",
+        "right": "\"planner",
+        "commitCount": 1
+      },
+      {
+        "left": "\"archive",
+        "right": "\"sound",
+        "commitCount": 1
+      },
+      {
+        "left": "\"archive",
+        "right": ".gitignore",
+        "commitCount": 1
+      },
+      {
+        "left": "\"archive",
+        "right": ".sdlc-v1",
+        "commitCount": 1
+      },
+      {
+        "left": "\"archive",
+        "right": "LICENSE.three.txt",
+        "commitCount": 1
+      },
+      {
+        "left": "\"archive",
+        "right": "README.md",
+        "commitCount": 1
+      },
+      {
+        "left": "\"archive",
+        "right": "archive",
+        "commitCount": 1
+      },
+      {
+        "left": "\"archive",
+        "right": "embrace",
+        "commitCount": 1
+      },
+      {
+        "left": "\"archive",
+        "right": "evidence",
+        "commitCount": 1
+      },
+      {
+        "left": "\"archive",
+        "right": "package-lock.json",
+        "commitCount": 1
+      },
+      {
+        "left": "\"archive",
+        "right": "package.json",
+        "commitCount": 1
+      },
+      {
+        "left": "\"archive",
+        "right": "planner",
+        "commitCount": 1
+      },
+      {
+        "left": "\"archive",
+        "right": "plates",
+        "commitCount": 1
+      },
+      {
+        "left": "\"archive",
+        "right": "prototype",
+        "commitCount": 1
+      },
+      {
+        "left": "\"archive",
+        "right": "prototype-a2",
+        "commitCount": 1
+      },
+      {
+        "left": "\"archive",
+        "right": "sound",
+        "commitCount": 1
+      },
+      {
+        "left": "\"embrace",
+        "right": "\"evidence",
+        "commitCount": 1
+      },
+      {
+        "left": "\"embrace",
+        "right": "\"planner",
+        "commitCount": 1
+      },
+      {
+        "left": "\"embrace",
+        "right": "\"sound",
+        "commitCount": 1
+      },
+      {
+        "left": "\"embrace",
+        "right": ".gitignore",
+        "commitCount": 1
+      },
+      {
+        "left": "\"embrace",
+        "right": ".sdlc-v1",
+        "commitCount": 1
+      },
+      {
+        "left": "\"embrace",
+        "right": "LICENSE.three.txt",
+        "commitCount": 1
+      },
+      {
+        "left": "\"embrace",
+        "right": "README.md",
+        "commitCount": 1
+      },
+      {
+        "left": "\"embrace",
+        "right": "archive",
+        "commitCount": 1
+      },
+      {
+        "left": "\"embrace",
+        "right": "embrace",
+        "commitCount": 1
+      },
+      {
+        "left": "\"embrace",
+        "right": "evidence",
+        "commitCount": 1
+      },
+      {
+        "left": "\"embrace",
+        "right": "package-lock.json",
+        "commitCount": 1
+      },
+      {
+        "left": "\"embrace",
+        "right": "package.json",
+        "commitCount": 1
+      },
+      {
+        "left": "\"embrace",
+        "right": "planner",
+        "commitCount": 1
+      }
+    ],
+    "documentationChanges": {
+      "docOnlyCommitCount": 0,
+      "mixedCommitCount": 1
+    },
+    "incidentCandidates": [],
+    "releaseCandidates": [],
+    "repository": {
+      "root": ".",
+      "head": "99d8c904594fcfb38b566387ff03572e14df62bd",
+      "branch": "prototype"
+    },
+    "available": true
+  },
+  "documentationSystem": {
+    "schemaVersion": 1,
+    "repository": {
+      "root": "."
+    },
+    "scan": {
+      "documentCount": 47,
+      "truncated": false,
+      "maxFiles": 30000
+    },
+    "canonicalRoles": {
+      "development-guide": {
+        "path": "docs/development.md",
+        "signals": [
+          "role filename match",
+          "referenced by AGENTS.md",
+          "referenced by README.md"
+        ],
+        "alternatives": []
+      },
+      "architecture": {
+        "path": "docs/architecture.md",
+        "signals": [
+          "role filename match",
+          "referenced by AGENTS.md",
+          "referenced by README.md"
+        ],
+        "alternatives": []
+      }
+    },
+    "roleCandidates": {
+      "goal-contract": [],
+      "product-contract": [],
+      "implementation-spec": [],
+      "development-guide": [
+        {
+          "path": "docs/development.md",
+          "score": 439,
+          "signals": [
+            "role filename match",
+            "referenced by AGENTS.md",
+            "referenced by README.md"
+          ]
+        }
+      ],
+      "database-guide": [],
+      "product-context": [],
+      "architecture": [
+        {
+          "path": "docs/architecture.md",
+          "score": 459,
+          "signals": [
+            "role filename match",
+            "referenced by AGENTS.md",
+            "referenced by README.md"
+          ]
+        }
+      ]
+    },
+    "duplicateRoleCandidates": [],
+    "sectionCoverageOverlaps": [
+      {
+        "path": "docs/architecture.md",
+        "documentRole": "architecture",
+        "possibleOwner": "database-guide",
+        "headings": [
+          "Failure Modes and Recovery"
+        ],
+        "review": "Keep only audience-specific summary here; link to the canonical owner for detail."
+      }
+    ],
+    "exactDuplicateBlocks": []
+  },
+  "documentationAudit": {
+    "summary": {
+      "documentCount": 47,
+      "navigationConfigCount": 0,
+      "protocolSubjectCount": 0,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0
+    },
+    "applicability": {
+      "documentationNavigation": false,
+      "protocolVersion": false
+    },
+    "findings": [],
+    "findingsTruncated": false,
+    "navigation": [],
+    "protocolContracts": []
+  },
+  "documentationPlan": {
+    "schemaVersion": 2,
+    "repository": {
+      "root": ".",
+      "name": "snowdrop-pet",
+      "git": {
+        "branch": "prototype",
+        "origin": "https://github.com/arnow117/snowdrop-pet.git",
+        "dirtyEntryCount": 4
+      }
+    },
+    "scan": {
+      "fileCount": 990,
+      "truncated": false,
+      "sourceFileCount": 191,
+      "documentCount": 47
+    },
+    "sdlcRuntime": {
+      "enabled": true,
+      "statePath": ".sdlc-v1/state.json"
+    },
+    "documentSystem": {
+      "primaryRoot": "docs",
+      "navigationSources": [],
+      "existingArchitectureDocuments": [
+        "docs/architecture.md"
+      ],
+      "existingDevelopmentGuides": [
+        "docs/development.md"
+      ],
+      "canonicalRoles": {
+        "development-guide": {
+          "path": "docs/development.md",
+          "signals": [
+            "role filename match",
+            "referenced by AGENTS.md",
+            "referenced by README.md"
+          ],
+          "alternatives": []
+        },
+        "architecture": {
+          "path": "docs/architecture.md",
+          "signals": [
+            "role filename match",
+            "referenced by AGENTS.md",
+            "referenced by README.md"
+          ],
+          "alternatives": []
+        }
+      },
+      "duplicateRoleCandidates": [],
+      "sectionCoverageOverlaps": [
+        {
+          "path": "docs/architecture.md",
+          "documentRole": "architecture",
+          "possibleOwner": "database-guide",
+          "headings": [
+            "Failure Modes and Recovery"
+          ],
+          "review": "Keep only audience-specific summary here; link to the canonical owner for detail."
+        }
+      ],
+      "exactDuplicateBlocks": []
+    },
+    "profiles": [
+      {
+        "id": "agents",
+        "title": "Contributor Instructions",
+        "applicable": true,
+        "confidence": "high",
+        "authority": "mixed",
+        "ownership": "hybrid",
+        "producer": {
+          "mode": "local-workflow",
+          "handler": "agents-workflow"
+        },
+        "action": "update",
+        "targets": [
+          {
+            "path": "AGENTS.md",
+            "scope": ".",
+            "status": "existing"
+          }
+        ],
+        "reasons": [
+          {
+            "source": "repository scan",
+            "detail": "191 source files and 3 manifests detected"
+          }
+        ],
+        "sourceBindings": [
+          "AGENTS.md",
+          "archive/saved-snow/realtime/package.json",
+          "archive/saved-snow/snowdrop/player/package.json",
+          "package.json"
+        ],
+        "updatePolicy": "minimal-patch",
+        "validation": [
+          "AGENTS.md validator",
+          "reviewed-rule conflict review"
+        ],
+        "dependsOn": []
+      },
+      {
+        "id": "documentation-index",
+        "title": "Documentation Index",
+        "applicable": true,
+        "confidence": "high",
+        "authority": "derived",
+        "ownership": "hybrid",
+        "producer": {
+          "mode": "local-template",
+          "handler": "assets/docs-index.md.template"
+        },
+        "action": "update",
+        "targets": [
+          {
+            "path": "docs/index.md",
+            "scope": ".",
+            "status": "existing"
+          }
+        ],
+        "reasons": [
+          {
+            "source": "document graph",
+            "detail": "47 Markdown documents; primary root docs"
+          }
+        ],
+        "sourceBindings": [
+          "AGENTS.md",
+          "README.md",
+          "archive/saved-snow/3d/production.md",
+          "archive/saved-snow/3d/reference-blender-45-hair-curves.md",
+          "archive/saved-snow/3d/scene/README.md",
+          "archive/saved-snow/edition-2/review.md",
+          "archive/saved-snow/edition-2/reviews/notes.md",
+          "archive/saved-snow/realtime/README.md",
+          "archive/saved-snow/realtime/contract.md",
+          "archive/saved-snow/realtime/pet/checks/results.md",
+          "archive/saved-snow/realtime/planner/双线需求草案.md",
+          "archive/saved-snow/realtime/planner/现状对照.md",
+          "archive/saved-snow/realtime/review/notes.md",
+          "archive/saved-snow/snowdrop/life/README.md",
+          "archive/saved-snow/snowdrop/player/README.md",
+          "archive/saved-snow/snowdrop/player/VALIDATION.md",
+          "archive/saved-snow/snowdrop/review.md",
+          "archive/saved-snow/snowdrop/reviews/production.md",
+          "docs/architecture.md",
+          "docs/development.md",
+          "docs/index.md",
+          "embrace/README.md",
+          "embrace/cheeks/使用说明.md",
+          "embrace/reclaim/使用说明.md",
+          "embrace/round/使用说明.md",
+          "embrace/抱球镜头评审.md",
+          "evidence/embrace-audio-release/复核.md",
+          "evidence/embrace-motion/cheeks-release/复核.md",
+          "evidence/embrace-motion/final/验收记录.md",
+          "evidence/embrace-motion/reclaim-work/复核.md",
+          "evidence/embrace-motion/round5/复核.md",
+          "planner/algorithm-study/调研与试算.md",
+          "planner/技术路线调研.md",
+          "planner/抱球镜头美术取舍.md",
+          "planner/方屏玩球MVP方案脑暴.md",
+          "planner/松鼠抱球-逐指接触与受力试验.md",
+          "planner/桌宠行为与记忆.md",
+          "plates/README.md",
+          "plates/ground.md",
+          "plates/neutral.md",
+          "plates/reach.md",
+          "plates/room-clear.md",
+          "plates/tilt.md",
+          "plates/torso.md",
+          "prototype-a2/checks/evidence.md",
+          "prototype/checks/evidence.md",
+          "sound/读我.md"
+        ],
+        "updatePolicy": "managed-sections",
+        "validation": [
+          "relative link validation",
+          "managed marker validation",
+          "final documentation audit"
+        ],
+        "dependsOn": []
+      },
+      {
+        "id": "goal-contract",
+        "title": "Goal Contract",
+        "applicable": true,
+        "confidence": "medium",
+        "authority": "human",
+        "ownership": "reviewed",
+        "producer": {
+          "mode": "guided-interview",
+          "handler": "product-interview-workflow",
+          "template": "assets/goal.md.template"
+        },
+        "action": "interview",
+        "targets": [
+          {
+            "path": "docs/GOAL.md",
+            "scope": ".",
+            "status": "proposed"
+          }
+        ],
+        "reasons": [
+          {
+            "source": "document system",
+            "detail": "software repository needs an explicit goal contract"
+          }
+        ],
+        "sourceBindings": [
+          "AGENTS.md",
+          "README.md"
+        ],
+        "updatePolicy": "owner-approved-render",
+        "validation": [
+          "interview decision coverage",
+          "owner readback",
+          "goal contract validator"
+        ],
+        "dependsOn": []
+      },
+      {
+        "id": "product-contract",
+        "title": "Product Contract",
+        "applicable": true,
+        "confidence": "medium",
+        "authority": "human",
+        "ownership": "reviewed",
+        "producer": {
+          "mode": "guided-interview",
+          "handler": "product-interview-workflow",
+          "template": "assets/product.md.template"
+        },
+        "action": "interview",
+        "targets": [
+          {
+            "path": "docs/PRODUCT.md",
+            "scope": ".",
+            "status": "proposed"
+          }
+        ],
+        "reasons": [
+          {
+            "source": "document system",
+            "detail": "software repository needs an explicit product contract"
+          }
+        ],
+        "sourceBindings": [
+          "AGENTS.md",
+          "README.md"
+        ],
+        "updatePolicy": "owner-approved-render",
+        "validation": [
+          "interview decision coverage",
+          "goal alignment review",
+          "owner readback",
+          "product contract validator"
+        ],
+        "dependsOn": [
+          "goal-contract"
+        ]
+      },
+      {
+        "id": "architecture",
+        "title": "Architecture Documentation",
+        "applicable": true,
+        "confidence": "high",
+        "authority": "mixed",
+        "ownership": "hybrid",
+        "producer": {
+          "mode": "local-workflow",
+          "handler": "architecture-workflow"
+        },
+        "action": "update",
+        "targets": [
+          {
+            "path": "docs/architecture.md",
+            "scope": ".",
+            "status": "existing"
+          }
+        ],
+        "reasons": [
+          {
+            "source": "repository scan",
+            "detail": "191 source files; 1 architecture document candidates"
+          }
+        ],
+        "sourceBindings": [
+          "archive/saved-snow/realtime/package.json",
+          "archive/saved-snow/snowdrop/player/package.json",
+          "package.json",
+          "AGENTS.md",
+          "docs/architecture.md"
+        ],
+        "updatePolicy": "minimal-patch",
+        "validation": [
+          "architecture validator",
+          "focused test review",
+          "final documentation audit"
+        ],
+        "dependsOn": []
+      },
+      {
+        "id": "implementation-spec",
+        "title": "Implementation Specification",
+        "applicable": true,
+        "confidence": "medium",
+        "authority": "mixed",
+        "ownership": "hybrid",
+        "producer": {
+          "mode": "proposal-only"
+        },
+        "action": "skip",
+        "targets": [
+          {
+            "path": "docs/SPEC-implementation.md",
+            "scope": ".",
+            "status": "proposed"
+          }
+        ],
+        "reasons": [
+          {
+            "source": "SDLC runtime",
+            "detail": "active feature implementation decisions are owned by .sdlc-v1/context/<feature-id>.engineering.md; this profile only preserves durable reference material"
+          }
+        ],
+        "sourceBindings": [
+          "archive/saved-snow/realtime/package.json",
+          "archive/saved-snow/snowdrop/player/package.json",
+          "package.json",
+          "AGENTS.md"
+        ],
+        "updatePolicy": "reference-only",
+        "validation": [
+          "long-lived versus feature-context ownership review"
+        ],
+        "dependsOn": [
+          "goal-contract",
+          "product-contract"
+        ]
+      },
+      {
+        "id": "development-guide",
+        "title": "Development Guide",
+        "applicable": true,
+        "confidence": "high",
+        "authority": "mixed",
+        "ownership": "hybrid",
+        "producer": {
+          "mode": "local-template",
+          "handler": "assets/development.md.template"
+        },
+        "action": "update",
+        "targets": [
+          {
+            "path": "docs/development.md",
+            "scope": ".",
+            "status": "existing"
+          }
+        ],
+        "reasons": [
+          {
+            "source": "declared commands",
+            "detail": "10 package scripts, 0 make targets, 0 CI files"
+          }
+        ],
+        "sourceBindings": [
+          "archive/saved-snow/realtime/package.json",
+          "archive/saved-snow/snowdrop/player/package.json",
+          "package.json",
+          "docs/development.md"
+        ],
+        "updatePolicy": "managed-sections",
+        "validation": [
+          "command source review",
+          "relative link validation",
+          "final documentation audit"
+        ],
+        "dependsOn": []
+      },
+      {
+        "id": "database-guide",
+        "title": "Database Guide",
+        "applicable": false,
+        "confidence": "none",
+        "authority": "mixed",
+        "ownership": "hybrid",
+        "producer": {
+          "mode": "local-template",
+          "handler": "assets/database.md.template"
+        },
+        "action": "skip",
+        "targets": [
+          {
+            "path": "docs/DATABASE.md",
+            "scope": ".",
+            "status": "proposed"
+          }
+        ],
+        "reasons": [],
+        "sourceBindings": [],
+        "updatePolicy": "managed-sections",
+        "validation": [
+          "configuration and migration source review",
+          "secret redaction review",
+          "database guide validator",
+          "final documentation audit"
+        ],
+        "dependsOn": []
+      },
+      {
+        "id": "database-catalog",
+        "title": "Database Schema Catalog",
+        "applicable": false,
+        "confidence": "none",
+        "authority": "mixed",
+        "ownership": "hybrid",
+        "producer": {
+          "mode": "local-workflow",
+          "handler": "scripts/database_context.py"
+        },
+        "action": "skip",
+        "targets": [],
+        "reasons": [],
+        "sourceBindings": [],
+        "updatePolicy": "managed-sections",
+        "validation": [
+          "database_context.py check",
+          "final documentation audit"
+        ],
+        "dependsOn": []
+      },
+      {
+        "id": "protocol-reference",
+        "title": "Protocol and Persisted Format Reference",
+        "applicable": false,
+        "confidence": "none",
+        "authority": "mixed",
+        "ownership": "reviewed",
+        "producer": {
+          "mode": "proposal-only"
+        },
+        "action": "skip",
+        "targets": [],
+        "reasons": [],
+        "sourceBindings": [],
+        "updatePolicy": "proposal-only",
+        "validation": [
+          "protocol version consistency",
+          "schema and compatibility review"
+        ],
+        "dependsOn": []
+      },
+      {
+        "id": "extension-authoring",
+        "title": "Extension Authoring Guide",
+        "applicable": false,
+        "confidence": "none",
+        "authority": "mixed",
+        "ownership": "reviewed",
+        "producer": {
+          "mode": "proposal-only"
+        },
+        "action": "skip",
+        "targets": [],
+        "reasons": [],
+        "sourceBindings": [],
+        "updatePolicy": "proposal-only",
+        "validation": [
+          "public API and example validation"
+        ],
+        "dependsOn": []
+      },
+      {
+        "id": "release-process",
+        "title": "Release Process",
+        "applicable": true,
+        "confidence": "medium",
+        "authority": "mixed",
+        "ownership": "reviewed",
+        "producer": {
+          "mode": "proposal-only"
+        },
+        "action": "review",
+        "targets": [
+          {
+            "path": "docs/release-process.md",
+            "scope": ".",
+            "status": "proposed"
+          }
+        ],
+        "reasons": [
+          {
+            "source": "release signals",
+            "detail": "0 scripts, 0 workflows, 2 documents"
+          }
+        ],
+        "sourceBindings": [
+          "evidence/embrace-audio-release/复核.md",
+          "evidence/embrace-motion/cheeks-release/复核.md"
+        ],
+        "updatePolicy": "proposal-only",
+        "validation": [
+          "dry-run release command review",
+          "workflow and changelog review"
+        ],
+        "dependsOn": []
+      },
+      {
+        "id": "contribution-contract",
+        "title": "Contribution and Pull Request Contract",
+        "applicable": false,
+        "confidence": "none",
+        "authority": "human",
+        "ownership": "reviewed",
+        "producer": {
+          "mode": "proposal-only"
+        },
+        "action": "skip",
+        "targets": [],
+        "reasons": [],
+        "sourceBindings": [],
+        "updatePolicy": "proposal-only",
+        "validation": [
+          "PR workflow and template consistency",
+          "owner policy review"
+        ],
+        "dependsOn": []
+      },
+      {
+        "id": "product-context",
+        "title": "Long-horizon Product Context",
+        "applicable": false,
+        "confidence": "none",
+        "authority": "human",
+        "ownership": "reviewed",
+        "producer": {
+          "mode": "human-owned"
+        },
+        "action": "skip",
+        "targets": [],
+        "reasons": [],
+        "sourceBindings": [],
+        "updatePolicy": "proposal-only",
+        "validation": [
+          "owner review",
+          "link and status validation"
+        ],
+        "dependsOn": []
+      },
+      {
+        "id": "design-contract",
+        "title": "Design Contract",
+        "applicable": false,
+        "confidence": "none",
+        "authority": "human",
+        "ownership": "reviewed",
+        "producer": {
+          "mode": "human-owned"
+        },
+        "action": "skip",
+        "targets": [],
+        "reasons": [],
+        "sourceBindings": [],
+        "updatePolicy": "proposal-only",
+        "validation": [
+          "owner review",
+          "link and status validation"
+        ],
+        "dependsOn": []
+      },
+      {
+        "id": "security-policy",
+        "title": "Security Policy",
+        "applicable": false,
+        "confidence": "none",
+        "authority": "human",
+        "ownership": "reviewed",
+        "producer": {
+          "mode": "human-owned"
+        },
+        "action": "skip",
+        "targets": [],
+        "reasons": [],
+        "sourceBindings": [],
+        "updatePolicy": "proposal-only",
+        "validation": [
+          "owner review",
+          "link and status validation"
+        ],
+        "dependsOn": []
+      },
+      {
+        "id": "roadmap-plans",
+        "title": "Roadmaps and Plans",
+        "applicable": false,
+        "confidence": "none",
+        "authority": "human",
+        "ownership": "reviewed",
+        "producer": {
+          "mode": "human-owned"
+        },
+        "action": "skip",
+        "targets": [],
+        "reasons": [],
+        "sourceBindings": [],
+        "updatePolicy": "proposal-only",
+        "validation": [
+          "owner review",
+          "link and status validation"
+        ],
+        "dependsOn": []
+      }
+    ],
+    "interactiveOrder": [
+      "goal-contract",
+      "product-contract"
+    ],
+    "executionOrder": [
+      "agents",
+      "documentation-index",
+      "architecture",
+      "development-guide"
+    ],
+    "unclassifiedDocuments": [
+      "README.md",
+      "archive/saved-snow/3d/production.md",
+      "archive/saved-snow/3d/reference-blender-45-hair-curves.md",
+      "archive/saved-snow/3d/scene/README.md",
+      "archive/saved-snow/edition-2/review.md",
+      "archive/saved-snow/edition-2/reviews/notes.md",
+      "archive/saved-snow/realtime/README.md",
+      "archive/saved-snow/realtime/contract.md",
+      "archive/saved-snow/realtime/pet/checks/results.md",
+      "archive/saved-snow/realtime/planner/双线需求草案.md",
+      "archive/saved-snow/realtime/planner/现状对照.md",
+      "archive/saved-snow/realtime/review/notes.md",
+      "archive/saved-snow/snowdrop/life/README.md",
+      "archive/saved-snow/snowdrop/player/README.md",
+      "archive/saved-snow/snowdrop/player/VALIDATION.md",
+      "archive/saved-snow/snowdrop/review.md",
+      "archive/saved-snow/snowdrop/reviews/production.md",
+      "embrace/README.md",
+      "embrace/cheeks/使用说明.md",
+      "embrace/reclaim/使用说明.md",
+      "embrace/round/使用说明.md",
+      "embrace/抱球镜头评审.md",
+      "evidence/embrace-audio-release/复核.md",
+      "evidence/embrace-motion/cheeks-release/复核.md",
+      "evidence/embrace-motion/final/验收记录.md",
+      "evidence/embrace-motion/reclaim-work/复核.md",
+      "evidence/embrace-motion/round5/复核.md",
+      "planner/algorithm-study/调研与试算.md",
+      "planner/技术路线调研.md",
+      "planner/抱球镜头美术取舍.md",
+      "planner/方屏玩球MVP方案脑暴.md",
+      "planner/松鼠抱球-逐指接触与受力试验.md",
+      "planner/桌宠行为与记忆.md",
+      "plates/README.md",
+      "plates/ground.md",
+      "plates/neutral.md",
+      "plates/reach.md",
+      "plates/room-clear.md",
+      "plates/tilt.md",
+      "plates/torso.md",
+      "prototype-a2/checks/evidence.md",
+      "prototype/checks/evidence.md",
+      "sound/读我.md"
+    ],
+    "unclassifiedDocumentsTruncated": false,
+    "auditSummary": {
+      "documentCount": 47,
+      "navigationConfigCount": 0,
+      "protocolSubjectCount": 0,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0
+    }
+  },
+  "agentGuidancePlan": {
+    "selectedProfiles": [
+      {
+        "id": "workspace-monorepo",
+        "description": "Repository with multiple workspace packages or component manifests.",
+        "confidence": "medium",
+        "reasons": [
+          {
+            "source": "manifests",
+            "detail": "contains 2 non-root manifests"
+          }
+        ]
+      },
+      {
+        "id": "generated-source",
+        "description": "Repository containing generated source or deterministic code generators.",
+        "confidence": "medium",
+        "reasons": []
+      }
+    ],
+    "contributions": [
+      {
+        "section": "Working Rules",
+        "key": "do-not-edit-generated-outputs",
+        "scope": ".",
+        "treatment": "review-candidate",
+        "content": "Do not edit confirmed generated outputs directly (`embrace/generated`); change the source or generator and regenerate them.",
+        "profiles": [
+          "generated-source"
+        ],
+        "evidence": [
+          {
+            "source": "embrace/generated",
+            "detail": "generated output signal"
+          }
+        ]
+      },
+      {
+        "section": "Working Rules",
+        "key": "nearest-scope-instructions",
+        "scope": ".",
+        "treatment": "reviewed-rule",
+        "content": "Keep package-only commands and constraints in the nearest scoped AGENTS.md instead of duplicating them at repository root.",
+        "profiles": [
+          "workspace-monorepo"
+        ],
+        "evidence": [
+          {
+            "source": "candidateScopes",
+            "detail": "multiple component scopes detected"
+          }
+        ]
+      },
+      {
+        "section": "Change Contracts",
+        "key": "regenerate-derived-source",
+        "scope": ".",
+        "treatment": "review-candidate",
+        "content": "When changing a generator or its source schema, regenerate derived outputs and review the generated diff in the same change.",
+        "profiles": [
+          "generated-source"
+        ],
+        "evidence": [
+          {
+            "source": "embrace/generated",
+            "detail": "generated output signal"
+          }
+        ]
+      },
+      {
+        "section": "Verification Strategy",
+        "key": "generated-output-diff",
+        "scope": ".",
+        "treatment": "reviewed-rule",
+        "content": "Run the repository-declared generator and verify that the resulting diff contains only expected generated changes.",
+        "profiles": [
+          "generated-source"
+        ],
+        "evidence": []
+      },
+      {
+        "section": "Documentation Maintenance",
+        "key": "workspace-membership",
+        "scope": ".",
+        "treatment": "reviewed-rule",
+        "content": "Update the repository map and affected scoped instructions when workspace membership or package boundaries change.",
+        "profiles": [
+          "workspace-monorepo"
+        ],
+        "evidence": [
+          {
+            "source": "workspacePatterns",
+            "detail": "workspace membership is machine-declared"
+          }
+        ]
+      },
+      {
+        "section": "Definition of Done",
+        "key": "generated-artifacts-current",
+        "scope": ".",
+        "treatment": "reviewed-rule",
+        "content": "Generated artifacts are current and no unexplained generated diff remains.",
+        "profiles": [
+          "generated-source"
+        ],
+        "evidence": [
+          {
+            "source": "embrace/generated",
+            "detail": "generated output signal"
+          }
+        ]
+      }
+    ],
+    "candidateChildScopes": [],
+    "validationHooks": [
+      "generated-output-current",
+      "workspace-membership-current"
+    ],
+    "conflicts": []
+  },
+  "targetedResearch": {
+    "status": "complete",
+    "coverage": [
+      {
+        "surface": "build-and-dependency-topology",
+        "status": "verified",
+        "evidence": [
+          {
+            "path": "package.json",
+            "claim": "根 npm 脚本串联 esbuild 构建与有声打包，归档包单独运行。",
+            "confidence": "high"
+          }
+        ],
+        "rationale": ""
+      },
+      {
+        "surface": "runtime-entrypoints",
+        "status": "verified",
+        "evidence": [
+          {
+            "path": "embrace/reclaim/embrace/client/app/main.js",
+            "claim": "每帧先更新球、护球反应和角色，再更新阴影并渲染。",
+            "confidence": "high"
+          }
+        ],
+        "rationale": ""
+      },
+      {
+        "surface": "public-contracts",
+        "status": "verified",
+        "evidence": [
+          {
+            "path": "embrace/reclaim/sound/src/voice.js",
+            "claim": "声音读取 window.__snow 的快照与球位，首次交互解锁播放。",
+            "confidence": "high"
+          }
+        ],
+        "rationale": ""
+      },
+      {
+        "surface": "state-and-persistence",
+        "status": "verified",
+        "evidence": [
+          {
+            "path": "embrace/reclaim/embrace/client/app/reclaim.js",
+            "claim": "每次会话在内存中保存一次手势的反应和短时情绪，刷新重新开始。",
+            "confidence": "high"
+          }
+        ],
+        "rationale": ""
+      },
+      {
+        "surface": "failure-and-recovery",
+        "status": "verified",
+        "evidence": [
+          {
+            "path": "embrace/reclaim/embrace/client/app/interaction.js",
+            "claim": "指针取消或丢失捕获时释放抓取，允许下次拖动。",
+            "confidence": "high"
+          }
+        ],
+        "rationale": ""
+      },
+      {
+        "surface": "verification",
+        "status": "verified",
+        "evidence": [
+          {
+            "path": "package.json",
+            "claim": "npm test 运行主线 Node 测试，页面与音效另行观察。",
+            "confidence": "high"
+          }
+        ],
+        "rationale": ""
+      },
+      {
+        "surface": "delivery",
+        "status": "verified",
+        "evidence": [
+          {
+            "path": "embrace/reclaim/sound/src/pack.cjs",
+            "claim": "将声音与已构建页面合并，产出供本地打开的离线 HTML。",
+            "confidence": "high"
+          }
+        ],
+        "rationale": ""
+      },
+      {
+        "surface": "contributor-policy",
+        "status": "verified",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "claim": "从护球主线源码定位，区分自动测试、浏览器观察和设备证据。",
+            "confidence": "high"
+          }
+        ],
+        "rationale": ""
+      },
+      {
+        "surface": "documentation-system",
+        "status": "verified",
+        "evidence": [
+          {
+            "path": "docs/index.md",
+            "claim": "导航将需求、运行架构、构建流程和版本证据交给各自的维护文档。",
+            "confidence": "high"
+          }
+        ],
+        "rationale": ""
+      }
+    ],
+    "flows": [
+      {
+        "name": "拿走、扑空与归还",
+        "profiles": [
+          "feature-change",
+          "troubleshooting"
+        ],
+        "entrypoint": "embrace/reclaim/embrace/client/app/main.js",
+        "path": [
+          "embrace/reclaim/embrace/client/app/main.js",
+          "embrace/reclaim/embrace/client/app/interaction.js",
+          "embrace/reclaim/embrace/client/app/reclaim.js",
+          "embrace/reclaim/embrace/client/app/character.js",
+          "embrace/reclaim/embrace/client/app/grip-contact.js"
+        ],
+        "sideEffects": [
+          "球跟手，角色更新伸爪与情绪，接触受状态控制。"
+        ],
+        "failureBehavior": [
+          "抖动或地面拖动不触发抢球，送回、重新抱紧和摸头可打断。"
+        ],
+        "verification": [
+          "npm test",
+          "对照抱球、举球中断、地面拖动与取消后重抓。"
+        ]
+      },
+      {
+        "name": "构建与声音排查",
+        "profiles": [
+          "feature-change",
+          "troubleshooting",
+          "release-operations"
+        ],
+        "entrypoint": "package.json",
+        "path": [
+          "package.json",
+          "embrace/reclaim/embrace/client/build.cjs",
+          "embrace/reclaim/sound/src/pack.cjs",
+          "embrace/reclaim/sound/src/voice.js"
+        ],
+        "sideEffects": [
+          "先写无声页，再写有声页。"
+        ],
+        "failureBehavior": [
+          "检查构建警告、打开的文件、首次交互与 M 键，切回前台复听。"
+        ],
+        "verification": [
+          "npm run build",
+          "断网打开 embrace/reclaim/sound/index.html。"
+        ]
+      },
+      {
+        "name": "追溯变更与验收证据",
+        "profiles": [
+          "documentation-maintenance",
+          "collaboration"
+        ],
+        "entrypoint": "AGENTS.md",
+        "path": [
+          "AGENTS.md",
+          "docs/index.md",
+          "docs/architecture.md",
+          "docs/development.md"
+        ],
+        "sideEffects": [
+          "按修改范围同步指引与验证入口。"
+        ],
+        "failureBehavior": [
+          "索引与 HEAD 不一致时直接检查源码和差异。历史演示不能代表当前主线。"
+        ],
+        "verification": [
+          "验证文档链接在全新克隆中可用，按变更面复核命令。"
+        ]
+      }
+    ],
+    "invariants": [
+      {
+        "id": "ball-authority",
+        "statement": "球位只由交互层控制，拿走时解除接触，表演不能反向拖住球。",
+        "scope": [
+          "feature-change",
+          "troubleshooting"
+        ],
+        "evidence": [
+          "embrace/reclaim/embrace/client/app/interaction.js",
+          "embrace/reclaim/embrace/client/app/reclaim.js",
+          "embrace/reclaim/embrace/client/app/character.js"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "single-attempt",
+        "statement": "一次有效拿走手势至多试够一次，不能把原地晃动当作抢球。",
+        "scope": [
+          "feature-change",
+          "troubleshooting"
+        ],
+        "evidence": [
+          "embrace/reclaim/embrace/client/app/reclaim.js",
+          "embrace/reclaim/tests/reclaim.test.cjs"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "asset-handoff",
+        "statement": "核对导出目录和主线资源目录后再重建两份页面。",
+        "scope": [
+          "feature-change",
+          "troubleshooting",
+          "release-operations"
+        ],
+        "evidence": [
+          "embrace/blend/export_web.py",
+          "embrace/reclaim/embrace/client/build.cjs",
+          "embrace/reclaim/sound/src/pack.cjs"
+        ],
+        "confidence": "high"
+      },
+      {
+        "id": "scope",
+        "statement": "根目录 npm 命令对应 embrace/reclaim，历史漫游与长期记忆需独立核实。",
+        "scope": [
+          "documentation-maintenance",
+          "collaboration"
+        ],
+        "evidence": [
+          "package.json",
+          "AGENTS.md",
+          "planner/桌宠行为与记忆.md"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "openQuestions": [
+      {
+        "question": "独立硬件性能与跨会话记忆的验收条件尚待产品确认。",
+        "blocking": false
+      }
+    ]
+  },
+  "coverage": {
+    "fileCount": 990,
+    "fileScanTruncated": false,
+    "historyCommitCount": 1,
+    "documentCount": 47
+  },
+  "warnings": [],
+  "evidenceDigest": "badc79adbe27f271b54cb864002367dda809e2e2744c4764b00b414eabd46ff1"
+}
